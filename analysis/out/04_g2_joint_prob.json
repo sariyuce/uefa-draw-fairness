@@ -1,0 +1,15 @@
+{
+  "g2_cluster": [
+    "napoli",
+    "benfica",
+    "chelsea",
+    "ajax",
+    "qarabag"
+  ],
+  "n_sims": 2000,
+  "g2_joint_p_top24": 0.0095,
+  "baseline_n": 200,
+  "baseline_mean": 0.041175,
+  "baseline_std": 0.035557185521509646,
+  "relative_reduction_pct": 76.9277474195507
+}

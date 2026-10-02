@@ -1,0 +1,16 @@
+{
+  "pot_ok_candidates": 576,
+  "triangle_free": 105,
+  "iso_classes": 21,
+  "winner_generator_set": [
+    1,
+    4,
+    10,
+    17
+  ],
+  "winner_tail_count": 252,
+  "winner_5tuple_histogram": {
+    "5": 9612,
+    "6": 252
+  }
+}

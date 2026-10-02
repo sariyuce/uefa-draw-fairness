@@ -1,0 +1,1542 @@
+{
+  "id": "ucl-25-26-symmetric-1015-sub",
+  "name": "UCL 2025-26 — Symmetric (±{1,4,10,15}, sub-country)",
+  "season": "2025-26",
+  "competition": "UEFA Champions League",
+  "phase": "League phase (vertex-transitive, CP-SAT assignment)",
+  "directed": true,
+  "meta": {
+    "rounds": 8,
+    "roundLabel": "Matchday",
+    "groupings": [
+      "country",
+      "pot"
+    ],
+    "generators": [
+      1,
+      4,
+      10,
+      15
+    ],
+    "note": "CP-SAT team→vertex assignment on C(36; ±{1,4,10,15}) with sub-country partition + max 2. Aggregate-fairness winner."
+  },
+  "nodes": [
+    {
+      "id": "ajax",
+      "label": "Ajax",
+      "country": "Netherlands",
+      "countryCode": "NED",
+      "pot": 3,
+      "logo": "logos/Logo_AFC_Ajax__1928-1991__2025-_.png",
+      "extra": {}
+    },
+    {
+      "id": "arsenal",
+      "label": "Arsenal",
+      "country": "England",
+      "countryCode": "ENG",
+      "pot": 2,
+      "logo": "logos/330px-Arsenal_FC.svg.png",
+      "extra": {}
+    },
+    {
+      "id": "atalanta",
+      "label": "Atalanta",
+      "country": "Italy",
+      "countryCode": "ITA",
+      "pot": 2,
+      "logo": "logos/250px-AtalantaBC.svg.png",
+      "extra": {}
+    },
+    {
+      "id": "athletic-club",
+      "label": "Athletic Club",
+      "country": "Spain",
+      "countryCode": "ESP",
+      "pot": 4,
+      "logo": "logos/250px-Club_Athletic_Bilbao_logo.svg.png",
+      "extra": {}
+    },
+    {
+      "id": "atletico-madrid",
+      "label": "Atlético Madrid",
+      "country": "Spain",
+      "countryCode": "ESP",
+      "pot": 2,
+      "logo": "logos/330px-Atletico_Madrid_Logo_2024.svg.png",
+      "extra": {}
+    },
+    {
+      "id": "barcelona",
+      "label": "Barcelona",
+      "country": "Spain",
+      "countryCode": "ESP",
+      "pot": 1,
+      "logo": "logos/250px-FC_Barcelona__crest_.svg.png",
+      "extra": {}
+    },
+    {
+      "id": "bayern-munich",
+      "label": "Bayern Munich",
+      "country": "Germany",
+      "countryCode": "GER",
+      "pot": 1,
+      "logo": "logos/960px-FC_Bayern_M_nchen_logo__2024_.svg.png",
+      "extra": {}
+    },
+    {
+      "id": "benfica",
+      "label": "Benfica",
+      "country": "Portugal",
+      "countryCode": "POR",
+      "pot": 2,
+      "logo": "logos/330px-SL_Benfica_logo.svg.png",
+      "extra": {}
+    },
+    {
+      "id": "bod-glimt",
+      "label": "Bodø/Glimt",
+      "country": "Norway",
+      "countryCode": "NOR",
+      "pot": 3,
+      "logo": "logos/250px-FK_Bodo_Glimt_logo.svg.png",
+      "extra": {}
+    },
+    {
+      "id": "borussia-dortmund",
+      "label": "Borussia Dortmund",
+      "country": "Germany",
+      "countryCode": "GER",
+      "pot": 1,
+      "logo": "logos/960px-Borussia_Dortmund_logo.svg.png",
+      "extra": {}
+    },
+    {
+      "id": "chelsea",
+      "label": "Chelsea",
+      "country": "England",
+      "countryCode": "ENG",
+      "pot": 1,
+      "logo": "logos/250px-Chelsea_FC.svg.png",
+      "extra": {}
+    },
+    {
+      "id": "club-brugge",
+      "label": "Club Brugge",
+      "country": "Belgium",
+      "countryCode": "BEL",
+      "pot": 2,
+      "logo": "logos/Club_brugge.png",
+      "extra": {}
+    },
+    {
+      "id": "copenhagen",
+      "label": "Copenhagen",
+      "country": "Denmark",
+      "countryCode": "DEN",
+      "pot": 4,
+      "logo": "logos/330px-FC_Copenhagen_logo.svg.png",
+      "extra": {}
+    },
+    {
+      "id": "eintracht-frankfurt",
+      "label": "Eintracht Frankfurt",
+      "country": "Germany",
+      "countryCode": "GER",
+      "pot": 2,
+      "logo": "logos/330px-Eintracht_Frankfurt_crest.svg.png",
+      "extra": {}
+    },
+    {
+      "id": "galatasaray",
+      "label": "Galatasaray",
+      "country": "Turkey",
+      "countryCode": "TUR",
+      "pot": 4,
+      "logo": "logos/1920px-Galatasaray_S.K._Logo_2026_5-stars.svg.png",
+      "extra": {}
+    },
+    {
+      "id": "inter",
+      "label": "Inter",
+      "country": "Italy",
+      "countryCode": "ITA",
+      "pot": 1,
+      "logo": "logos/960px-FC_Internazionale_Milano_2021.svg.png",
+      "extra": {}
+    },
+    {
+      "id": "juventus",
+      "label": "Juventus",
+      "country": "Italy",
+      "countryCode": "ITA",
+      "pot": 2,
+      "logo": "logos/250px-Juventus_FC_-_logo_black__Italy__2020_.svg.png",
+      "extra": {}
+    },
+    {
+      "id": "kairat-almaty",
+      "label": "Kairat Almaty",
+      "country": "Kazakhstan",
+      "countryCode": "KAZ",
+      "pot": 4,
+      "logo": "logos/FCKairat_logo.png",
+      "extra": {}
+    },
+    {
+      "id": "leverkusen",
+      "label": "Leverkusen",
+      "country": "Germany",
+      "countryCode": "GER",
+      "pot": 2,
+      "logo": "logos/500px-Bayer_04_Leverkusen_logo.svg.png",
+      "extra": {}
+    },
+    {
+      "id": "liverpool",
+      "label": "Liverpool",
+      "country": "England",
+      "countryCode": "ENG",
+      "pot": 1,
+      "logo": "logos/250px-Liverpool_FC.svg.png",
+      "extra": {}
+    },
+    {
+      "id": "manchester-city",
+      "label": "Manchester City",
+      "country": "England",
+      "countryCode": "ENG",
+      "pot": 1,
+      "logo": "logos/330px-Manchester_City_FC_badge.svg.png",
+      "extra": {}
+    },
+    {
+      "id": "marseille",
+      "label": "Marseille",
+      "country": "France",
+      "countryCode": "FRA",
+      "pot": 3,
+      "logo": "logos/330px-Olympique_de_Marseille_2026_logo.svg.png",
+      "extra": {}
+    },
+    {
+      "id": "monaco",
+      "label": "Monaco",
+      "country": "France",
+      "countryCode": "FRA",
+      "pot": 4,
+      "logo": "logos/250px-LogoASMonacoFC2021.svg.png",
+      "extra": {}
+    },
+    {
+      "id": "napoli",
+      "label": "Napoli",
+      "country": "Italy",
+      "countryCode": "ITA",
+      "pot": 3,
+      "logo": "logos/960px-SSC_Napoli_2025__white_and_azure_.svg.png",
+      "extra": {}
+    },
+    {
+      "id": "newcastle",
+      "label": "Newcastle",
+      "country": "England",
+      "countryCode": "ENG",
+      "pot": 4,
+      "logo": "logos/330px-Newcastle_United_Logo.svg.png",
+      "extra": {}
+    },
+    {
+      "id": "olympiacos",
+      "label": "Olympiacos",
+      "country": "Greece",
+      "countryCode": "GRE",
+      "pot": 3,
+      "logo": "logos/330px-Olympiacos_FC_crest.svg.png",
+      "extra": {}
+    },
+    {
+      "id": "pafos",
+      "label": "Pafos",
+      "country": "Cyprus",
+      "countryCode": "CYP",
+      "pot": 4,
+      "logo": "logos/330px-Pafos_FC_crest.svg.png",
+      "extra": {}
+    },
+    {
+      "id": "paris-saint-germain",
+      "label": "Paris Saint-Germain",
+      "country": "France",
+      "countryCode": "FRA",
+      "pot": 1,
+      "logo": "logos/330px-Paris_Saint-Germain_F.C..svg.png",
+      "extra": {}
+    },
+    {
+      "id": "psv",
+      "label": "PSV",
+      "country": "Netherlands",
+      "countryCode": "NED",
+      "pot": 3,
+      "logo": "logos/500px-PSV_Eindhoven.svg.png",
+      "extra": {}
+    },
+    {
+      "id": "qarabag",
+      "label": "Qarabağ",
+      "country": "Azerbaijan",
+      "countryCode": "AZE",
+      "pot": 4,
+      "logo": "logos/250px-Qaraba__FK_logo.svg.png",
+      "extra": {}
+    },
+    {
+      "id": "real-madrid",
+      "label": "Real Madrid",
+      "country": "Spain",
+      "countryCode": "ESP",
+      "pot": 1,
+      "logo": "logos/330px-Real_Madrid_CF.svg.png",
+      "extra": {}
+    },
+    {
+      "id": "slavia-praha",
+      "label": "Slavia Praha",
+      "country": "Czechia",
+      "countryCode": "CZE",
+      "pot": 3,
+      "logo": "logos/500px-SK_Slavia_Praha_full_logo.svg.png",
+      "extra": {}
+    },
+    {
+      "id": "sporting-cp",
+      "label": "Sporting CP",
+      "country": "Portugal",
+      "countryCode": "POR",
+      "pot": 3,
+      "logo": "logos/120px-Sporting_CP_crest.svg.png",
+      "extra": {}
+    },
+    {
+      "id": "tottenham",
+      "label": "Tottenham",
+      "country": "England",
+      "countryCode": "ENG",
+      "pot": 3,
+      "logo": "logos/120px-Tottenham_Hotspur.svg.png",
+      "extra": {}
+    },
+    {
+      "id": "union-sg",
+      "label": "Union SG",
+      "country": "Belgium",
+      "countryCode": "BEL",
+      "pot": 4,
+      "logo": "logos/USG.png",
+      "extra": {}
+    },
+    {
+      "id": "villarreal",
+      "label": "Villarreal",
+      "country": "Spain",
+      "countryCode": "ESP",
+      "pot": 2,
+      "logo": "logos/330px-Villarreal_CF_logo-en.svg.png",
+      "extra": {}
+    }
+  ],
+  "edges": [
+    {
+      "id": "cp-001-barcelona-villarreal",
+      "source": "barcelona",
+      "target": "villarreal",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-002-barcelona-borussia-dortmund",
+      "source": "barcelona",
+      "target": "borussia-dortmund",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-003-barcelona-slavia-praha",
+      "source": "barcelona",
+      "target": "slavia-praha",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-004-barcelona-newcastle",
+      "source": "barcelona",
+      "target": "newcastle",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-005-villarreal-psv",
+      "source": "villarreal",
+      "target": "psv",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-006-villarreal-atletico-madrid",
+      "source": "villarreal",
+      "target": "atletico-madrid",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-007-villarreal-copenhagen",
+      "source": "villarreal",
+      "target": "copenhagen",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-008-villarreal-paris-saint-germain",
+      "source": "villarreal",
+      "target": "paris-saint-germain",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-009-psv-union-sg",
+      "source": "psv",
+      "target": "union-sg",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-010-psv-olympiacos",
+      "source": "psv",
+      "target": "olympiacos",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-011-psv-chelsea",
+      "source": "psv",
+      "target": "chelsea",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-012-psv-atalanta",
+      "source": "psv",
+      "target": "atalanta",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-013-union-sg-borussia-dortmund",
+      "source": "union-sg",
+      "target": "borussia-dortmund",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-014-union-sg-monaco",
+      "source": "union-sg",
+      "target": "monaco",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-015-union-sg-juventus",
+      "source": "union-sg",
+      "target": "juventus",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-016-union-sg-tottenham",
+      "source": "union-sg",
+      "target": "tottenham",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-017-borussia-dortmund-atletico-madrid",
+      "source": "borussia-dortmund",
+      "target": "atletico-madrid",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-018-borussia-dortmund-inter",
+      "source": "borussia-dortmund",
+      "target": "inter",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-019-borussia-dortmund-marseille",
+      "source": "borussia-dortmund",
+      "target": "marseille",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-020-borussia-dortmund-pafos",
+      "source": "borussia-dortmund",
+      "target": "pafos",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-021-atletico-madrid-olympiacos",
+      "source": "atletico-madrid",
+      "target": "olympiacos",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-022-atletico-madrid-leverkusen",
+      "source": "atletico-madrid",
+      "target": "leverkusen",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-023-atletico-madrid-newcastle",
+      "source": "atletico-madrid",
+      "target": "newcastle",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-024-atletico-madrid-manchester-city",
+      "source": "atletico-madrid",
+      "target": "manchester-city",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-025-olympiacos-monaco",
+      "source": "olympiacos",
+      "target": "monaco",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-026-olympiacos-slavia-praha",
+      "source": "olympiacos",
+      "target": "slavia-praha",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-027-olympiacos-paris-saint-germain",
+      "source": "olympiacos",
+      "target": "paris-saint-germain",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-028-olympiacos-benfica",
+      "source": "olympiacos",
+      "target": "benfica",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-029-monaco-inter",
+      "source": "monaco",
+      "target": "inter",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-030-monaco-copenhagen",
+      "source": "monaco",
+      "target": "copenhagen",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-031-monaco-atalanta",
+      "source": "monaco",
+      "target": "atalanta",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-032-monaco-napoli",
+      "source": "monaco",
+      "target": "napoli",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-033-inter-leverkusen",
+      "source": "inter",
+      "target": "leverkusen",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-034-inter-chelsea",
+      "source": "inter",
+      "target": "chelsea",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-035-inter-tottenham",
+      "source": "inter",
+      "target": "tottenham",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-036-inter-athletic-club",
+      "source": "inter",
+      "target": "athletic-club",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-037-leverkusen-slavia-praha",
+      "source": "leverkusen",
+      "target": "slavia-praha",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-038-leverkusen-juventus",
+      "source": "leverkusen",
+      "target": "juventus",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-039-leverkusen-pafos",
+      "source": "leverkusen",
+      "target": "pafos",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-040-leverkusen-bayern-munich",
+      "source": "leverkusen",
+      "target": "bayern-munich",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-041-slavia-praha-copenhagen",
+      "source": "slavia-praha",
+      "target": "copenhagen",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-042-slavia-praha-marseille",
+      "source": "slavia-praha",
+      "target": "marseille",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-043-slavia-praha-manchester-city",
+      "source": "slavia-praha",
+      "target": "manchester-city",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-044-slavia-praha-club-brugge",
+      "source": "slavia-praha",
+      "target": "club-brugge",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-045-copenhagen-chelsea",
+      "source": "copenhagen",
+      "target": "chelsea",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-046-copenhagen-newcastle",
+      "source": "copenhagen",
+      "target": "newcastle",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-047-copenhagen-benfica",
+      "source": "copenhagen",
+      "target": "benfica",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-048-copenhagen-bod-glimt",
+      "source": "copenhagen",
+      "target": "bod-glimt",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-049-chelsea-juventus",
+      "source": "chelsea",
+      "target": "juventus",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-050-chelsea-paris-saint-germain",
+      "source": "chelsea",
+      "target": "paris-saint-germain",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-051-chelsea-napoli",
+      "source": "chelsea",
+      "target": "napoli",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-052-chelsea-galatasaray",
+      "source": "chelsea",
+      "target": "galatasaray",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-053-juventus-marseille",
+      "source": "juventus",
+      "target": "marseille",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-054-juventus-atalanta",
+      "source": "juventus",
+      "target": "atalanta",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-055-juventus-athletic-club",
+      "source": "juventus",
+      "target": "athletic-club",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-056-juventus-real-madrid",
+      "source": "juventus",
+      "target": "real-madrid",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-057-marseille-newcastle",
+      "source": "marseille",
+      "target": "newcastle",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-058-marseille-tottenham",
+      "source": "marseille",
+      "target": "tottenham",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-059-marseille-bayern-munich",
+      "source": "marseille",
+      "target": "bayern-munich",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-060-marseille-arsenal",
+      "source": "marseille",
+      "target": "arsenal",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-061-newcastle-paris-saint-germain",
+      "source": "newcastle",
+      "target": "paris-saint-germain",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-062-newcastle-pafos",
+      "source": "newcastle",
+      "target": "pafos",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-063-newcastle-club-brugge",
+      "source": "newcastle",
+      "target": "club-brugge",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-064-newcastle-ajax",
+      "source": "newcastle",
+      "target": "ajax",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-065-paris-saint-germain-atalanta",
+      "source": "paris-saint-germain",
+      "target": "atalanta",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-066-paris-saint-germain-manchester-city",
+      "source": "paris-saint-germain",
+      "target": "manchester-city",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-067-paris-saint-germain-bod-glimt",
+      "source": "paris-saint-germain",
+      "target": "bod-glimt",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-068-paris-saint-germain-kairat-almaty",
+      "source": "paris-saint-germain",
+      "target": "kairat-almaty",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-069-atalanta-tottenham",
+      "source": "atalanta",
+      "target": "tottenham",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-070-atalanta-benfica",
+      "source": "atalanta",
+      "target": "benfica",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-071-atalanta-galatasaray",
+      "source": "atalanta",
+      "target": "galatasaray",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-072-atalanta-liverpool",
+      "source": "atalanta",
+      "target": "liverpool",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-073-tottenham-pafos",
+      "source": "tottenham",
+      "target": "pafos",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-074-tottenham-napoli",
+      "source": "tottenham",
+      "target": "napoli",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-075-tottenham-real-madrid",
+      "source": "tottenham",
+      "target": "real-madrid",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-076-tottenham-eintracht-frankfurt",
+      "source": "tottenham",
+      "target": "eintracht-frankfurt",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-077-pafos-manchester-city",
+      "source": "pafos",
+      "target": "manchester-city",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-078-pafos-athletic-club",
+      "source": "pafos",
+      "target": "athletic-club",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-079-pafos-arsenal",
+      "source": "pafos",
+      "target": "arsenal",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-080-pafos-sporting-cp",
+      "source": "pafos",
+      "target": "sporting-cp",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-081-manchester-city-benfica",
+      "source": "manchester-city",
+      "target": "benfica",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-082-manchester-city-bayern-munich",
+      "source": "manchester-city",
+      "target": "bayern-munich",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-083-manchester-city-ajax",
+      "source": "manchester-city",
+      "target": "ajax",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-084-manchester-city-qarabag",
+      "source": "manchester-city",
+      "target": "qarabag",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-085-benfica-napoli",
+      "source": "benfica",
+      "target": "napoli",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-086-benfica-club-brugge",
+      "source": "benfica",
+      "target": "club-brugge",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-087-benfica-kairat-almaty",
+      "source": "benfica",
+      "target": "kairat-almaty",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-088-benfica-barcelona",
+      "source": "benfica",
+      "target": "barcelona",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-089-napoli-athletic-club",
+      "source": "napoli",
+      "target": "athletic-club",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-090-napoli-bod-glimt",
+      "source": "napoli",
+      "target": "bod-glimt",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-091-napoli-liverpool",
+      "source": "napoli",
+      "target": "liverpool",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-092-napoli-villarreal",
+      "source": "napoli",
+      "target": "villarreal",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-093-athletic-club-bayern-munich",
+      "source": "athletic-club",
+      "target": "bayern-munich",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-094-athletic-club-galatasaray",
+      "source": "athletic-club",
+      "target": "galatasaray",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-095-athletic-club-eintracht-frankfurt",
+      "source": "athletic-club",
+      "target": "eintracht-frankfurt",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-096-athletic-club-psv",
+      "source": "athletic-club",
+      "target": "psv",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-097-bayern-munich-club-brugge",
+      "source": "bayern-munich",
+      "target": "club-brugge",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-098-bayern-munich-real-madrid",
+      "source": "bayern-munich",
+      "target": "real-madrid",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-099-bayern-munich-sporting-cp",
+      "source": "bayern-munich",
+      "target": "sporting-cp",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-100-bayern-munich-union-sg",
+      "source": "bayern-munich",
+      "target": "union-sg",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-101-club-brugge-bod-glimt",
+      "source": "club-brugge",
+      "target": "bod-glimt",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-102-club-brugge-arsenal",
+      "source": "club-brugge",
+      "target": "arsenal",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-103-club-brugge-qarabag",
+      "source": "club-brugge",
+      "target": "qarabag",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-104-club-brugge-borussia-dortmund",
+      "source": "club-brugge",
+      "target": "borussia-dortmund",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-105-bod-glimt-galatasaray",
+      "source": "bod-glimt",
+      "target": "galatasaray",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-106-bod-glimt-ajax",
+      "source": "bod-glimt",
+      "target": "ajax",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-107-bod-glimt-barcelona",
+      "source": "bod-glimt",
+      "target": "barcelona",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-108-bod-glimt-atletico-madrid",
+      "source": "bod-glimt",
+      "target": "atletico-madrid",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-109-galatasaray-real-madrid",
+      "source": "galatasaray",
+      "target": "real-madrid",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-110-galatasaray-kairat-almaty",
+      "source": "galatasaray",
+      "target": "kairat-almaty",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-111-galatasaray-villarreal",
+      "source": "galatasaray",
+      "target": "villarreal",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-112-galatasaray-olympiacos",
+      "source": "galatasaray",
+      "target": "olympiacos",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-113-real-madrid-arsenal",
+      "source": "real-madrid",
+      "target": "arsenal",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-114-real-madrid-liverpool",
+      "source": "real-madrid",
+      "target": "liverpool",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-115-real-madrid-psv",
+      "source": "real-madrid",
+      "target": "psv",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-116-real-madrid-monaco",
+      "source": "real-madrid",
+      "target": "monaco",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-117-arsenal-ajax",
+      "source": "arsenal",
+      "target": "ajax",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-118-arsenal-eintracht-frankfurt",
+      "source": "arsenal",
+      "target": "eintracht-frankfurt",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-119-arsenal-union-sg",
+      "source": "arsenal",
+      "target": "union-sg",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-120-arsenal-inter",
+      "source": "arsenal",
+      "target": "inter",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-121-ajax-kairat-almaty",
+      "source": "ajax",
+      "target": "kairat-almaty",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-122-ajax-sporting-cp",
+      "source": "ajax",
+      "target": "sporting-cp",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-123-ajax-borussia-dortmund",
+      "source": "ajax",
+      "target": "borussia-dortmund",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-124-ajax-leverkusen",
+      "source": "ajax",
+      "target": "leverkusen",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-125-kairat-almaty-liverpool",
+      "source": "kairat-almaty",
+      "target": "liverpool",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-126-kairat-almaty-qarabag",
+      "source": "kairat-almaty",
+      "target": "qarabag",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-127-kairat-almaty-atletico-madrid",
+      "source": "kairat-almaty",
+      "target": "atletico-madrid",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-128-kairat-almaty-slavia-praha",
+      "source": "kairat-almaty",
+      "target": "slavia-praha",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-129-liverpool-eintracht-frankfurt",
+      "source": "liverpool",
+      "target": "eintracht-frankfurt",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-130-liverpool-barcelona",
+      "source": "liverpool",
+      "target": "barcelona",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-131-liverpool-olympiacos",
+      "source": "liverpool",
+      "target": "olympiacos",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-132-liverpool-copenhagen",
+      "source": "liverpool",
+      "target": "copenhagen",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-133-eintracht-frankfurt-sporting-cp",
+      "source": "eintracht-frankfurt",
+      "target": "sporting-cp",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-134-eintracht-frankfurt-villarreal",
+      "source": "eintracht-frankfurt",
+      "target": "villarreal",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-135-eintracht-frankfurt-monaco",
+      "source": "eintracht-frankfurt",
+      "target": "monaco",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-136-eintracht-frankfurt-chelsea",
+      "source": "eintracht-frankfurt",
+      "target": "chelsea",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-137-sporting-cp-qarabag",
+      "source": "sporting-cp",
+      "target": "qarabag",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-138-sporting-cp-psv",
+      "source": "sporting-cp",
+      "target": "psv",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-139-sporting-cp-inter",
+      "source": "sporting-cp",
+      "target": "inter",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-140-sporting-cp-juventus",
+      "source": "sporting-cp",
+      "target": "juventus",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-141-qarabag-barcelona",
+      "source": "qarabag",
+      "target": "barcelona",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-142-qarabag-union-sg",
+      "source": "qarabag",
+      "target": "union-sg",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-143-qarabag-leverkusen",
+      "source": "qarabag",
+      "target": "leverkusen",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    },
+    {
+      "id": "cp-144-qarabag-marseille",
+      "source": "qarabag",
+      "target": "marseille",
+      "round": null,
+      "homeGoals": null,
+      "awayGoals": null
+    }
+  ],
+  "clusters": [],
+  "_assignment": {
+    "0": "barcelona",
+    "1": "villarreal",
+    "2": "psv",
+    "3": "union-sg",
+    "4": "borussia-dortmund",
+    "5": "atletico-madrid",
+    "6": "olympiacos",
+    "7": "monaco",
+    "8": "inter",
+    "9": "leverkusen",
+    "10": "slavia-praha",
+    "11": "copenhagen",
+    "12": "chelsea",
+    "13": "juventus",
+    "14": "marseille",
+    "15": "newcastle",
+    "16": "paris-saint-germain",
+    "17": "atalanta",
+    "18": "tottenham",
+    "19": "pafos",
+    "20": "manchester-city",
+    "21": "benfica",
+    "22": "napoli",
+    "23": "athletic-club",
+    "24": "bayern-munich",
+    "25": "club-brugge",
+    "26": "bod-glimt",
+    "27": "galatasaray",
+    "28": "real-madrid",
+    "29": "arsenal",
+    "30": "ajax",
+    "31": "kairat-almaty",
+    "32": "liverpool",
+    "33": "eintracht-frankfurt",
+    "34": "sporting-cp",
+    "35": "qarabag"
+  }
+}

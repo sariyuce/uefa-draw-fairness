@@ -1,0 +1,11 @@
+{
+  "generators": [
+    1,
+    4,
+    10,
+    17
+  ],
+  "n_edges": 144,
+  "degree": 8,
+  "is_class_1_by_cpsat": true
+}

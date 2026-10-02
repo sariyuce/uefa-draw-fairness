@@ -1,0 +1,34 @@
+{
+  "generators": [
+    1,
+    4,
+    10,
+    17
+  ],
+  "regularity": 8,
+  "triangle_free": true,
+  "max_5tuple_internal_matches": 6,
+  "max_6tuple_internal_matches": 8,
+  "fivetuple_histogram": {
+    "0": 25416,
+    "1": 77436,
+    "2": 111132,
+    "3": 100152,
+    "4": 52992,
+    "5": 9612,
+    "6": 252
+  },
+  "sixtuple_histogram": {
+    "0": 31392,
+    "1": 150588,
+    "2": 333450,
+    "3": 483456,
+    "4": 487458,
+    "5": 325116,
+    "6": 119934,
+    "7": 15912,
+    "8": 486
+  },
+  "all_vertices_same_4cycle_count": true,
+  "pot_structure_ok": true
+}

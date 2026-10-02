@@ -1,0 +1,2077 @@
+[
+  {
+    "club": "Bayern München",
+    "country": "Ger",
+    "coef": 147.5
+  },
+  {
+    "club": "Real Madrid",
+    "country": "Esp",
+    "coef": 144.5
+  },
+  {
+    "club": "Paris Saint-Germain",
+    "country": "Fra",
+    "coef": 132.0
+  },
+  {
+    "club": "Liverpool",
+    "country": "Eng",
+    "coef": 130.0
+  },
+  {
+    "club": "Internazionale",
+    "country": "Ita",
+    "coef": 127.0
+  },
+  {
+    "club": "Manchester City",
+    "country": "Eng",
+    "coef": 125.5
+  },
+  {
+    "club": "Arsenal",
+    "country": "Eng",
+    "coef": 119.0
+  },
+  {
+    "club": "FC Barcelona",
+    "country": "Esp",
+    "coef": 113.25
+  },
+  {
+    "club": "Bayer Leverkusen",
+    "country": "Ger",
+    "coef": 105.0
+  },
+  {
+    "club": "Atlético Madrid",
+    "country": "Esp",
+    "coef": 104.75
+  },
+  {
+    "club": "Borussia Dortmund",
+    "country": "Ger",
+    "coef": 100.75
+  },
+  {
+    "club": "Chelsea",
+    "country": "Eng",
+    "coef": 99.25
+  },
+  {
+    "club": "AS Roma",
+    "country": "Ita",
+    "coef": 97.75
+  },
+  {
+    "club": "Benfica",
+    "country": "Por",
+    "coef": 90.0
+  },
+  {
+    "club": "Sporting CP Lisbon",
+    "country": "Por",
+    "coef": 84.0
+  },
+  {
+    "club": "Atalanta",
+    "country": "Ita",
+    "coef": 84.0
+  },
+  {
+    "club": "Aston Villa",
+    "country": "Eng",
+    "coef": 83.0
+  },
+  {
+    "club": "Eintracht Frankfurt",
+    "country": "Ger",
+    "coef": 83.0
+  },
+  {
+    "club": "Tottenham Hotspur",
+    "country": "Eng",
+    "coef": 82.0
+  },
+  {
+    "club": "FC Porto",
+    "country": "Por",
+    "coef": 80.75
+  },
+  {
+    "club": "Manchester United",
+    "country": "Eng",
+    "coef": 76.5
+  },
+  {
+    "club": "Fiorentina",
+    "country": "Ita",
+    "coef": 76.25
+  },
+  {
+    "club": "Club Brugge",
+    "country": "Bel",
+    "coef": 75.25
+  },
+  {
+    "club": "Real Betis",
+    "country": "Esp",
+    "coef": 74.5
+  },
+  {
+    "club": "Juventus",
+    "country": "Ita",
+    "coef": 72.25
+  },
+  {
+    "club": "PSV Eindhoven",
+    "country": "Ned",
+    "coef": 71.25
+  },
+  {
+    "club": "Feyenoord",
+    "country": "Ned",
+    "coef": 71.0
+  },
+  {
+    "club": "West Ham United",
+    "country": "Eng",
+    "coef": 69.0
+  },
+  {
+    "club": "Lille OSC",
+    "country": "Fra",
+    "coef": 68.75
+  },
+  {
+    "club": "AC Milan",
+    "country": "Ita",
+    "coef": 66.0
+  },
+  {
+    "club": "Olympique Lyon",
+    "country": "Fra",
+    "coef": 65.75
+  },
+  {
+    "club": "Bodø/Glimt",
+    "country": "Nor",
+    "coef": 64.0
+  },
+  {
+    "club": "Sporting Braga",
+    "country": "Por",
+    "coef": 63.75
+  },
+  {
+    "club": "Napoli",
+    "country": "Ita",
+    "coef": 63.0
+  },
+  {
+    "club": "AZ Alkmaar",
+    "country": "Ned",
+    "coef": 62.875
+  },
+  {
+    "club": "Olympiakos Piraeus",
+    "country": "Gre",
+    "coef": 62.25
+  },
+  {
+    "club": "RB Leipzig",
+    "country": "Ger",
+    "coef": 61.0
+  },
+  {
+    "club": "Glasgow Rangers",
+    "country": "Sco",
+    "coef": 59.25
+  },
+  {
+    "club": "Villarreal",
+    "country": "Esp",
+    "coef": 59.0
+  },
+  {
+    "club": "Lazio",
+    "country": "Ita",
+    "coef": 59.0
+  },
+  {
+    "club": "Ajax",
+    "country": "Ned",
+    "coef": 58.25
+  },
+  {
+    "club": "Fenerbahçe",
+    "country": "Tur",
+    "coef": 57.75
+  },
+  {
+    "club": "Real Sociedad",
+    "country": "Esp",
+    "coef": 57.0
+  },
+  {
+    "club": "SC Freiburg",
+    "country": "Ger",
+    "coef": 56.5
+  },
+  {
+    "club": "Shakhtar Donetsk",
+    "country": "Ukr",
+    "coef": 56.25
+  },
+  {
+    "club": "AS Monaco",
+    "country": "Fra",
+    "coef": 56.0
+  },
+  {
+    "club": "FC København",
+    "country": "Den",
+    "coef": 54.375
+  },
+  {
+    "club": "Olympique Marseille",
+    "country": "Fra",
+    "coef": 54.0
+  },
+  {
+    "club": "Galatasaray",
+    "country": "Tur",
+    "coef": 53.5
+  },
+  {
+    "club": "Ferencváros",
+    "country": "Hun",
+    "coef": 51.25
+  },
+  {
+    "club": "Viktoria Plzen",
+    "country": "Cze",
+    "coef": 50.5
+  },
+  {
+    "club": "FC Midtjylland",
+    "country": "Den",
+    "coef": 48.25
+  },
+  {
+    "club": "PAOK Thessaloniki",
+    "country": "Gre",
+    "coef": 48.25
+  },
+  {
+    "club": "Union Saint-Gilloise",
+    "country": "Bel",
+    "coef": 48.0
+  },
+  {
+    "club": "Red Star Belgrade",
+    "country": "Srb",
+    "coef": 46.5
+  },
+  {
+    "club": "Dinamo Zagreb",
+    "country": "Cro",
+    "coef": 46.5
+  },
+  {
+    "club": "FC Salzburg",
+    "country": "Aut",
+    "coef": 45.0
+  },
+  {
+    "club": "Celtic",
+    "country": "Sco",
+    "coef": 44.0
+  },
+  {
+    "club": "Slavia Praha",
+    "country": "Cze",
+    "coef": 44.0
+  },
+  {
+    "club": "Qarabag FK",
+    "country": "Azb",
+    "coef": 42.75
+  },
+  {
+    "club": "AA Gent",
+    "country": "Bel",
+    "coef": 39.0
+  },
+  {
+    "club": "Sevilla",
+    "country": "Esp",
+    "coef": 39.0
+  },
+  {
+    "club": "Athletic Bilbao",
+    "country": "Esp",
+    "coef": 38.75
+  },
+  {
+    "club": "Sparta Praha",
+    "country": "Cze",
+    "coef": 38.25
+  },
+  {
+    "club": "Slovan Bratislava",
+    "country": "Svk",
+    "coef": 36.0
+  },
+  {
+    "club": "Stade Rennais",
+    "country": "Fra",
+    "coef": 35.0
+  },
+  {
+    "club": "FC Basel",
+    "country": "Sui",
+    "coef": 34.5
+  },
+  {
+    "club": "Legia Warsaw",
+    "country": "Pol",
+    "coef": 32.5
+  },
+  {
+    "club": "Maccabi Tel-Aviv",
+    "country": "Isr",
+    "coef": 32.5
+  },
+  {
+    "club": "Djurgårdens IF",
+    "country": "Swe",
+    "coef": 32.0
+  },
+  {
+    "club": "Bologna",
+    "country": "Ita",
+    "coef": 30.75
+  },
+  {
+    "club": "Anderlecht",
+    "country": "Bel",
+    "coef": 30.75
+  },
+  {
+    "club": "Newcastle United",
+    "country": "Eng",
+    "coef": 29.75
+  },
+  {
+    "club": "Rapid Wien",
+    "country": "Aut",
+    "coef": 29.75
+  },
+  {
+    "club": "Young Boys",
+    "country": "Sui",
+    "coef": 29.5
+  },
+  {
+    "club": "Panathinaikos",
+    "country": "Gre",
+    "coef": 29.25
+  },
+  {
+    "club": "Racing Genk",
+    "country": "Bel",
+    "coef": 29.0
+  },
+  {
+    "club": "Ludogorets Razgrad",
+    "country": "Bul",
+    "coef": 28.75
+  },
+  {
+    "club": "Sturm Graz",
+    "country": "Aut",
+    "coef": 28.0
+  },
+  {
+    "club": "VfB Stuttgart",
+    "country": "Ger",
+    "coef": 27.5
+  },
+  {
+    "club": "Lech Poznan",
+    "country": "Pol",
+    "coef": 27.25
+  },
+  {
+    "club": "FCSB",
+    "country": "Rom",
+    "coef": 25.5
+  },
+  {
+    "club": "Pafos FC",
+    "country": "Cyp",
+    "coef": 24.125
+  },
+  {
+    "club": "AEK Athens",
+    "country": "Gre",
+    "coef": 24.0
+  },
+  {
+    "club": "Nottingham Forest",
+    "country": "Eng",
+    "coef": 23.903
+  },
+  {
+    "club": "Crystal Palace",
+    "country": "Eng",
+    "coef": 23.903
+  },
+  {
+    "club": "Brighton & Hove Albion",
+    "country": "Eng",
+    "coef": 23.903
+  },
+  {
+    "club": "Leicester City",
+    "country": "Eng",
+    "coef": 23.903
+  },
+  {
+    "club": "NK Celje",
+    "country": "Slo",
+    "coef": 23.0
+  },
+  {
+    "club": "Union Berlin",
+    "country": "Ger",
+    "coef": 23.0
+  },
+  {
+    "club": "Raków Czestochowa",
+    "country": "Pol",
+    "coef": 22.25
+  },
+  {
+    "club": "Rayo Vallecano",
+    "country": "Esp",
+    "coef": 22.0
+  },
+  {
+    "club": "Jagiellonia Bialystok",
+    "country": "Pol",
+    "coef": 22.0
+  },
+  {
+    "club": "Partizan Belgrade",
+    "country": "Srb",
+    "coef": 22.0
+  },
+  {
+    "club": "Molde FK",
+    "country": "Nor",
+    "coef": 21.75
+  },
+  {
+    "club": "RC Strasbourg",
+    "country": "Fra",
+    "coef": 21.5
+  },
+  {
+    "club": "Omonia Nicosia",
+    "country": "Cyp",
+    "coef": 21.25
+  },
+  {
+    "club": "FC Lugano",
+    "country": "Sui",
+    "coef": 21.25
+  },
+  {
+    "club": "LASK",
+    "country": "Aut",
+    "coef": 21.0
+  },
+  {
+    "club": "AEK Larnaca",
+    "country": "Cyp",
+    "coef": 20.25
+  },
+  {
+    "club": "OGC Nice",
+    "country": "Fra",
+    "coef": 20.0
+  },
+  {
+    "club": "Sheriff Tiraspol",
+    "country": "Mol",
+    "coef": 20.0
+  },
+  {
+    "club": "Istanbul Basaksehir",
+    "country": "Tur",
+    "coef": 19.5
+  },
+  {
+    "club": "Celta de Vigo",
+    "country": "Esp",
+    "coef": 19.409
+  },
+  {
+    "club": "Girona FC",
+    "country": "Esp",
+    "coef": 19.409
+  },
+  {
+    "club": "Osasuna",
+    "country": "Esp",
+    "coef": 19.409
+  },
+  {
+    "club": "Shamrock Rovers",
+    "country": "Irl",
+    "coef": 19.375
+  },
+  {
+    "club": "Vitória Guimarães",
+    "country": "Por",
+    "coef": 18.75
+  },
+  {
+    "club": "NK Rijeka",
+    "country": "Cro",
+    "coef": 18.625
+  },
+  {
+    "club": "FSV Mainz 05",
+    "country": "Ger",
+    "coef": 18.58
+  },
+  {
+    "club": "1.FC Heidenheim",
+    "country": "Ger",
+    "coef": 18.58
+  },
+  {
+    "club": "1899 Hoffenheim",
+    "country": "Ger",
+    "coef": 18.58
+  },
+  {
+    "club": "1.FC Köln",
+    "country": "Ger",
+    "coef": 18.58
+  },
+  {
+    "club": "VfL Wolfsburg",
+    "country": "Ger",
+    "coef": 18.58
+  },
+  {
+    "club": "Olimpija Ljubljana",
+    "country": "Slo",
+    "coef": 18.375
+  },
+  {
+    "club": "Dynamo Kyiv",
+    "country": "Ukr",
+    "coef": 17.5
+  },
+  {
+    "club": "CFR Cluj",
+    "country": "Rom",
+    "coef": 17.5
+  },
+  {
+    "club": "Maccabi Haifa",
+    "country": "Isr",
+    "coef": 17.5
+  },
+  {
+    "club": "Stade Brestois",
+    "country": "Fra",
+    "coef": 16.75
+  },
+  {
+    "club": "RC Lens",
+    "country": "Fra",
+    "coef": 16.699
+  },
+  {
+    "club": "Toulouse FC",
+    "country": "Fra",
+    "coef": 16.699
+  },
+  {
+    "club": "FC Nantes",
+    "country": "Fra",
+    "coef": 16.699
+  },
+  {
+    "club": "Besiktas",
+    "country": "Tur",
+    "coef": 15.5
+  },
+  {
+    "club": "Malmö FF",
+    "country": "Swe",
+    "coef": 15.0
+  },
+  {
+    "club": "APOEL Nicosia",
+    "country": "Cyp",
+    "coef": 14.75
+  },
+  {
+    "club": "CD Santa Clara",
+    "country": "Por",
+    "coef": 14.633
+  },
+  {
+    "club": "FC Arouca",
+    "country": "Por",
+    "coef": 14.633
+  },
+  {
+    "club": "Gil Vicente",
+    "country": "Por",
+    "coef": 14.633
+  },
+  {
+    "club": "Paços de Ferreira",
+    "country": "Por",
+    "coef": 14.633
+  },
+  {
+    "club": "KuPS Kuopio",
+    "country": "Fin",
+    "coef": 14.0
+  },
+  {
+    "club": "HJK Helsinki",
+    "country": "Fin",
+    "coef": 14.0
+  },
+  {
+    "club": "Hapoel Beer-Sheva",
+    "country": "Isr",
+    "coef": 14.0
+  },
+  {
+    "club": "FC Drita",
+    "country": "Kos",
+    "coef": 13.625
+  },
+  {
+    "club": "Go Ahead Eagles",
+    "country": "Ned",
+    "coef": 13.585
+  },
+  {
+    "club": "FC Utrecht",
+    "country": "Ned",
+    "coef": 13.585
+  },
+  {
+    "club": "FC Twente Enschede",
+    "country": "Ned",
+    "coef": 13.585
+  },
+  {
+    "club": "Vitesse Arnhem",
+    "country": "Ned",
+    "coef": 13.585
+  },
+  {
+    "club": "Lincoln Red Imps",
+    "country": "Gib",
+    "coef": 13.5
+  },
+  {
+    "club": "Zrinjski Mostar",
+    "country": "Bos",
+    "coef": 13.25
+  },
+  {
+    "club": "Borac Banja Luka",
+    "country": "Bos",
+    "coef": 13.125
+  },
+  {
+    "club": "Cercle Brugge",
+    "country": "Bel",
+    "coef": 12.75
+  },
+  {
+    "club": "RFS Riga",
+    "country": "Lat",
+    "coef": 12.5
+  },
+  {
+    "club": "Servette FC Genève",
+    "country": "Sui",
+    "coef": 12.5
+  },
+  {
+    "club": "FK Astana",
+    "country": "Kaz",
+    "coef": 12.5
+  },
+  {
+    "club": "Royal Antwerp",
+    "country": "Bel",
+    "coef": 12.5
+  },
+  {
+    "club": "Sivasspor",
+    "country": "Tur",
+    "coef": 12.5
+  },
+  {
+    "club": "Charleroi",
+    "country": "Bel",
+    "coef": 12.45
+  },
+  {
+    "club": "SK Brann Bergen",
+    "country": "Nor",
+    "coef": 12.25
+  },
+  {
+    "club": "Breidablik",
+    "country": "Isl",
+    "coef": 12.0
+  },
+  {
+    "club": "Zalgiris Vilnius",
+    "country": "Lit",
+    "coef": 12.0
+  },
+  {
+    "club": "SC Dnipro-1",
+    "country": "Ukr",
+    "coef": 12.0
+  },
+  {
+    "club": "Zorya Luhansk",
+    "country": "Ukr",
+    "coef": 12.0
+  },
+  {
+    "club": "Spartak Moscow",
+    "country": "Rus",
+    "coef": 12.0
+  },
+  {
+    "club": "Vikingur Reykjavik",
+    "country": "Isl",
+    "coef": 11.75
+  },
+  {
+    "club": "Hearts FC",
+    "country": "Sco",
+    "coef": 11.5
+  },
+  {
+    "club": "Samsunspor",
+    "country": "Tur",
+    "coef": 11.125
+  },
+  {
+    "club": "Kairat Almaty",
+    "country": "Kaz",
+    "coef": 11.0
+  },
+  {
+    "club": "IF Elfsborg",
+    "country": "Swe",
+    "coef": 11.0
+  },
+  {
+    "club": "Trabzonspor",
+    "country": "Tur",
+    "coef": 11.0
+  },
+  {
+    "club": "Shkendija Tetovo",
+    "country": "Mac",
+    "coef": 10.875
+  },
+  {
+    "club": "FC Noah",
+    "country": "Arm",
+    "coef": 10.75
+  },
+  {
+    "club": "Universitatea Craiova",
+    "country": "Rom",
+    "coef": 10.5
+  },
+  {
+    "club": "Riga FC",
+    "country": "Lat",
+    "coef": 10.5
+  },
+  {
+    "club": "KI Klaksvik",
+    "country": "Far",
+    "coef": 10.5
+  },
+  {
+    "club": "Spartak Trnava",
+    "country": "Svk",
+    "coef": 10.5
+  },
+  {
+    "club": "Adana Demirspor",
+    "country": "Tur",
+    "coef": 10.375
+  },
+  {
+    "club": "Konyaspor",
+    "country": "Tur",
+    "coef": 10.375
+  },
+  {
+    "club": "Lausanne Sports",
+    "country": "Sui",
+    "coef": 10.0
+  },
+  {
+    "club": "BK Häcken",
+    "country": "Swe",
+    "coef": 10.0
+  },
+  {
+    "club": "Aberdeen",
+    "country": "Sco",
+    "coef": 10.0
+  },
+  {
+    "club": "FC Ballkani",
+    "country": "Kos",
+    "coef": 10.0
+  },
+  {
+    "club": "Hajduk Split",
+    "country": "Cro",
+    "coef": 10.0
+  },
+  {
+    "club": "Pyunik Yerevan",
+    "country": "Arm",
+    "coef": 10.0
+  },
+  {
+    "club": "NK Maribor",
+    "country": "Slo",
+    "coef": 10.0
+  },
+  {
+    "club": "Flora Tallinn",
+    "country": "Est",
+    "coef": 10.0
+  },
+  {
+    "club": "Sigma Olomouc",
+    "country": "Cze",
+    "coef": 9.705
+  },
+  {
+    "club": "Baník Ostrava",
+    "country": "Cze",
+    "coef": 9.705
+  },
+  {
+    "club": "Mladá Boleslav",
+    "country": "Cze",
+    "coef": 9.705
+  },
+  {
+    "club": "Bohemians Praha",
+    "country": "Cze",
+    "coef": 9.705
+  },
+  {
+    "club": "1.FC Slovácko",
+    "country": "Cze",
+    "coef": 9.705
+  },
+  {
+    "club": "FK Jablonec",
+    "country": "Cze",
+    "coef": 9.705
+  },
+  {
+    "club": "Aris Thessaloniki",
+    "country": "Gre",
+    "coef": 9.682
+  },
+  {
+    "club": "Brøndby IF",
+    "country": "Den",
+    "coef": 9.5
+  },
+  {
+    "club": "Linfield Belfast",
+    "country": "Nir",
+    "coef": 9.5
+  },
+  {
+    "club": "Austria Wien",
+    "country": "Aut",
+    "coef": 9.5
+  },
+  {
+    "club": "Wisla Kraków",
+    "country": "Pol",
+    "coef": 9.35
+  },
+  {
+    "club": "Slask Wroclaw",
+    "country": "Pol",
+    "coef": 9.35
+  },
+  {
+    "club": "Pogon Szczecin",
+    "country": "Pol",
+    "coef": 9.35
+  },
+  {
+    "club": "Lechia Gdansk",
+    "country": "Pol",
+    "coef": 9.35
+  },
+  {
+    "club": "Larne FC",
+    "country": "Nir",
+    "coef": 9.0
+  },
+  {
+    "club": "Petrocub Hîncesti",
+    "country": "Mol",
+    "coef": 9.0
+  },
+  {
+    "club": "The New Saints",
+    "country": "Wal",
+    "coef": 9.0
+  },
+  {
+    "club": "Hamrun Spartans",
+    "country": "Mlt",
+    "coef": 8.5
+  },
+  {
+    "club": "FC Vaduz",
+    "country": "Lie",
+    "coef": 8.5
+  },
+  {
+    "club": "Silkeborg IF",
+    "country": "Den",
+    "coef": 8.421
+  },
+  {
+    "club": "FC Nordsjælland",
+    "country": "Den",
+    "coef": 8.421
+  },
+  {
+    "club": "AGF Aarhus",
+    "country": "Den",
+    "coef": 8.421
+  },
+  {
+    "club": "Viborg FF",
+    "country": "Den",
+    "coef": 8.421
+  },
+  {
+    "club": "Randers FC",
+    "country": "Den",
+    "coef": 8.421
+  },
+  {
+    "club": "Rosenborg BK",
+    "country": "Nor",
+    "coef": 8.247
+  },
+  {
+    "club": "Fredrikstad FK",
+    "country": "Nor",
+    "coef": 8.247
+  },
+  {
+    "club": "Viking Stavanger",
+    "country": "Nor",
+    "coef": 8.247
+  },
+  {
+    "club": "Tromsø IL",
+    "country": "Nor",
+    "coef": 8.247
+  },
+  {
+    "club": "Lillestrøm SK",
+    "country": "Nor",
+    "coef": 8.247
+  },
+  {
+    "club": "Vålerengens IF",
+    "country": "Nor",
+    "coef": 8.247
+  },
+  {
+    "club": "TSC Backa Topola",
+    "country": "Srb",
+    "coef": 8.125
+  },
+  {
+    "club": "F91 Dudelange",
+    "country": "Lux",
+    "coef": 8.0
+  },
+  {
+    "club": "Tobol Kustanai",
+    "country": "Kaz",
+    "coef": 8.0
+  },
+  {
+    "club": "Zenit St. Petersburg",
+    "country": "Rus",
+    "coef": 8.0
+  },
+  {
+    "club": "St. Patrick's Athletic",
+    "country": "Irl",
+    "coef": 7.5
+  },
+  {
+    "club": "Milsami Orhei",
+    "country": "Mol",
+    "coef": 7.5
+  },
+  {
+    "club": "Levadia Tallinn",
+    "country": "Est",
+    "coef": 7.5
+  },
+  {
+    "club": "Paide Linnameeskond",
+    "country": "Est",
+    "coef": 7.5
+  },
+  {
+    "club": "Inter Club d'Escaldes",
+    "country": "And",
+    "coef": 7.5
+  },
+  {
+    "club": "Buducnost Podgorica",
+    "country": "Mon",
+    "coef": 7.5
+  },
+  {
+    "club": "Partizani Tirana",
+    "country": "Alb",
+    "coef": 7.5
+  },
+  {
+    "club": "NK Osijek",
+    "country": "Cro",
+    "coef": 7.5
+  },
+  {
+    "club": "Aris Limassol",
+    "country": "Cyp",
+    "coef": 7.138
+  },
+  {
+    "club": "Apollon Limassol",
+    "country": "Cyp",
+    "coef": 7.138
+  },
+  {
+    "club": "Anorthosis Famagusta",
+    "country": "Cyp",
+    "coef": 7.138
+  },
+  {
+    "club": "AEL Limassol",
+    "country": "Cyp",
+    "coef": 7.138
+  },
+  {
+    "club": "Levski Sofia",
+    "country": "Bul",
+    "coef": 7.0
+  },
+  {
+    "club": "Hibernian",
+    "country": "Sco",
+    "coef": 7.0
+  },
+  {
+    "club": "Ararat-Armenia",
+    "country": "Arm",
+    "coef": 7.0
+  },
+  {
+    "club": "Puskás Akadémia",
+    "country": "Hun",
+    "coef": 7.0
+  },
+  {
+    "club": "HB Torshavn",
+    "country": "Far",
+    "coef": 7.0
+  },
+  {
+    "club": "FC Sankt Gallen",
+    "country": "Sui",
+    "coef": 6.94
+  },
+  {
+    "club": "FC Zürich",
+    "country": "Sui",
+    "coef": 6.94
+  },
+  {
+    "club": "FC Luzern",
+    "country": "Sui",
+    "coef": 6.94
+  },
+  {
+    "club": "Wolfsberger AC",
+    "country": "Aut",
+    "coef": 6.77
+  },
+  {
+    "club": "Differdange 03",
+    "country": "Lux",
+    "coef": 6.5
+  },
+  {
+    "club": "Dinamo Minsk",
+    "country": "Bls",
+    "coef": 6.5
+  },
+  {
+    "club": "Vllaznia Shkodër",
+    "country": "Alb",
+    "coef": 6.5
+  },
+  {
+    "club": "FK Panevezys",
+    "country": "Lit",
+    "coef": 6.5
+  },
+  {
+    "club": "Cukaricki Belgrade",
+    "country": "Srb",
+    "coef": 6.5
+  },
+  {
+    "club": "Neftchi Baku",
+    "country": "Azb",
+    "coef": 6.5
+  },
+  {
+    "club": "CSKA Sofia",
+    "country": "Bul",
+    "coef": 6.5
+  },
+  {
+    "club": "Dundee United",
+    "country": "Sco",
+    "coef": 6.41
+  },
+  {
+    "club": "Kilmarnock",
+    "country": "Sco",
+    "coef": 6.41
+  },
+  {
+    "club": "St. Mirren",
+    "country": "Sco",
+    "coef": 6.41
+  },
+  {
+    "club": "Motherwell",
+    "country": "Sco",
+    "coef": 6.41
+  },
+  {
+    "club": "St. Johnstone",
+    "country": "Sco",
+    "coef": 6.41
+  },
+  {
+    "club": "Neman Grodno",
+    "country": "Bls",
+    "coef": 6.0
+  },
+  {
+    "club": "Sabah FK",
+    "country": "Azb",
+    "coef": 6.0
+  },
+  {
+    "club": "Víkingur",
+    "country": "Far",
+    "coef": 6.0
+  },
+  {
+    "club": "Kauno Zalgiris",
+    "country": "Lit",
+    "coef": 6.0
+  },
+  {
+    "club": "Hammarby IF",
+    "country": "Swe",
+    "coef": 6.0
+  },
+  {
+    "club": "Sutjeska Niksic",
+    "country": "Mon",
+    "coef": 6.0
+  },
+  {
+    "club": "La Fiorita",
+    "country": "Sma",
+    "coef": 6.0
+  },
+  {
+    "club": "DAC Dunajska Streda",
+    "country": "Svk",
+    "coef": 6.0
+  },
+  {
+    "club": "Dinamo Batumi",
+    "country": "Geo",
+    "coef": 6.0
+  },
+  {
+    "club": "Sepsi OSK",
+    "country": "Rom",
+    "coef": 6.0
+  },
+  {
+    "club": "AIK Stockholm",
+    "country": "Swe",
+    "coef": 5.925
+  },
+  {
+    "club": "Kalmar FF",
+    "country": "Swe",
+    "coef": 5.925
+  },
+  {
+    "club": "NK Varazdin",
+    "country": "Cro",
+    "coef": 5.631
+  },
+  {
+    "club": "Beitar Jerusalem",
+    "country": "Isr",
+    "coef": 5.5
+  },
+  {
+    "club": "Zira FK",
+    "country": "Azb",
+    "coef": 5.5
+  },
+  {
+    "club": "Decic Tuzi",
+    "country": "Mon",
+    "coef": 5.5
+  },
+  {
+    "club": "Torpedo Zhodino",
+    "country": "Bls",
+    "coef": 5.5
+  },
+  {
+    "club": "Dila Gori",
+    "country": "Geo",
+    "coef": 5.5
+  },
+  {
+    "club": "MSK Zilina",
+    "country": "Svk",
+    "coef": 5.5
+  },
+  {
+    "club": "Hibernians FC",
+    "country": "Mlt",
+    "coef": 5.5
+  },
+  {
+    "club": "Vojvodina Novi Sad",
+    "country": "Srb",
+    "coef": 5.5
+  },
+  {
+    "club": "FC Fehérvár",
+    "country": "Hun",
+    "coef": 5.5
+  },
+  {
+    "club": "Maccabi Petah-Tikva",
+    "country": "Isr",
+    "coef": 5.5
+  },
+  {
+    "club": "BATE Borisov",
+    "country": "Bls",
+    "coef": 5.5
+  },
+  {
+    "club": "Gzira United",
+    "country": "Mlt",
+    "coef": 5.5
+  },
+  {
+    "club": "FK Shkupi",
+    "country": "Mac",
+    "coef": 5.5
+  },
+  {
+    "club": "Maccabi Netanya",
+    "country": "Isr",
+    "coef": 5.5
+  },
+  {
+    "club": "MS Ashdod",
+    "country": "Isr",
+    "coef": 5.5
+  },
+  {
+    "club": "ETO Györ",
+    "country": "Hun",
+    "coef": 5.437
+  },
+  {
+    "club": "Paksi FC",
+    "country": "Hun",
+    "coef": 5.437
+  },
+  {
+    "club": "DVSC Debrecen",
+    "country": "Hun",
+    "coef": 5.437
+  },
+  {
+    "club": "Kecskeméti TE",
+    "country": "Hun",
+    "coef": 5.437
+  },
+  {
+    "club": "Zalaegerszegi TE",
+    "country": "Hun",
+    "coef": 5.437
+  },
+  {
+    "club": "Kisvárda FC",
+    "country": "Hun",
+    "coef": 5.437
+  },
+  {
+    "club": "Újpest TE",
+    "country": "Hun",
+    "coef": 5.437
+  },
+  {
+    "club": "Polissya Zhytomyr",
+    "country": "Ukr",
+    "coef": 5.182
+  },
+  {
+    "club": "FC Oleksandriya",
+    "country": "Ukr",
+    "coef": 5.182
+  },
+  {
+    "club": "Kryvbas Kryviy Rih",
+    "country": "Ukr",
+    "coef": 5.182
+  },
+  {
+    "club": "Vorskla Poltava",
+    "country": "Ukr",
+    "coef": 5.182
+  },
+  {
+    "club": "Kolos Kovalivka",
+    "country": "Ukr",
+    "coef": 5.182
+  },
+  {
+    "club": "Radnicki 1923",
+    "country": "Srb",
+    "coef": 5.15
+  },
+  {
+    "club": "Novi Pazar",
+    "country": "Srb",
+    "coef": 5.15
+  },
+  {
+    "club": "Radnicki Nis",
+    "country": "Srb",
+    "coef": 5.15
+  },
+  {
+    "club": "Universitatea Cluj",
+    "country": "Rom",
+    "coef": 5.05
+  },
+  {
+    "club": "Corvinul Hunedoara",
+    "country": "Rom",
+    "coef": 5.05
+  },
+  {
+    "club": "Farul Constanta",
+    "country": "Rom",
+    "coef": 5.05
+  },
+  {
+    "club": "Iberia 1999",
+    "country": "Geo",
+    "coef": 5.0
+  },
+  {
+    "club": "FK Sarajevo",
+    "country": "Bos",
+    "coef": 5.0
+  },
+  {
+    "club": "Atlètic Club d'Escaldes",
+    "country": "And",
+    "coef": 5.0
+  },
+  {
+    "club": "St Joseph's FC",
+    "country": "Gib",
+    "coef": 5.0
+  },
+  {
+    "club": "FC Santa Coloma",
+    "country": "And",
+    "coef": 5.0
+  },
+  {
+    "club": "Urartu FC",
+    "country": "Arm",
+    "coef": 5.0
+  },
+  {
+    "club": "FC Struga",
+    "country": "Mac",
+    "coef": 5.0
+  },
+  {
+    "club": "B36 Torshavn",
+    "country": "Far",
+    "coef": 5.0
+  },
+  {
+    "club": "Dinamo Tbilisi",
+    "country": "Geo",
+    "coef": 5.0
+  },
+  {
+    "club": "Alashkert FC",
+    "country": "Arm",
+    "coef": 5.0
+  },
+  {
+    "club": "NK Koper",
+    "country": "Slo",
+    "coef": 4.893
+  },
+  {
+    "club": "NK Bravo",
+    "country": "Slo",
+    "coef": 4.893
+  },
+  {
+    "club": "NK Domzale",
+    "country": "Slo",
+    "coef": 4.893
+  },
+  {
+    "club": "Mura Murska Sobota",
+    "country": "Slo",
+    "coef": 4.893
+  },
+  {
+    "club": "Araz Nakhchivan",
+    "country": "Azb",
+    "coef": 4.587
+  },
+  {
+    "club": "Sumgayit FK",
+    "country": "Azb",
+    "coef": 4.587
+  },
+  {
+    "club": "Gabala FK",
+    "country": "Azb",
+    "coef": 4.587
+  },
+  {
+    "club": "Kesla FK",
+    "country": "Azb",
+    "coef": 4.587
+  },
+  {
+    "club": "Lokomotiv Moscow",
+    "country": "Rus",
+    "coef": 4.526
+  },
+  {
+    "club": "FC Sochi",
+    "country": "Rus",
+    "coef": 4.526
+  },
+  {
+    "club": "Rubin Kazan",
+    "country": "Rus",
+    "coef": 4.526
+  },
+  {
+    "club": "Egnatia Rrogozhinë",
+    "country": "Alb",
+    "coef": 4.5
+  },
+  {
+    "club": "Zimbru Chisinau",
+    "country": "Mol",
+    "coef": 4.5
+  },
+  {
+    "club": "Torpedo Kutaisi",
+    "country": "Geo",
+    "coef": 4.5
+  },
+  {
+    "club": "Valur Reykjavik",
+    "country": "Isl",
+    "coef": 4.5
+  },
+  {
+    "club": "FK Aktobe",
+    "country": "Kaz",
+    "coef": 4.5
+  },
+  {
+    "club": "Ordabasy Shymkent",
+    "country": "Kaz",
+    "coef": 4.5
+  },
+  {
+    "club": "FK Auda",
+    "country": "Lat",
+    "coef": 4.5
+  },
+  {
+    "club": "FCB Magpies",
+    "country": "Gib",
+    "coef": 4.5
+  },
+  {
+    "club": "Tre Penne",
+    "country": "Sma",
+    "coef": 4.5
+  },
+  {
+    "club": "Velez Mostar",
+    "country": "Bos",
+    "coef": 4.5
+  },
+  {
+    "club": "Valmieras FK",
+    "country": "Lat",
+    "coef": 4.5
+  },
+  {
+    "club": "FC Kosice",
+    "country": "Svk",
+    "coef": 4.475
+  },
+  {
+    "club": "MFK Ruzomberok",
+    "country": "Svk",
+    "coef": 4.475
+  },
+  {
+    "club": "Arda Kardzhali",
+    "country": "Bul",
+    "coef": 4.212
+  },
+  {
+    "club": "Cherno More Varna",
+    "country": "Bul",
+    "coef": 4.212
+  },
+  {
+    "club": "CSKA 1948 Sofia",
+    "country": "Bul",
+    "coef": 4.212
+  },
+  {
+    "club": "Botev Plovdiv",
+    "country": "Bul",
+    "coef": 4.212
+  },
+  {
+    "club": "Lokomotiv Plovdiv",
+    "country": "Bul",
+    "coef": 4.212
+  },
+  {
+    "club": "Shelbourne",
+    "country": "Irl",
+    "coef": 4.0
+  },
+  {
+    "club": "AC Virtus",
+    "country": "Sma",
+    "coef": 4.0
+  },
+  {
+    "club": "Floriana",
+    "country": "Mlt",
+    "coef": 4.0
+  },
+  {
+    "club": "Derry City",
+    "country": "Irl",
+    "coef": 4.0
+  },
+  {
+    "club": "KF Tirana",
+    "country": "Alb",
+    "coef": 4.0
+  },
+  {
+    "club": "Crusaders Belfast",
+    "country": "Nir",
+    "coef": 4.0
+  },
+  {
+    "club": "FK Liepaja",
+    "country": "Lat",
+    "coef": 4.0
+  },
+  {
+    "club": "Ilves Tampere",
+    "country": "Fin",
+    "coef": 3.5
+  },
+  {
+    "club": "KA Akureyri",
+    "country": "Isl",
+    "coef": 3.5
+  },
+  {
+    "club": "FC Prishtina",
+    "country": "Kos",
+    "coef": 3.5
+  },
+  {
+    "club": "Cliftonville",
+    "country": "Nir",
+    "coef": 3.5
+  },
+  {
+    "club": "Birkirkara",
+    "country": "Mlt",
+    "coef": 3.5
+  },
+  {
+    "club": "Racing Union Luxembourg",
+    "country": "Lux",
+    "coef": 3.5
+  },
+  {
+    "club": "UE Santa Coloma",
+    "country": "And",
+    "coef": 3.5
+  },
+  {
+    "club": "KF Llapi",
+    "country": "Kos",
+    "coef": 3.5
+  },
+  {
+    "club": "Connah's Quay",
+    "country": "Wal",
+    "coef": 3.5
+  },
+  {
+    "club": "Dundalk",
+    "country": "Irl",
+    "coef": 3.5
+  },
+  {
+    "club": "Shakhtior Saligorsk",
+    "country": "Bls",
+    "coef": 3.5
+  },
+  {
+    "club": "KF Laçi",
+    "country": "Alb",
+    "coef": 3.5
+  },
+  {
+    "club": "CS Fola Esch",
+    "country": "Lux",
+    "coef": 3.5
+  },
+  {
+    "club": "Sligo Rovers",
+    "country": "Irl",
+    "coef": 3.468
+  },
+  {
+    "club": "Bohemians Dublin",
+    "country": "Irl",
+    "coef": 3.468
+  },
+  {
+    "club": "Stjarnan FC",
+    "country": "Isl",
+    "coef": 3.304
+  },
+  {
+    "club": "KR Reykjavik",
+    "country": "Isl",
+    "coef": 3.304
+  },
+  {
+    "club": "FH Hafnarfjardar",
+    "country": "Isl",
+    "coef": 3.304
+  },
+  {
+    "club": "Ararat Yerevan",
+    "country": "Arm",
+    "coef": 3.012
+  },
+  {
+    "club": "Progrès Niederkorn",
+    "country": "Lux",
+    "coef": 3.0
+  },
+  {
+    "club": "Bala Town",
+    "country": "Wal",
+    "coef": 3.0
+  },
+  {
+    "club": "Swift Hesperange",
+    "country": "Lux",
+    "coef": 3.0
+  },
+  {
+    "club": "Europa FC",
+    "country": "Gib",
+    "coef": 3.0
+  },
+  {
+    "club": "Suduva Marijampole",
+    "country": "Lit",
+    "coef": 3.0
+  },
+  {
+    "club": "Sfântul Gheorghe",
+    "country": "Mol",
+    "coef": 2.925
+  },
+  {
+    "club": "SJK Seinäjoki",
+    "country": "Fin",
+    "coef": 2.8
+  },
+  {
+    "club": "VPS Vaasa",
+    "country": "Fin",
+    "coef": 2.8
+  },
+  {
+    "club": "Honka Espoo",
+    "country": "Fin",
+    "coef": 2.8
+  },
+  {
+    "club": "Haka Valkeakoski",
+    "country": "Fin",
+    "coef": 2.8
+  },
+  {
+    "club": "Inter Turku",
+    "country": "Fin",
+    "coef": 2.8
+  },
+  {
+    "club": "KF Malisheva",
+    "country": "Kos",
+    "coef": 2.797
+  },
+  {
+    "club": "KF Dukagjini",
+    "country": "Kos",
+    "coef": 2.797
+  },
+  {
+    "club": "SC Gjilani",
+    "country": "Kos",
+    "coef": 2.797
+  },
+  {
+    "club": "FK Kyzylzhar",
+    "country": "Kaz",
+    "coef": 2.75
+  },
+  {
+    "club": "Shakhtyor Karaganda",
+    "country": "Kaz",
+    "coef": 2.75
+  },
+  {
+    "club": "Zeljeznicar Sarajevo",
+    "country": "Bos",
+    "coef": 2.743
+  },
+  {
+    "club": "Tuzla City",
+    "country": "Bos",
+    "coef": 2.743
+  },
+  {
+    "club": "Siroki Brijeg",
+    "country": "Bos",
+    "coef": 2.743
+  },
+  {
+    "club": "BFC Daugavpils",
+    "country": "Lat",
+    "coef": 2.575
+  },
+  {
+    "club": "Dinamo Tirana",
+    "country": "Alb",
+    "coef": 2.5
+  },
+  {
+    "club": "UNA Strassen",
+    "country": "Lux",
+    "coef": 2.5
+  },
+  {
+    "club": "Haverfordwest County",
+    "country": "Wal",
+    "coef": 2.5
+  },
+  {
+    "club": "Tre Fiori",
+    "country": "Sma",
+    "coef": 2.5
+  },
+  {
+    "club": "Dynamo Brest",
+    "country": "Bls",
+    "coef": 2.5
+  },
+  {
+    "club": "Makedonija GjP",
+    "country": "Mac",
+    "coef": 2.5
+  },
+  {
+    "club": "Newtown",
+    "country": "Wal",
+    "coef": 2.5
+  },
+  {
+    "club": "FC Hegelmann",
+    "country": "Lit",
+    "coef": 2.0
+  },
+  {
+    "club": "Penybont",
+    "country": "Wal",
+    "coef": 2.0
+  },
+  {
+    "club": "NSI Runavik",
+    "country": "Far",
+    "coef": 2.0
+  },
+  {
+    "club": "Sileks Kratovo",
+    "country": "Mac",
+    "coef": 2.0
+  },
+  {
+    "club": "Mornar Bar",
+    "country": "Mon",
+    "coef": 2.0
+  },
+  {
+    "club": "Glentoran",
+    "country": "Nir",
+    "coef": 2.0
+  },
+  {
+    "club": "Teuta Durrës",
+    "country": "Alb",
+    "coef": 2.0
+  },
+  {
+    "club": "Sliema Wanderers",
+    "country": "Mlt",
+    "coef": 1.8
+  },
+  {
+    "club": "Marsaxlokk",
+    "country": "Mlt",
+    "coef": 1.8
+  },
+  {
+    "club": "Balzan FC",
+    "country": "Mlt",
+    "coef": 1.8
+  },
+  {
+    "club": "Mosta FC",
+    "country": "Mlt",
+    "coef": 1.8
+  },
+  {
+    "club": "Kalju Nomme",
+    "country": "Est",
+    "coef": 1.641
+  },
+  {
+    "club": "Kalev Tallinn",
+    "country": "Est",
+    "coef": 1.641
+  },
+  {
+    "club": "Trans Narva",
+    "country": "Est",
+    "coef": 1.641
+  },
+  {
+    "club": "Vardar Skopje",
+    "country": "Mac",
+    "coef": 1.551
+  },
+  {
+    "club": "Rabotnicki Skopje",
+    "country": "Mac",
+    "coef": 1.551
+  },
+  {
+    "club": "Tikves Kavadarci",
+    "country": "Mac",
+    "coef": 1.551
+  },
+  {
+    "club": "Akademija Pandev",
+    "country": "Mac",
+    "coef": 1.551
+  },
+  {
+    "club": "Banga Gargzdai",
+    "country": "Lit",
+    "coef": 1.55
+  },
+  {
+    "club": "Transinvest Vilnius",
+    "country": "Lit",
+    "coef": 1.55
+  },
+  {
+    "club": "FA Siauliai",
+    "country": "Lit",
+    "coef": 1.55
+  },
+  {
+    "club": "Dungannon Swifts",
+    "country": "Nir",
+    "coef": 1.5
+  },
+  {
+    "club": "Spaeri Tbilisi",
+    "country": "Geo",
+    "coef": 1.5
+  },
+  {
+    "club": "Caernarfon Town",
+    "country": "Wal",
+    "coef": 1.5
+  },
+  {
+    "club": "FC Gomel",
+    "country": "Bls",
+    "coef": 1.5
+  },
+  {
+    "club": "Folgore",
+    "country": "Sma",
+    "coef": 1.5
+  },
+  {
+    "club": "Coleraine",
+    "country": "Nir",
+    "coef": 1.45
+  },
+  {
+    "club": "Mons Calpe",
+    "country": "Gib",
+    "coef": 1.424
+  },
+  {
+    "club": "Sant Julià",
+    "country": "And",
+    "coef": 1.366
+  },
+  {
+    "club": "Isloch Minsk Raion",
+    "country": "Bls",
+    "coef": 1.325
+  },
+  {
+    "club": "Arsenal Tivat",
+    "country": "Mon",
+    "coef": 1.316
+  },
+  {
+    "club": "Iskra Danilovgrad",
+    "country": "Mon",
+    "coef": 1.316
+  },
+  {
+    "club": "FK Podgorica",
+    "country": "Mon",
+    "coef": 1.316
+  },
+  {
+    "club": "Gagra Tbilisi",
+    "country": "Geo",
+    "coef": 1.2
+  },
+  {
+    "club": "Cosmos",
+    "country": "Sma",
+    "coef": 1.0
+  }
+]

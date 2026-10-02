@@ -1,0 +1,197 @@
+[
+  {
+    "season": "ucl-24-25",
+    "k": 5,
+    "M": 9,
+    "ratio": 4.0,
+    "kind": "weak-link",
+    "cluster": [
+      "Bayer Leverkusen",
+      "Atlético Madrid",
+      "Feyenoord",
+      "Red Bull Salzburg",
+      "Sparta Prague"
+    ],
+    "mean_coef": 61.7,
+    "actual_top24": 3,
+    "baseline_mean": 3.62,
+    "baseline_std": 0.5993262210114948,
+    "delta_sigma": -1.0344950350305278
+  },
+  {
+    "season": "ucl-24-25",
+    "k": 6,
+    "M": 12,
+    "ratio": 6.733502917851265,
+    "kind": "weak-link",
+    "cluster": [
+      "Bayer Leverkusen",
+      "Atlético Madrid",
+      "Feyenoord",
+      "Red Bull Salzburg",
+      "Sparta Prague",
+      "Brest"
+    ],
+    "mean_coef": 53.64433333333333,
+    "actual_top24": 4,
+    "baseline_mean": 4.14,
+    "baseline_std": 0.7787584005740461,
+    "delta_sigma": -0.1797733416381788
+  },
+  {
+    "season": "ucl-25-26",
+    "k": 5,
+    "M": 9,
+    "ratio": 3.40625,
+    "kind": "balanced",
+    "cluster": [
+      "Ajax",
+      "Benfica",
+      "Chelsea",
+      "Napoli",
+      "Qarabağ"
+    ],
+    "mean_coef": 71.4,
+    "actual_top24": 3,
+    "baseline_mean": 3.32,
+    "baseline_std": 0.8631630813759966,
+    "delta_sigma": -0.37072947963654485
+  },
+  {
+    "season": "ucl-25-26",
+    "k": 6,
+    "M": 11,
+    "ratio": 3.5,
+    "kind": "balanced",
+    "cluster": [
+      "Bodø/Glimt",
+      "Borussia Dortmund",
+      "Juventus",
+      "Manchester City",
+      "Monaco",
+      "Real Madrid"
+    ],
+    "mean_coef": 92.04166666666667,
+    "actual_top24": 6,
+    "baseline_mean": 4.79,
+    "baseline_std": 0.7692971999287284,
+    "delta_sigma": 1.5728641675962172
+  },
+  {
+    "season": "uel-24-25",
+    "k": 5,
+    "M": 9,
+    "ratio": 23.48837209302326,
+    "kind": "weak-link",
+    "cluster": [
+      "Roma",
+      "Tottenham Hotspur",
+      "AZ",
+      "Galatasaray",
+      "IF Elfsborg"
+    ],
+    "mean_coef": 48.160000000000004,
+    "actual_top24": 4,
+    "baseline_mean": 3.2,
+    "baseline_std": 0.7654139963827327,
+    "delta_sigma": 1.0451860088536622
+  },
+  {
+    "season": "uel-24-25",
+    "k": 6,
+    "M": 12,
+    "ratio": 23.48837209302326,
+    "kind": "weak-link",
+    "cluster": [
+      "Roma",
+      "Tottenham Hotspur",
+      "AZ",
+      "Galatasaray",
+      "Athletic Bilbao",
+      "IF Elfsborg"
+    ],
+    "mean_coef": 43.116166666666665,
+    "actual_top24": 5,
+    "baseline_mean": 3.48,
+    "baseline_std": 0.9372213390570224,
+    "delta_sigma": 1.621815399048997
+  },
+  {
+    "season": "uel-25-26",
+    "k": 5,
+    "M": 8,
+    "ratio": 3.0869565217391304,
+    "kind": "balanced",
+    "cluster": [
+      "Feyenoord",
+      "Braga",
+      "Red Star Belgrade",
+      "Celtic",
+      "Sturm Graz"
+    ],
+    "mean_coef": 44.4,
+    "actual_top24": 3,
+    "baseline_mean": 3.09,
+    "baseline_std": 0.6830561152391921,
+    "delta_sigma": -0.13176077044341186
+  },
+  {
+    "season": "uel-25-26",
+    "k": 6,
+    "M": 11,
+    "ratio": 2.468373958654736,
+    "kind": "balanced",
+    "cluster": [
+      "Red Bull Salzburg",
+      "Aston Villa",
+      "Maccabi Tel Aviv",
+      "Basel",
+      "SC Freiburg",
+      "Bologna"
+    ],
+    "mean_coef": 35.532666666666664,
+    "actual_top24": 3,
+    "baseline_mean": 4.0,
+    "baseline_std": 0.9534625892455924,
+    "delta_sigma": -1.0488088481701514
+  },
+  {
+    "season": "uecl-25-26",
+    "k": 5,
+    "M": 7,
+    "ratio": 7.266666666666667,
+    "kind": "weak-link",
+    "cluster": [
+      "AZ",
+      "Slovan Bratislava",
+      "Rayo Vallecano",
+      "Jagiellonia Białystok",
+      "Shkëndija"
+    ],
+    "mean_coef": 25.677999999999997,
+    "actual_top24": 4,
+    "baseline_mean": 3.6,
+    "baseline_std": 0.5504818825631803,
+    "delta_sigma": 0.7266360849833978
+  },
+  {
+    "season": "uecl-25-26",
+    "k": 6,
+    "M": 10,
+    "ratio": 7.266666666666667,
+    "kind": "weak-link",
+    "cluster": [
+      "AZ",
+      "Slovan Bratislava",
+      "Rayo Vallecano",
+      "Jagiellonia Białystok",
+      "Drita",
+      "Shkëndija"
+    ],
+    "mean_coef": 22.89833333333333,
+    "actual_top24": 5,
+    "baseline_mean": 4.54,
+    "baseline_std": 0.575948931518387,
+    "delta_sigma": 0.7986819226963261
+  }
+]

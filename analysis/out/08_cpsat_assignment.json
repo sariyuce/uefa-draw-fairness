@@ -1,0 +1,13 @@
+{
+  "generators": [
+    1,
+    4,
+    10,
+    17
+  ],
+  "n_matches": 144,
+  "n_violations_strict": 14,
+  "max_same_country_relaxed": 3,
+  "max_same_country_strict": 2,
+  "seed": 42
+}

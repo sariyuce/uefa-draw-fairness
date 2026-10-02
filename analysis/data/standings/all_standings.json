@@ -1,0 +1,1472 @@
+{
+  "ucl-24-25": {
+    "ranked": [
+      "liverpool",
+      "barcelona",
+      "arsenal",
+      "inter-milan",
+      "atletico-madrid",
+      "bayer-leverkusen",
+      "lille",
+      "aston-villa",
+      "atalanta",
+      "borussia-dortmund",
+      "bayern-munich",
+      "real-madrid",
+      "milan",
+      "psv-eindhoven",
+      "paris-saint-germain",
+      "benfica",
+      "monaco",
+      "brest",
+      "feyenoord",
+      "juventus",
+      "celtic",
+      "manchester-city",
+      "sporting-cp",
+      "club-brugge",
+      "dinamo-zagreb",
+      "vfb-stuttgart",
+      "shakhtar-donetsk",
+      "bologna",
+      "red-star-belgrade",
+      "sturm-graz",
+      "sparta-prague",
+      "rb-leipzig",
+      "girona",
+      "red-bull-salzburg",
+      "slovan-bratislava",
+      "young-boys"
+    ],
+    "top24": [
+      "liverpool",
+      "barcelona",
+      "arsenal",
+      "inter-milan",
+      "atletico-madrid",
+      "bayer-leverkusen",
+      "lille",
+      "aston-villa",
+      "atalanta",
+      "borussia-dortmund",
+      "bayern-munich",
+      "real-madrid",
+      "milan",
+      "psv-eindhoven",
+      "paris-saint-germain",
+      "benfica",
+      "monaco",
+      "brest",
+      "feyenoord",
+      "juventus",
+      "celtic",
+      "manchester-city",
+      "sporting-cp",
+      "club-brugge"
+    ],
+    "top8": [
+      "liverpool",
+      "barcelona",
+      "arsenal",
+      "inter-milan",
+      "atletico-madrid",
+      "bayer-leverkusen",
+      "lille",
+      "aston-villa"
+    ],
+    "table": {
+      "real-madrid": {
+        "pts": 15,
+        "gd": 8,
+        "gf": 20,
+        "wins": 5
+      },
+      "manchester-city": {
+        "pts": 11,
+        "gd": 4,
+        "gf": 18,
+        "wins": 3
+      },
+      "bayern-munich": {
+        "pts": 15,
+        "gd": 8,
+        "gf": 20,
+        "wins": 5
+      },
+      "paris-saint-germain": {
+        "pts": 13,
+        "gd": 5,
+        "gf": 14,
+        "wins": 4
+      },
+      "liverpool": {
+        "pts": 21,
+        "gd": 12,
+        "gf": 17,
+        "wins": 7
+      },
+      "inter-milan": {
+        "pts": 19,
+        "gd": 10,
+        "gf": 11,
+        "wins": 6
+      },
+      "borussia-dortmund": {
+        "pts": 15,
+        "gd": 10,
+        "gf": 22,
+        "wins": 5
+      },
+      "rb-leipzig": {
+        "pts": 3,
+        "gd": -7,
+        "gf": 8,
+        "wins": 1
+      },
+      "barcelona": {
+        "pts": 19,
+        "gd": 15,
+        "gf": 28,
+        "wins": 6
+      },
+      "bayer-leverkusen": {
+        "pts": 16,
+        "gd": 8,
+        "gf": 15,
+        "wins": 5
+      },
+      "atletico-madrid": {
+        "pts": 18,
+        "gd": 8,
+        "gf": 20,
+        "wins": 6
+      },
+      "atalanta": {
+        "pts": 15,
+        "gd": 14,
+        "gf": 20,
+        "wins": 4
+      },
+      "juventus": {
+        "pts": 12,
+        "gd": 2,
+        "gf": 9,
+        "wins": 3
+      },
+      "benfica": {
+        "pts": 13,
+        "gd": 4,
+        "gf": 16,
+        "wins": 4
+      },
+      "arsenal": {
+        "pts": 19,
+        "gd": 13,
+        "gf": 16,
+        "wins": 6
+      },
+      "club-brugge": {
+        "pts": 11,
+        "gd": -4,
+        "gf": 7,
+        "wins": 3
+      },
+      "shakhtar-donetsk": {
+        "pts": 7,
+        "gd": -8,
+        "gf": 8,
+        "wins": 2
+      },
+      "milan": {
+        "pts": 15,
+        "gd": 3,
+        "gf": 14,
+        "wins": 5
+      },
+      "feyenoord": {
+        "pts": 13,
+        "gd": -3,
+        "gf": 18,
+        "wins": 4
+      },
+      "sporting-cp": {
+        "pts": 11,
+        "gd": 1,
+        "gf": 13,
+        "wins": 3
+      },
+      "psv-eindhoven": {
+        "pts": 14,
+        "gd": 4,
+        "gf": 16,
+        "wins": 4
+      },
+      "dinamo-zagreb": {
+        "pts": 11,
+        "gd": -7,
+        "gf": 12,
+        "wins": 3
+      },
+      "red-bull-salzburg": {
+        "pts": 3,
+        "gd": -22,
+        "gf": 5,
+        "wins": 1
+      },
+      "lille": {
+        "pts": 16,
+        "gd": 7,
+        "gf": 17,
+        "wins": 5
+      },
+      "red-star-belgrade": {
+        "pts": 6,
+        "gd": -9,
+        "gf": 13,
+        "wins": 2
+      },
+      "young-boys": {
+        "pts": 0,
+        "gd": -21,
+        "gf": 3,
+        "wins": 0
+      },
+      "celtic": {
+        "pts": 12,
+        "gd": -1,
+        "gf": 13,
+        "wins": 3
+      },
+      "slovan-bratislava": {
+        "pts": 0,
+        "gd": -20,
+        "gf": 7,
+        "wins": 0
+      },
+      "monaco": {
+        "pts": 13,
+        "gd": 0,
+        "gf": 13,
+        "wins": 4
+      },
+      "sparta-prague": {
+        "pts": 4,
+        "gd": -14,
+        "gf": 7,
+        "wins": 1
+      },
+      "aston-villa": {
+        "pts": 16,
+        "gd": 7,
+        "gf": 13,
+        "wins": 5
+      },
+      "bologna": {
+        "pts": 6,
+        "gd": -5,
+        "gf": 4,
+        "wins": 1
+      },
+      "girona": {
+        "pts": 3,
+        "gd": -8,
+        "gf": 5,
+        "wins": 1
+      },
+      "vfb-stuttgart": {
+        "pts": 10,
+        "gd": -4,
+        "gf": 13,
+        "wins": 3
+      },
+      "sturm-graz": {
+        "pts": 6,
+        "gd": -9,
+        "gf": 5,
+        "wins": 2
+      },
+      "brest": {
+        "pts": 13,
+        "gd": -1,
+        "gf": 10,
+        "wins": 4
+      }
+    }
+  },
+  "ucl-25-26": {
+    "ranked": [
+      "arsenal",
+      "bayern-munich",
+      "liverpool",
+      "tottenham",
+      "barcelona",
+      "chelsea",
+      "sporting-cp",
+      "manchester-city",
+      "real-madrid",
+      "inter",
+      "paris-saint-germain",
+      "newcastle",
+      "juventus",
+      "atletico-madrid",
+      "atalanta",
+      "leverkusen",
+      "borussia-dortmund",
+      "olympiacos",
+      "club-brugge",
+      "galatasaray",
+      "monaco",
+      "qarabag",
+      "bod-glimt",
+      "benfica",
+      "marseille",
+      "pafos",
+      "union-sg",
+      "psv",
+      "athletic-club",
+      "napoli",
+      "copenhagen",
+      "ajax",
+      "eintracht-frankfurt",
+      "slavia-praha",
+      "villarreal",
+      "kairat-almaty"
+    ],
+    "top24": [
+      "arsenal",
+      "bayern-munich",
+      "liverpool",
+      "tottenham",
+      "barcelona",
+      "chelsea",
+      "sporting-cp",
+      "manchester-city",
+      "real-madrid",
+      "inter",
+      "paris-saint-germain",
+      "newcastle",
+      "juventus",
+      "atletico-madrid",
+      "atalanta",
+      "leverkusen",
+      "borussia-dortmund",
+      "olympiacos",
+      "club-brugge",
+      "galatasaray",
+      "monaco",
+      "qarabag",
+      "bod-glimt",
+      "benfica"
+    ],
+    "top8": [
+      "arsenal",
+      "bayern-munich",
+      "liverpool",
+      "tottenham",
+      "barcelona",
+      "chelsea",
+      "sporting-cp",
+      "manchester-city"
+    ],
+    "table": {
+      "ajax": {
+        "pts": 6,
+        "gd": -13,
+        "gf": 8,
+        "wins": 2
+      },
+      "arsenal": {
+        "pts": 24,
+        "gd": 19,
+        "gf": 23,
+        "wins": 8
+      },
+      "atalanta": {
+        "pts": 13,
+        "gd": 0,
+        "gf": 10,
+        "wins": 4
+      },
+      "athletic-club": {
+        "pts": 8,
+        "gd": -5,
+        "gf": 9,
+        "wins": 2
+      },
+      "atletico-madrid": {
+        "pts": 13,
+        "gd": 2,
+        "gf": 17,
+        "wins": 4
+      },
+      "barcelona": {
+        "pts": 16,
+        "gd": 8,
+        "gf": 22,
+        "wins": 5
+      },
+      "bayern-munich": {
+        "pts": 21,
+        "gd": 14,
+        "gf": 22,
+        "wins": 7
+      },
+      "benfica": {
+        "pts": 9,
+        "gd": -2,
+        "gf": 10,
+        "wins": 3
+      },
+      "bod-glimt": {
+        "pts": 9,
+        "gd": -1,
+        "gf": 14,
+        "wins": 2
+      },
+      "borussia-dortmund": {
+        "pts": 11,
+        "gd": 2,
+        "gf": 19,
+        "wins": 3
+      },
+      "chelsea": {
+        "pts": 16,
+        "gd": 7,
+        "gf": 17,
+        "wins": 5
+      },
+      "club-brugge": {
+        "pts": 10,
+        "gd": -2,
+        "gf": 15,
+        "wins": 3
+      },
+      "copenhagen": {
+        "pts": 8,
+        "gd": -9,
+        "gf": 12,
+        "wins": 2
+      },
+      "eintracht-frankfurt": {
+        "pts": 4,
+        "gd": -11,
+        "gf": 10,
+        "wins": 1
+      },
+      "galatasaray": {
+        "pts": 10,
+        "gd": -2,
+        "gf": 9,
+        "wins": 3
+      },
+      "inter": {
+        "pts": 15,
+        "gd": 8,
+        "gf": 15,
+        "wins": 5
+      },
+      "juventus": {
+        "pts": 13,
+        "gd": 4,
+        "gf": 14,
+        "wins": 3
+      },
+      "kairat-almaty": {
+        "pts": 1,
+        "gd": -15,
+        "gf": 7,
+        "wins": 0
+      },
+      "leverkusen": {
+        "pts": 12,
+        "gd": -1,
+        "gf": 13,
+        "wins": 3
+      },
+      "liverpool": {
+        "pts": 18,
+        "gd": 12,
+        "gf": 20,
+        "wins": 6
+      },
+      "manchester-city": {
+        "pts": 16,
+        "gd": 6,
+        "gf": 15,
+        "wins": 5
+      },
+      "marseille": {
+        "pts": 9,
+        "gd": -3,
+        "gf": 11,
+        "wins": 3
+      },
+      "monaco": {
+        "pts": 10,
+        "gd": -6,
+        "gf": 8,
+        "wins": 2
+      },
+      "napoli": {
+        "pts": 8,
+        "gd": -6,
+        "gf": 9,
+        "wins": 2
+      },
+      "newcastle": {
+        "pts": 14,
+        "gd": 10,
+        "gf": 17,
+        "wins": 4
+      },
+      "olympiacos": {
+        "pts": 11,
+        "gd": -4,
+        "gf": 10,
+        "wins": 3
+      },
+      "pafos": {
+        "pts": 9,
+        "gd": -3,
+        "gf": 8,
+        "wins": 2
+      },
+      "paris-saint-germain": {
+        "pts": 14,
+        "gd": 10,
+        "gf": 21,
+        "wins": 4
+      },
+      "psv": {
+        "pts": 8,
+        "gd": 0,
+        "gf": 16,
+        "wins": 2
+      },
+      "qarabag": {
+        "pts": 10,
+        "gd": -8,
+        "gf": 13,
+        "wins": 3
+      },
+      "real-madrid": {
+        "pts": 15,
+        "gd": 9,
+        "gf": 21,
+        "wins": 5
+      },
+      "slavia-praha": {
+        "pts": 3,
+        "gd": -14,
+        "gf": 5,
+        "wins": 0
+      },
+      "sporting-cp": {
+        "pts": 16,
+        "gd": 6,
+        "gf": 17,
+        "wins": 5
+      },
+      "tottenham": {
+        "pts": 17,
+        "gd": 10,
+        "gf": 17,
+        "wins": 5
+      },
+      "union-sg": {
+        "pts": 9,
+        "gd": -9,
+        "gf": 8,
+        "wins": 3
+      },
+      "villarreal": {
+        "pts": 1,
+        "gd": -13,
+        "gf": 5,
+        "wins": 0
+      }
+    }
+  },
+  "uel-24-25": {
+    "ranked": [
+      "lazio",
+      "athletic-bilbao",
+      "manchester-united",
+      "tottenham-hotspur",
+      "eintracht-frankfurt",
+      "lyon",
+      "olympiacos",
+      "rangers",
+      "bod-glimt",
+      "anderlecht",
+      "fcsb",
+      "ajax",
+      "real-sociedad",
+      "galatasaray",
+      "roma",
+      "viktoria-plzen",
+      "ferencvaros",
+      "porto",
+      "az",
+      "midtjylland",
+      "union-saint-gilloise",
+      "paok",
+      "twente",
+      "fenerbahce",
+      "braga",
+      "if-elfsborg",
+      "tsg-hoffenheim",
+      "besiktas",
+      "maccabi-tel-aviv",
+      "slavia-prague",
+      "malmo-ff",
+      "rfs",
+      "ludogorets-razgrad",
+      "dynamo-kyiv",
+      "nice",
+      "qarabag"
+    ],
+    "top24": [
+      "lazio",
+      "athletic-bilbao",
+      "manchester-united",
+      "tottenham-hotspur",
+      "eintracht-frankfurt",
+      "lyon",
+      "olympiacos",
+      "rangers",
+      "bod-glimt",
+      "anderlecht",
+      "fcsb",
+      "ajax",
+      "real-sociedad",
+      "galatasaray",
+      "roma",
+      "viktoria-plzen",
+      "ferencvaros",
+      "porto",
+      "az",
+      "midtjylland",
+      "union-saint-gilloise",
+      "paok",
+      "twente",
+      "fenerbahce"
+    ],
+    "top8": [
+      "lazio",
+      "athletic-bilbao",
+      "manchester-united",
+      "tottenham-hotspur",
+      "eintracht-frankfurt",
+      "lyon",
+      "olympiacos",
+      "rangers"
+    ],
+    "table": {
+      "roma": {
+        "pts": 12,
+        "gd": 4,
+        "gf": 10,
+        "wins": 3
+      },
+      "manchester-united": {
+        "pts": 18,
+        "gd": 7,
+        "gf": 16,
+        "wins": 5
+      },
+      "porto": {
+        "pts": 11,
+        "gd": 2,
+        "gf": 13,
+        "wins": 3
+      },
+      "ajax": {
+        "pts": 13,
+        "gd": 8,
+        "gf": 16,
+        "wins": 4
+      },
+      "rangers": {
+        "pts": 14,
+        "gd": 6,
+        "gf": 16,
+        "wins": 4
+      },
+      "eintracht-frankfurt": {
+        "pts": 16,
+        "gd": 4,
+        "gf": 14,
+        "wins": 5
+      },
+      "lazio": {
+        "pts": 19,
+        "gd": 12,
+        "gf": 17,
+        "wins": 6
+      },
+      "tottenham-hotspur": {
+        "pts": 17,
+        "gd": 8,
+        "gf": 17,
+        "wins": 5
+      },
+      "slavia-prague": {
+        "pts": 5,
+        "gd": -4,
+        "gf": 7,
+        "wins": 1
+      },
+      "real-sociedad": {
+        "pts": 13,
+        "gd": 4,
+        "gf": 13,
+        "wins": 4
+      },
+      "az": {
+        "pts": 11,
+        "gd": 0,
+        "gf": 13,
+        "wins": 3
+      },
+      "braga": {
+        "pts": 10,
+        "gd": -3,
+        "gf": 9,
+        "wins": 3
+      },
+      "olympiacos": {
+        "pts": 15,
+        "gd": 6,
+        "gf": 9,
+        "wins": 4
+      },
+      "lyon": {
+        "pts": 15,
+        "gd": 8,
+        "gf": 16,
+        "wins": 4
+      },
+      "paok": {
+        "pts": 10,
+        "gd": 2,
+        "gf": 12,
+        "wins": 3
+      },
+      "fenerbahce": {
+        "pts": 10,
+        "gd": -2,
+        "gf": 9,
+        "wins": 2
+      },
+      "maccabi-tel-aviv": {
+        "pts": 6,
+        "gd": -9,
+        "gf": 8,
+        "wins": 2
+      },
+      "ferencvaros": {
+        "pts": 12,
+        "gd": 0,
+        "gf": 15,
+        "wins": 4
+      },
+      "qarabag": {
+        "pts": 3,
+        "gd": -14,
+        "gf": 6,
+        "wins": 1
+      },
+      "galatasaray": {
+        "pts": 13,
+        "gd": 3,
+        "gf": 19,
+        "wins": 3
+      },
+      "viktoria-plzen": {
+        "pts": 12,
+        "gd": 1,
+        "gf": 13,
+        "wins": 3
+      },
+      "bod-glimt": {
+        "pts": 14,
+        "gd": 3,
+        "gf": 14,
+        "wins": 4
+      },
+      "union-saint-gilloise": {
+        "pts": 11,
+        "gd": 0,
+        "gf": 8,
+        "wins": 3
+      },
+      "dynamo-kyiv": {
+        "pts": 4,
+        "gd": -13,
+        "gf": 5,
+        "wins": 1
+      },
+      "ludogorets-razgrad": {
+        "pts": 4,
+        "gd": -7,
+        "gf": 4,
+        "wins": 0
+      },
+      "midtjylland": {
+        "pts": 11,
+        "gd": 0,
+        "gf": 9,
+        "wins": 3
+      },
+      "malmo-ff": {
+        "pts": 5,
+        "gd": -7,
+        "gf": 10,
+        "wins": 1
+      },
+      "athletic-bilbao": {
+        "pts": 19,
+        "gd": 8,
+        "gf": 15,
+        "wins": 6
+      },
+      "tsg-hoffenheim": {
+        "pts": 9,
+        "gd": -3,
+        "gf": 11,
+        "wins": 2
+      },
+      "nice": {
+        "pts": 3,
+        "gd": -9,
+        "gf": 7,
+        "wins": 0
+      },
+      "anderlecht": {
+        "pts": 14,
+        "gd": 2,
+        "gf": 14,
+        "wins": 4
+      },
+      "twente": {
+        "pts": 10,
+        "gd": -1,
+        "gf": 8,
+        "wins": 2
+      },
+      "besiktas": {
+        "pts": 9,
+        "gd": -5,
+        "gf": 10,
+        "wins": 3
+      },
+      "fcsb": {
+        "pts": 14,
+        "gd": 1,
+        "gf": 10,
+        "wins": 4
+      },
+      "rfs": {
+        "pts": 5,
+        "gd": -7,
+        "gf": 6,
+        "wins": 1
+      },
+      "if-elfsborg": {
+        "pts": 10,
+        "gd": -5,
+        "gf": 9,
+        "wins": 3
+      }
+    }
+  },
+  "uel-25-26": {
+    "ranked": [
+      "lyon",
+      "aston-villa",
+      "midtjylland",
+      "porto",
+      "real-betis",
+      "braga",
+      "sc-freiburg",
+      "roma",
+      "genk",
+      "bologna",
+      "vfb-stuttgart",
+      "ferencvaros",
+      "nottingham-forest",
+      "viktoria-plzen",
+      "red-star-belgrade",
+      "celta-vigo",
+      "paok",
+      "lille",
+      "fenerbahce",
+      "panathinaikos",
+      "celtic",
+      "ludogorets-razgrad",
+      "dinamo-zagreb",
+      "brann",
+      "young-boys",
+      "sturm-graz",
+      "fcsb",
+      "go-ahead-eagles",
+      "feyenoord",
+      "basel",
+      "red-bull-salzburg",
+      "rangers",
+      "nice",
+      "utrecht",
+      "malmo-ff",
+      "maccabi-tel-aviv"
+    ],
+    "top24": [
+      "lyon",
+      "aston-villa",
+      "midtjylland",
+      "porto",
+      "real-betis",
+      "braga",
+      "sc-freiburg",
+      "roma",
+      "genk",
+      "bologna",
+      "vfb-stuttgart",
+      "ferencvaros",
+      "nottingham-forest",
+      "viktoria-plzen",
+      "red-star-belgrade",
+      "celta-vigo",
+      "paok",
+      "lille",
+      "fenerbahce",
+      "panathinaikos",
+      "celtic",
+      "ludogorets-razgrad",
+      "dinamo-zagreb",
+      "brann"
+    ],
+    "top8": [
+      "lyon",
+      "aston-villa",
+      "midtjylland",
+      "porto",
+      "real-betis",
+      "braga",
+      "sc-freiburg",
+      "roma"
+    ],
+    "table": {
+      "roma": {
+        "pts": 16,
+        "gd": 7,
+        "gf": 13,
+        "wins": 5
+      },
+      "porto": {
+        "pts": 17,
+        "gd": 6,
+        "gf": 13,
+        "wins": 5
+      },
+      "rangers": {
+        "pts": 4,
+        "gd": -9,
+        "gf": 5,
+        "wins": 1
+      },
+      "feyenoord": {
+        "pts": 6,
+        "gd": -4,
+        "gf": 11,
+        "wins": 2
+      },
+      "lille": {
+        "pts": 12,
+        "gd": 3,
+        "gf": 12,
+        "wins": 4
+      },
+      "dinamo-zagreb": {
+        "pts": 10,
+        "gd": -4,
+        "gf": 12,
+        "wins": 3
+      },
+      "real-betis": {
+        "pts": 17,
+        "gd": 6,
+        "gf": 13,
+        "wins": 5
+      },
+      "red-bull-salzburg": {
+        "pts": 6,
+        "gd": -5,
+        "gf": 10,
+        "wins": 2
+      },
+      "aston-villa": {
+        "pts": 21,
+        "gd": 8,
+        "gf": 14,
+        "wins": 7
+      },
+      "fenerbahce": {
+        "pts": 12,
+        "gd": 3,
+        "gf": 10,
+        "wins": 3
+      },
+      "braga": {
+        "pts": 17,
+        "gd": 6,
+        "gf": 11,
+        "wins": 5
+      },
+      "red-star-belgrade": {
+        "pts": 14,
+        "gd": 1,
+        "gf": 7,
+        "wins": 4
+      },
+      "lyon": {
+        "pts": 21,
+        "gd": 13,
+        "gf": 18,
+        "wins": 7
+      },
+      "paok": {
+        "pts": 12,
+        "gd": 3,
+        "gf": 17,
+        "wins": 3
+      },
+      "viktoria-plzen": {
+        "pts": 14,
+        "gd": 5,
+        "gf": 8,
+        "wins": 3
+      },
+      "ferencvaros": {
+        "pts": 15,
+        "gd": 1,
+        "gf": 12,
+        "wins": 4
+      },
+      "celtic": {
+        "pts": 11,
+        "gd": -2,
+        "gf": 13,
+        "wins": 3
+      },
+      "maccabi-tel-aviv": {
+        "pts": 1,
+        "gd": -20,
+        "gf": 2,
+        "wins": 0
+      },
+      "young-boys": {
+        "pts": 9,
+        "gd": -6,
+        "gf": 10,
+        "wins": 3
+      },
+      "basel": {
+        "pts": 6,
+        "gd": -4,
+        "gf": 9,
+        "wins": 2
+      },
+      "midtjylland": {
+        "pts": 19,
+        "gd": 10,
+        "gf": 18,
+        "wins": 6
+      },
+      "sc-freiburg": {
+        "pts": 17,
+        "gd": 6,
+        "gf": 10,
+        "wins": 5
+      },
+      "ludogorets-razgrad": {
+        "pts": 10,
+        "gd": -3,
+        "gf": 12,
+        "wins": 3
+      },
+      "nottingham-forest": {
+        "pts": 14,
+        "gd": 8,
+        "gf": 15,
+        "wins": 4
+      },
+      "sturm-graz": {
+        "pts": 7,
+        "gd": -6,
+        "gf": 5,
+        "wins": 2
+      },
+      "fcsb": {
+        "pts": 7,
+        "gd": -7,
+        "gf": 9,
+        "wins": 2
+      },
+      "nice": {
+        "pts": 3,
+        "gd": -8,
+        "gf": 7,
+        "wins": 1
+      },
+      "bologna": {
+        "pts": 15,
+        "gd": 7,
+        "gf": 14,
+        "wins": 4
+      },
+      "celta-vigo": {
+        "pts": 13,
+        "gd": 4,
+        "gf": 15,
+        "wins": 4
+      },
+      "vfb-stuttgart": {
+        "pts": 15,
+        "gd": 6,
+        "gf": 15,
+        "wins": 5
+      },
+      "panathinaikos": {
+        "pts": 12,
+        "gd": 2,
+        "gf": 11,
+        "wins": 3
+      },
+      "malmo-ff": {
+        "pts": 1,
+        "gd": -11,
+        "gf": 4,
+        "wins": 0
+      },
+      "go-ahead-eagles": {
+        "pts": 7,
+        "gd": -8,
+        "gf": 6,
+        "wins": 2
+      },
+      "utrecht": {
+        "pts": 1,
+        "gd": -10,
+        "gf": 5,
+        "wins": 0
+      },
+      "genk": {
+        "pts": 16,
+        "gd": 4,
+        "gf": 11,
+        "wins": 5
+      },
+      "brann": {
+        "pts": 9,
+        "gd": -2,
+        "gf": 9,
+        "wins": 2
+      }
+    }
+  },
+  "uecl-25-26": {
+    "ranked": [
+      "strasbourg",
+      "rakow-czestochowa",
+      "aek-athens",
+      "sparta-prague",
+      "rayo-vallecano",
+      "shakhtar-donetsk",
+      "mainz-05",
+      "aek-larnaca",
+      "lausanne-sport",
+      "crystal-palace",
+      "lech-poznan",
+      "samsunspor",
+      "celje",
+      "az",
+      "fiorentina",
+      "rijeka",
+      "jagiellonia-biaystok",
+      "omonia",
+      "noah",
+      "drita",
+      "kups",
+      "shkendija",
+      "zrinjski-mostar",
+      "sigma-olomouc",
+      "universitatea-craiova",
+      "lincoln-red-imps",
+      "dynamo-kyiv",
+      "legia-warsaw",
+      "slovan-bratislava",
+      "breiablik",
+      "shamrock-rovers",
+      "bk-hacken",
+      "hamrun-spartans",
+      "shelbourne",
+      "aberdeen",
+      "rapid-wien"
+    ],
+    "top24": [
+      "strasbourg",
+      "rakow-czestochowa",
+      "aek-athens",
+      "sparta-prague",
+      "rayo-vallecano",
+      "shakhtar-donetsk",
+      "mainz-05",
+      "aek-larnaca",
+      "lausanne-sport",
+      "crystal-palace",
+      "lech-poznan",
+      "samsunspor",
+      "celje",
+      "az",
+      "fiorentina",
+      "rijeka",
+      "jagiellonia-biaystok",
+      "omonia",
+      "noah",
+      "drita",
+      "kups",
+      "shkendija",
+      "zrinjski-mostar",
+      "sigma-olomouc"
+    ],
+    "top8": [
+      "strasbourg",
+      "rakow-czestochowa",
+      "aek-athens",
+      "sparta-prague",
+      "rayo-vallecano",
+      "shakhtar-donetsk",
+      "mainz-05",
+      "aek-larnaca"
+    ],
+    "table": {
+      "fiorentina": {
+        "pts": 9,
+        "gd": 3,
+        "gf": 8,
+        "wins": 3
+      },
+      "az": {
+        "pts": 10,
+        "gd": 0,
+        "gf": 7,
+        "wins": 3
+      },
+      "shakhtar-donetsk": {
+        "pts": 13,
+        "gd": 5,
+        "gf": 10,
+        "wins": 4
+      },
+      "slovan-bratislava": {
+        "pts": 6,
+        "gd": -4,
+        "gf": 5,
+        "wins": 2
+      },
+      "rapid-wien": {
+        "pts": 1,
+        "gd": -11,
+        "gf": 3,
+        "wins": 0
+      },
+      "legia-warsaw": {
+        "pts": 6,
+        "gd": 0,
+        "gf": 8,
+        "wins": 2
+      },
+      "sparta-prague": {
+        "pts": 13,
+        "gd": 7,
+        "gf": 10,
+        "wins": 4
+      },
+      "dynamo-kyiv": {
+        "pts": 6,
+        "gd": 0,
+        "gf": 9,
+        "wins": 2
+      },
+      "crystal-palace": {
+        "pts": 10,
+        "gd": 5,
+        "gf": 11,
+        "wins": 3
+      },
+      "lech-poznan": {
+        "pts": 10,
+        "gd": 4,
+        "gf": 12,
+        "wins": 3
+      },
+      "rayo-vallecano": {
+        "pts": 13,
+        "gd": 6,
+        "gf": 13,
+        "wins": 4
+      },
+      "shamrock-rovers": {
+        "pts": 4,
+        "gd": -6,
+        "gf": 7,
+        "wins": 1
+      },
+      "omonia": {
+        "pts": 8,
+        "gd": 1,
+        "gf": 5,
+        "wins": 2
+      },
+      "mainz-05": {
+        "pts": 13,
+        "gd": 4,
+        "gf": 7,
+        "wins": 4
+      },
+      "strasbourg": {
+        "pts": 16,
+        "gd": 6,
+        "gf": 11,
+        "wins": 5
+      },
+      "jagiellonia-biaystok": {
+        "pts": 9,
+        "gd": 1,
+        "gf": 5,
+        "wins": 2
+      },
+      "celje": {
+        "pts": 10,
+        "gd": 1,
+        "gf": 8,
+        "wins": 3
+      },
+      "rijeka": {
+        "pts": 9,
+        "gd": 3,
+        "gf": 5,
+        "wins": 2
+      },
+      "zrinjski-mostar": {
+        "pts": 7,
+        "gd": -2,
+        "gf": 8,
+        "wins": 2
+      },
+      "lincoln-red-imps": {
+        "pts": 7,
+        "gd": -8,
+        "gf": 7,
+        "wins": 2
+      },
+      "kups": {
+        "pts": 7,
+        "gd": 1,
+        "gf": 6,
+        "wins": 1
+      },
+      "aek-athens": {
+        "pts": 13,
+        "gd": 7,
+        "gf": 14,
+        "wins": 4
+      },
+      "aberdeen": {
+        "pts": 2,
+        "gd": -11,
+        "gf": 3,
+        "wins": 0
+      },
+      "drita": {
+        "pts": 8,
+        "gd": -4,
+        "gf": 4,
+        "wins": 2
+      },
+      "breiablik": {
+        "pts": 5,
+        "gd": -5,
+        "gf": 6,
+        "wins": 1
+      },
+      "sigma-olomouc": {
+        "pts": 7,
+        "gd": -2,
+        "gf": 7,
+        "wins": 2
+      },
+      "samsunspor": {
+        "pts": 10,
+        "gd": 4,
+        "gf": 10,
+        "wins": 3
+      },
+      "rakow-czestochowa": {
+        "pts": 14,
+        "gd": 7,
+        "gf": 9,
+        "wins": 4
+      },
+      "aek-larnaca": {
+        "pts": 12,
+        "gd": 6,
+        "gf": 7,
+        "wins": 3
+      },
+      "shkendija": {
+        "pts": 7,
+        "gd": -1,
+        "gf": 4,
+        "wins": 2
+      },
+      "bk-hacken": {
+        "pts": 3,
+        "gd": -3,
+        "gf": 5,
+        "wins": 0
+      },
+      "lausanne-sport": {
+        "pts": 11,
+        "gd": 3,
+        "gf": 6,
+        "wins": 3
+      },
+      "universitatea-craiova": {
+        "pts": 7,
+        "gd": -2,
+        "gf": 6,
+        "wins": 2
+      },
+      "hamrun-spartans": {
+        "pts": 3,
+        "gd": -7,
+        "gf": 4,
+        "wins": 1
+      },
+      "noah": {
+        "pts": 8,
+        "gd": -1,
+        "gf": 6,
+        "wins": 2
+      },
+      "shelbourne": {
+        "pts": 2,
+        "gd": -7,
+        "gf": 0,
+        "wins": 0
+      }
+    }
+  }
+}

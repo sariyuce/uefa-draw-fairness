@@ -1,0 +1,178 @@
+[
+  {
+    "dataset": "ucl-24-25",
+    "max_m5": 9,
+    "n_m5": 3,
+    "max_m6": 12,
+    "n_m6": 1,
+    "sample_5tuple": [
+      "Bayer Leverkusen",
+      "Atlético Madrid",
+      "Feyenoord",
+      "Red Bull Salzburg",
+      "Sparta Prague"
+    ],
+    "sample_6tuple": [
+      "Bayer Leverkusen",
+      "Atlético Madrid",
+      "Feyenoord",
+      "Red Bull Salzburg",
+      "Sparta Prague",
+      "Brest"
+    ]
+  },
+  {
+    "dataset": "ucl-25-26",
+    "max_m5": 9,
+    "n_m5": 1,
+    "max_m6": 11,
+    "n_m6": 17,
+    "sample_5tuple": [
+      "Ajax",
+      "Benfica",
+      "Chelsea",
+      "Napoli",
+      "Qarabağ"
+    ],
+    "sample_6tuple": [
+      "Ajax",
+      "Benfica",
+      "Chelsea",
+      "Copenhagen",
+      "Napoli",
+      "Qarabağ"
+    ]
+  },
+  {
+    "dataset": "ucl-26-27",
+    "max_m5": 8,
+    "n_m5": 17,
+    "max_m6": 11,
+    "n_m6": 4,
+    "sample_5tuple": [
+      "Paris Saint-Germain",
+      "Manchester City",
+      "Barcelona",
+      "Sporting CP",
+      "Galatasaray"
+    ],
+    "sample_6tuple": [
+      "Paris Saint-Germain",
+      "Manchester City",
+      "Barcelona",
+      "Sporting CP",
+      "Aston Villa",
+      "Galatasaray"
+    ]
+  },
+  {
+    "dataset": "uel-24-25",
+    "max_m5": 9,
+    "n_m5": 2,
+    "max_m6": 12,
+    "n_m6": 1,
+    "sample_5tuple": [
+      "Roma",
+      "Tottenham Hotspur",
+      "AZ",
+      "Galatasaray",
+      "IF Elfsborg"
+    ],
+    "sample_6tuple": [
+      "Roma",
+      "Tottenham Hotspur",
+      "AZ",
+      "Galatasaray",
+      "Athletic Bilbao",
+      "IF Elfsborg"
+    ]
+  },
+  {
+    "dataset": "uel-25-26",
+    "max_m5": 8,
+    "n_m5": 6,
+    "max_m6": 11,
+    "n_m6": 1,
+    "sample_5tuple": [
+      "Feyenoord",
+      "Braga",
+      "Red Star Belgrade",
+      "Celtic",
+      "Sturm Graz"
+    ],
+    "sample_6tuple": [
+      "Red Bull Salzburg",
+      "Aston Villa",
+      "Maccabi Tel Aviv",
+      "Basel",
+      "SC Freiburg",
+      "Bologna"
+    ]
+  },
+  {
+    "dataset": "uel-26-27",
+    "max_m5": 8,
+    "n_m5": 16,
+    "max_m6": 11,
+    "n_m6": 5,
+    "sample_5tuple": [
+      "Benfica",
+      "Juventus",
+      "Rennes",
+      "Omonia",
+      "NEC"
+    ],
+    "sample_6tuple": [
+      "Lyon",
+      "Real Sociedad",
+      "Viktoria Plzeň",
+      "Union Saint-Gilloise",
+      "Bournemouth",
+      "Lillestrøm"
+    ]
+  },
+  {
+    "dataset": "uecl-25-26",
+    "max_m5": 7,
+    "n_m5": 35,
+    "max_m6": 10,
+    "n_m6": 8,
+    "sample_5tuple": [
+      "AZ",
+      "Slovan Bratislava",
+      "Rayo Vallecano",
+      "Jagiellonia Białystok",
+      "Shkëndija"
+    ],
+    "sample_6tuple": [
+      "AZ",
+      "Slovan Bratislava",
+      "Rayo Vallecano",
+      "Jagiellonia Białystok",
+      "Drita",
+      "Shkëndija"
+    ]
+  },
+  {
+    "dataset": "uecl-26-27",
+    "max_m5": 8,
+    "n_m5": 7,
+    "max_m6": 11,
+    "n_m6": 1,
+    "sample_5tuple": [
+      "Atalanta",
+      "Pafos",
+      "Borac Banja Luka",
+      "Riga",
+      "Mjällby AIF"
+    ],
+    "sample_6tuple": [
+      "Atalanta",
+      "Pafos",
+      "Borac Banja Luka",
+      "Kairat",
+      "Riga",
+      "Mjällby AIF"
+    ]
+  }
+]

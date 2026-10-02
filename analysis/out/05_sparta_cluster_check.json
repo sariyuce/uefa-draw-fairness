@@ -1,0 +1,60 @@
+{
+  "cluster": [
+    "bayer-leverkusen",
+    "atletico-madrid",
+    "feyenoord",
+    "red-bull-salzburg",
+    "sparta-prague"
+  ],
+  "cluster_labels": [
+    "Bayer Leverkusen",
+    "Atlético Madrid",
+    "Feyenoord",
+    "Red Bull Salzburg",
+    "Sparta Prague"
+  ],
+  "per_team": [
+    {
+      "id": "bayer-leverkusen",
+      "label": "Bayer Leverkusen",
+      "coef": 90.0,
+      "coef_rank": 10,
+      "top24_pre_by_coef": true,
+      "top24_actual": true
+    },
+    {
+      "id": "atletico-madrid",
+      "label": "Atlético Madrid",
+      "coef": 89.0,
+      "coef_rank": 11,
+      "top24_pre_by_coef": true,
+      "top24_actual": true
+    },
+    {
+      "id": "feyenoord",
+      "label": "Feyenoord",
+      "coef": 57.0,
+      "coef_rank": 19,
+      "top24_pre_by_coef": true,
+      "top24_actual": true
+    },
+    {
+      "id": "red-bull-salzburg",
+      "label": "Red Bull Salzburg",
+      "coef": 50.0,
+      "coef_rank": 23,
+      "top24_pre_by_coef": true,
+      "top24_actual": false
+    },
+    {
+      "id": "sparta-prague",
+      "label": "Sparta Prague",
+      "coef": 22.5,
+      "coef_rank": 30,
+      "top24_pre_by_coef": false,
+      "top24_actual": false
+    }
+  ],
+  "top24_pre": 4,
+  "top24_actual": 3
+}
