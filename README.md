@@ -1,8 +1,8 @@
 # Hidden clusters in UEFA's league-phase draw
 
-Code and data for the paper *Hidden Clusters in UEFA's League-Phase Draw: A Structural
-Fairness Analysis and a Cayley Graph Fix*. Every number, table and figure in `paper/main.tex` is produced
-by the scripts here, and `make verify` checks that the paper quotes them correctly.
+Code and data for the SSAC 2027 paper *Hidden Clusters in UEFA's League-Phase Draw: A Structural
+Fairness Analysis and a Cayley Graph Fix*. Every number, table and figure in the paper is produced
+by the scripts here.
 
 The Conference League analysis (`code/uecl.py`, `out/uecl/`) is not part of the paper's appendices; its write-up will be released separately.
 
@@ -11,17 +11,16 @@ The Conference League analysis (`code/uecl.py`, `out/uecl/`) is not part of the 
 ```bash
 pip install -r requirements.txt
 make test         # unit tests, a few seconds
-make verify       # recompute every number quoted in the paper from out/ and check the text (263 checks)
-make paper-only   # redraw every figure from the stored outputs and build paper/main.pdf
+make figures-only # redraw every figure from the stored outputs
 ```
 
-The repository holds every stored output that `make test`, `make verify` and the figures read: about 80 MB in
+The repository holds every stored output that `make test` and the figures read: about 80 MB in
 `out/`, `data/` and `web/data/`. It does not hold the raw outputs of the long runs: the Monte Carlo draws
 (`out/exposure/`, 330 MB, apart from the twelve small files the tests read), the logs and shards of the cloud runs
 (`out/logs/`, the raw B1 shards `out/fields_all/b1/certify_part*`), and the Holt--Royle census (download it with
 `bash scripts/fetch_census.sh`). `make heavy` regenerates the Monte Carlo draws. A deposit of the raw outputs on
-Zenodo is planned; the link will be added here. `make paper` and `make figures` also check whether any output is out
-of date and would rerun the long steps on a fresh clone, so use `make paper-only` unless you want to recompute.
+Zenodo is planned; the link will be added here. `make figures` also checks whether any output is out
+of date and would rerun the long steps on a fresh clone, so use `make figures-only` unless you want to recompute.
 
 Earlier material from the abstract stage stays in `analysis/` (one script per abstract-era result) and `vis/` (the
 interactive viewer of the nine real draws, https://sariyuce.github.io/assets/uefa-draws/). The full paper's code is in
@@ -74,7 +73,6 @@ club, CSV download). Host the folder as is (e.g. GitHub Pages); to try it locall
 | Exact counts of valid fields, the rules-only universe, the hard fields | `make fields` (the short runs) | ~30 min on 8 cores | `out/fields/`, `out/rules_profiles/`, `out/fields_all/{lp_invalid,example}.json`, `out/universal/` |
 | Cloud runs behind the exact results: Phase A/B0 counts, B1 certification of 45.6 million maximal tables, Phase C | `make fields-heavy` (prints the commands) | B1: 5 VMs of 88 cores, about 1 h each; Phase C: 1 VM, about 3 min | `out/fields_all/` |
 | Cayley check, match days, the realistic fields no triangle-free design fits | `make cayley matchdays symm_vs_tf` | 5 min, 10 s, ~1 h on 8 cores | `out/census/{cayley_all,cayley_check,match_days,symm_vs_tf}.json` |
-| Paper | `make paper` | 1 min | `paper/main.pdf` |
 
 `make all` runs everything in order (the cloud runs of the exact field counts are only listed, by `make fields-heavy`). Steps are file targets, so finished steps are skipped. The long runs
 were done on a Google Cloud c3-highcpu-88 VM; `scripts/run_exposure_real.sh` and
@@ -84,7 +82,7 @@ spot c3-highcpu-88 VMs (88 processes each): B1 on 5 VMs, about an hour each, and
 
 ## Where each result comes from
 
-Rows follow the paper. Every number quoted in the text has a check in `code/paper_numbers.py` (`make verify`).
+Rows follow the paper.
 
 | Paper | Script | Output |
 |---|---|---|
@@ -107,7 +105,6 @@ Rows follow the paper. Every number quoted in the text has a check in `code/pape
 | Section 6.2: 1,000 ceremonies per field, timing, match days for all 443 designs, home and away | `code/deploy.py` (`ceremony`, `schedule`), `code/match_days.py` (`make matchdays`) | `out/deploy/`, `out/census/match_days.json` |
 | Section 6.3, Table 4, Figure of Appendix E: the capped draw and the comparison | `code/run_exposure.py`, `code/analyze_exposure.py --tail`, `code/team_effects.py --compare`, `code/checks.py capped_timing`, `code/deploy.py ensemble`, `code/make_figures.py` (`fig_tail`) | `out/analysis/tail.json`, `out/implications/capped_vs_uefa.json`, `out/checks/capped_timing.json`, `out/deploy/ensemble.json` |
 | Appendix C: the test, the counts and the exceptions | `code/count_fields.py`, `code/fields_all.py`, `code/rules_profiles.py`, `code/universal.py` | `out/fields/`, `out/fields_all/`, `out/rules_profiles/`, `out/universal/` |
-| Every number in the text | `code/paper_numbers.py` | `out/paper_numbers.json` |
 
 ## Layout
 
@@ -121,8 +118,8 @@ data/coefficients/  UEFA club coefficients matched to the draws (5-year club ran
                trank2024-2026.html); none for UECL 2024/25
 scripts/       data download and the two long cloud jobs
 tests/         unit tests (python3 tests/test_core.py)
-paper/         LaTeX source, figures and the built PDF
-out/           stored outputs of the experiments (those that `make verify`, the tests and the figures read)
+paper/figures/ the figures of the paper
+out/           stored outputs of the experiments (those that the tests and the figures read)
 web/           the design finder, a static page; web/data/ is written by code/export_web.py
 analysis/, vis/  material from the abstract stage (see above)
 ```
