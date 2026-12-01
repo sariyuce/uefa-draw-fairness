@@ -184,21 +184,19 @@ has more than six internal matches, no six-team group has more than nine.
 partitions: $a^{b}$ means $b$ associations with $a$ clubs each (exponent 1 omitted). The 2025/26 Champions League,
 with one association of six clubs (England), one of five, two of four, one of three, three of two and eight single
 clubs, has profile $6\,5\,4^2\,3\,2^3\,1^8$. A field is thus a profile together with a placement of the clubs in the pots, and
-two fields that differ only by swapping equal-size associations behave alike (Appendix~\ref{app:valid}).
+two fields that differ only by swapping equal-size associations behave alike.
 The draw rules alone allow 4{,}011 profiles. UEFA's access lists for the 2024--27 cycle admit 187 of them for the Champions League
 and 405 for the Europa League; but the entry budgets behind the lists admit more, 429 and 507, with $6.6\times10^{11}$ and
 $1.4\times10^{11}$ valid fields (pots labelled).
 We count the fields that admit a valid draw exactly (Section~\ref{sec:possible}), but we cannot run a solver or a simulation on
-billions of them. For the questions that need one, such as whether a draw without triangles exists, we use three sets
+billions of them. For the questions that need one, such as whether a draw without triangles exists, we use two sets
 of synthetic fields, built from the 187 Champions League profiles (the Europa League is covered only by its three real fields):
 \begin{itemize}[nosep,leftmargin=*]
 \item the \emph{existence set}: seven pot placements per profile (evenly spread, sorted by association size, and five
 uniformly random ones), 1{,}309 fields, a grid that maps which fields admit a draw without triangles
 (Section~\ref{sec:possible});
 \item the \emph{realistic set}: four placements per profile built by resampling the pot placements of the real fields, 748
-fields, to test whether the grid's conclusions survive placements that look like real ones (Section~\ref{sec:possible});
-\item the \emph{random set}: two uniformly random placements per profile, of which 330 are \emph{drawable}, that is,
-admit a valid draw, to measure typical draws (Appendix~\ref{app:empirical}).
+fields, to test whether the grid's conclusions survive placements that look like real ones (Section~\ref{sec:possible}).
 \end{itemize}
 
 \smallskip\noindent\emph{Simulation.} We simulate UEFA's procedure as Guyon et al.~\cite{guyon2025draw} describe it. CP-SAT~\cite{ortools}, an exact
@@ -271,7 +269,7 @@ those draws sit within UEFA's own simulated range: typical, not unlucky.} The si
 Europa League). Densest group: internal matches of the densest five- and six-team group.
 Dense groups: five-team groups with seven or more internal matches. Simulated: mean number of dense five-team groups in
 20{,}000 draws of the field under UEFA's procedure, and the share of them with no more than the real draw.
-Appendix~\ref{app:empirical} gives the full counts, including the dense six-team groups.}\label{tab:real}
+}\label{tab:real}
   \begin{tabular}{lccccc}\toprule
    & \multicolumn{2}{c}{\# edges in densest group} & \# dense groups & \multicolumn{2}{c}{simulated}\\
   \cmidrule(lr){2-3}\cmidrule(l){5-6}
@@ -287,8 +285,7 @@ UEL 2026/27 & 8 & 11 & 238 & 223 & 63\%\\
 \end{tabular}\end{table}
 
 \paragraph{Simulated draws.} In the Champions and Europa Leagues no simulated draw escapes dense groups: 20{,}000 draws per
-real field give none without a dense five-team group or a dense six-team group, and the procedure does no better than a
-schedule built without regard to overlap (Appendix~\ref{app:empirical}). Whether the rules force them, or the procedure
+real field give none without a dense five-team group or a dense six-team group. Whether the rules force them, or the procedure
 creates them, is the next question.
 
 \subsection{Possible: Dense groups are avoidable}\label{sec:possible}
@@ -305,9 +302,6 @@ seven clubs they are the exception. Pot placements that resemble the real ones p
 fields admit no triangle-free draw. Even for those fields the floor is usually attainable: for 27 of the 29 a valid draw
 with at most six matches in every five-team group exists, with triangles, and the solver did not settle the other two. For
 at least 640 of the 642 drawable fields, then, a dense group is a product of the draw procedure, not of the rules.
-
-The rules also allow far worse than UEFA's draws produce. In the 2025/26 field a valid draw can contain eight teams
-that all play each other (Appendix~\ref{app:proofs}), so five teams can meet in all ten of their pairings.
 
 \begin{table}[t]\centering
 \caption{\textbf{Wherever the format allows a valid draw, a draw without dense groups almost always exists too.} For every
@@ -414,7 +408,7 @@ is most often one of the two weakest members of a dense group with the quarter i
 0.49 lower and its top-24 probability 4.7 percentage points lower. This is the schedule at work, not the group. In both quarters the
 club's chance follows the same curve against the difficulty of its own eight opponents
 (Figure~\ref{fig:whopays}, Appendix~\ref{app:models}), so being a weakest member only marks a hard schedule; it adds no penalty on top of it.
-Neither the template nor the baseline removes the within-pot lottery that produces hard schedules (Table~\ref{tab:compare-full}). 
+Neither the template nor the baseline removes the within-pot lottery that produces hard schedules. 
 A dense group harms no specific club in it, but it ties its members' fates together, and the draw decides which groups carry that joint penalty.
 
 \paragraph{The draw moves the penalty; it cannot remove it.} Every draw has the same number of matches, so the average
@@ -548,7 +542,7 @@ CP-SAT splits every one of the 443 designs into eight match days of 18 matches. 
 \item \emph{It never got stuck.} In 5{,}000 draws per real field, none failed, as expected once a triangle-free draw
 exists, and every draw sat at the floor of six matches. For a field without a triangle-free draw, the fallback below would apply; we did not run it (Section~\ref{sec:conclusion}).
 \item \emph{It is fast.} A complete capped draw of the 2025/26 field takes about 1.5 seconds of computing time on one
-core, fast enough for a live ceremony (Appendix~\ref{app:models}).
+core, fast enough for a live ceremony.
 \item \emph{It barely changes whom a club meets.} In the Champions League, 1.5--1.7\% of a club's opponent probability
 moves, against about 1.1\% between two samples of the same procedure; in the Europa League the change is within that
 noise. Single pairings move more. The largest shift is for Aston Villa and Real Betis in the 2026/27 Champions League,
@@ -557,7 +551,7 @@ the capped draw rules out every completion that would close a triangle.
 \item \emph{It changes no club's chance detectably.} Under UEFA's procedure with and without the triangle rule
 (1{,}000 draws each of the 2025/26 field, model (c)), the within-pot lottery is unchanged (Table~\ref{tab:compare}).
 The largest change in a club's mean top-24 probability is 1.2 percentage points, within the resolution of the
-simulation and consistent with chance (Appendix~\ref{app:models}).
+simulation and consistent with chance.
 \end{itemize}
 The capped draw removes dense groups and changes almost nothing that is visible: a handful of pairings become more or
 less likely, and whether that matters is for UEFA to judge.
@@ -568,7 +562,7 @@ the capped draw needs no rule change, and only the Cayley template gives every c
 \begin{table}[t]\centering\small
 \caption{\textbf{The template and the baseline both hold every five-team group at the floor; only the capped draw needs no rule change, and
 only the Cayley template gives every club of a pot an identical position.} UEFA's draw, the template and the baseline in the
-Champions and Europa Leagues; UEFA's $D_5$, $D_6$ are those of the six real draws, the template's the sparsest design that fits the field. Appendix~\ref{app:deploy} gives the full comparison.}\label{tab:compare}
+Champions and Europa Leagues; UEFA's $D_5$, $D_6$ are those of the six real draws, the template's the sparsest design that fits the field.}\label{tab:compare}
 \setlength{\tabcolsep}{5pt}
 \begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{2.45in}>{\raggedright\arraybackslash}p{0.8in}%
 >{\raggedright\arraybackslash\hsize=0.88\hsize}X>{\raggedright\arraybackslash\hsize=1.12\hsize}X@{}}\toprule
@@ -581,14 +575,9 @@ Same position for every club & no & no & yes\\\bottomrule
 \end{tabularx}\end{table}
 
 Beyond structure, the baseline moves opponent probabilities by 1.5--1.7\% on average (8.3 percentage points for the largest
-pairing) and changes no club's top-24 chance by more than 1.2 points; the template's effect on opponents is not measured
-(Appendix~\ref{app:deploy}).
+pairing) and changes no club's top-24 chance by more than 1.2 points; the template's effect on opponents is not measured.
 
-\paragraph{The template and the baseline cut the tail, not the average.} Under UEFA's procedure the densest five-team group has eight or nine
-matches in almost every draw. Under the template and the baseline it has six in every draw, while the average five-team
-group has the same 2.29 internal matches in every draw of all three (Figure~\ref{fig:tail}, Appendix~\ref{app:deploy}). Either one
-removes the worst case and leaves the rest as it was. %nice point but reword for clarity and flow.
-
+\paragraph{The template and the baseline cut the tail, not the average.} Under UEFA's procedure, the densest five-team group has eight or nine matches in almost every draw. Under the template and the baseline it has six in every draw. The average five-team group is the same in all three, with 2.29 internal matches in every draw (Figure~\ref{fig:tail}, Appendix~\ref{app:deploy}). Both remove the worst case and leave the rest as it was.
 
 \FloatBarrier
 % ---------------------------------------------------------------------------
@@ -652,7 +641,7 @@ Table~\ref{tab:sparsest} gives its answers for the six completed Champions and E
 % ===========================================================================
 %i will include appendix in the submision. make sure we don't include any redundant info/result here. everything here must be referred from the main part
 
-\section{Proofs, the census of designs and further structural results}\label{app:proofs}
+\section{Proofs and the census of designs}\label{app:proofs}
 \subsection{Proofs}
 \paragraph{Proof of Theorem~\ref{thm:floor}.}
 \emph{$G$ has no triangle.} Fix a team $v$. Its eight opponents do not play each other, so each has seven matches
@@ -708,20 +697,6 @@ groups of $C_{36}(1,4,10,17)$ and $H_{977}$ have 13 matches (CP-SAT, with one te
 Cayley design). Each of the six Champions League and Europa League draws has one with 16 to 18. $H_{977}$ matches
 $C_{36}(1,4,10,17)$ on six- and eight-team groups, but it is not a circulant, so its schedule is not one opponent
 list shifted around the circle.
-
-\subsection{Further structural results}
-\paragraph{The largest possible groups.} At the other extreme, the pot rule alone limits how large a fully
-connected group, a clique, can be.
-\begin{proposition}[Largest fully connected groups]\label{prop:clique}
-A valid draw contains no clique of nine teams, so the league phase never splits into four round robins of nine. For
-the 2025/26 field, cliques of eight are possible, so $D_k$ can reach $\binom{k}{2}$ for all $k\le 8$.
-\end{proposition}
-\begin{proof}
-Let a clique have $n_i$ teams in pot $P_i$. A team in $P_i$ has $n_i-1\le 2$ clique opponents in its own pot and
-$n_j\le 2$ in every other pot. A clique meeting two pots thus has $n_i\le 2$ for all $i$, at most eight teams; a
-clique inside one pot has at most three. For the 2025/26 field CP-SAT exhibits valid draws containing cliques of
-five, six, seven and eight teams.
-\end{proof}
 
 \section{Fields}\label{app:fields}
 \begin{figure}[t]\centering
@@ -1106,50 +1081,7 @@ percentage points per standard deviation. The residual (1.0 percentage points, a
 not explained by dense-group memberships. Under UEFA's procedure (1{,}000 draws) dense-group memberships explain
 0.09\%.
 
-\paragraph{The capped draw in detail.} A complete capped draw of the 2025/26 field takes about 1.5 seconds of CPU
-time on one core (median of 100 draws), and the slowest single completion check about 0.11 seconds.
-The share of a team's opponent probability that moves, the total-variation distance, averages 1.5--1.7\% in the
-Champions League (at most 3.5\%). Single pairings move by at most 8.3 percentage points (Aston Villa against Real
-Betis, two pot-2 clubs from five-club associations, 25.9\% to 17.6\%, UCL 2026/27). In the Champions League 4--7\% of
-the pairings that can occur move by more than 2 percentage points, against at most 0.7\% in the Europa League. The
-largest change in a team's mean top-24 probability, 1.2 percentage points, is to be set against per-team standard
-errors of at most 0.6. Four of the 36 teams have $|z|>2$, at most 2.6, against about 1.6 expected by chance (four or
-more: probability 0.08), consistent with chance. Changes smaller than about 1.2 percentage points cannot be excluded.
-
 \section{Deployment details}\label{app:deploy}
-\paragraph{The full comparison.} Table~\ref{tab:compare} in Section~\ref{sec:compare} gives five rows; this is the full table.
-
-\begin{table}[t]\centering\small
-\caption{\textbf{The template and the baseline both hold every five-team group at the floor; only the capped draw needs no rule change, and
-only the Cayley template gives every club of a pot an identical position.} UEFA's draw, the template and the baseline in the Champions and
-Europa Leagues. UEFA's $D_5$, $D_6$: six real UCL and UEL draws. Cayley template: the sparsest design that fits the field.
-Opponent probability moved: mean total variation over the three UCL fields (largest pairing). Last two rows: top-24
-probability in percentage points (pp; SD: standard deviation over draws), 1{,}000 draws of the 2025/26 field under
-UEFA's procedure (Section~\ref{sec:whopays} uses the heuristic generator). Other fields: the capped draw needs a triangle-free draw, or else the fallback that caps five-team groups at six with
-triangles allowed (and so six-team groups at nine, Lemma~\ref{lem:avg}), which we did not run; the Cayley template needs a
-design that fits the field (Section~\ref{sec:eval-fixed}).}\label{tab:compare-full}
-\setlength{\tabcolsep}{5pt}
-\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{2.45in}>{\raggedright\arraybackslash}p{0.8in}%
->{\raggedright\arraybackslash\hsize=0.88\hsize}X>{\raggedright\arraybackslash\hsize=1.12\hsize}X@{}}\toprule
- & UEFA draw & capped draw & Cayley template\\\midrule
-Densest five-team group, $D_5$ & 8--9 & 6 & 6\\
-Densest six-team group, $D_6$ & 11--12 & 9 & 9\\
-Rule change & none & no two of a team's opponents meet & publish the design\\
-Country cap & 2 & 2 & 2\\
-Ceremony & current & current & teams drawn to positions\\
-Other fields & every field with a valid draw & a triangle-free draw, or the fallback & a fitting design, if one exists (design finder)\\
-Same position for every club & no & no & yes\\
-Opponent probability moved & --- & 1.5--1.7\% (8.3 pp) & not measured\\
-Spread of top-24 chance within pots 2/3/4 (SD) & 8.1/10.3/7.1 & 8.1/10.4/7.0 & not measured\\
-Largest change in a club's top-24 chance & --- & 1.2 & not measured\\\bottomrule
-\end{tabularx}\end{table}
-
-\paragraph{The ceremony runs.} We ran 1{,}000 draws of each of the six fields, 6{,}000 in all, under the country cap
-of two: the three Champions League fields on $C_{36}(1,8,10,17)$ and the three Europa League fields on $C_{36}(1,4,10,17)$.
-No draw got stuck and no completion check was left undecided. Every draw obeyed the rules and had $D_5=6$. The median
-draw took 0.35 to 0.36 seconds of CPU time on one core for the Champions League (95th percentile at most
-0.45 seconds), and 0.13 to 0.17 seconds for the Europa League.
-
 \paragraph{How many assignments.} CP-SAT enumeration finds at least $3.0\times10^{8}$ valid assignments of the 2025/26 Europa
 League field on $C_{36}(1,4,10,17)$ under the country cap of two. This count allows the four pots on the four residue
 classes in any order; with the pots in the design's order, which the ceremony uses, it is at least $1.1\times10^{7}$.
@@ -1157,8 +1089,6 @@ Both are lower bounds. The rotation $x\mapsto x+1$ and the reflection $x\mapsto 
 permute the residue classes like the eight symmetries of a square. So the 24 orders fall into three classes of eight
 with equal counts. We enumerated one order of each class for 120 seconds, which does not exhaust it, and multiplied by
 eight.
-
-\paragraph{Match days.} CP-SAT splits every one of the 443 designs into eight match days of 18 matches, among them $C_{36}(1,4,10,17)$. With the natural orientation of the design, the match days can be chosen so that every pot has four or five teams at home on every match day. A \emph{break}, a team playing at home, or away, on two consecutive match days, cannot be avoided entirely. Without breaks every team alternates; two teams that alternate in step cannot meet, so the match graph would be bipartite, which the design is not. The fewest breaks we found are 28 for $C_{36}(1,4,10,17)$, not proven optimal (the solver's lower bound is 16). No team plays three home or three away matches in a row. We optimised pot balance and breaks separately.
 
 \paragraph{The template and the baseline cut the tail, not the average.} As Section~\ref{sec:penalty} predicts, neither can change how
 dense the average group is; it can only remove the extremes. Figure~\ref{fig:tail} shows this for the 2025/26
@@ -1198,11 +1128,6 @@ teams all reach the top 24. Both groups are worth watching, but one season canno
 gives a single yes-or-no outcome. The 2026/27 Europa League draw contains similar groups, most of them
 less balanced (Appendix~\ref{app:empirical}).
 
-\paragraph{Simulated draws.} In the Champions and Europa Leagues, no simulated draw escapes dense groups: 20{,}000 draws
-per real field give none without a dense five-team group, and none without a dense six-team group, in any of the six
-fields, and almost every draw has five teams with at least eight of their ten matches. The procedure does no better than a
-schedule built without regard to overlap: it gives about 60 triangles per draw, and random wiring gives 59 (see Typical draws below).
-
 \paragraph{Related work in full.} Guyon et al.~\cite{guyon2025draw} describe and analyse UEFA's draw algorithm and its
 uniformity; we use their procedure as our model of the draw. A line of work by Csat\'o studies the non-uniformity of
 constrained draws, the uncertainty a draw leaves, and the new format's ranking, incentives and qualification
@@ -1214,39 +1139,6 @@ plays the same number of matches; the extreme schedules they identify are global
 are standard in sports scheduling~\cite{rasmussen2008survey,ribeiro2016edge}, and fixed tournament schedules with
 balance properties are a classical subject of combinatorial design theory~\cite{anderson1997designs}. To our
 knowledge, none of these studies the overlap structure of the draw.
-
-\paragraph{The real draws in full.} Table~\ref{tab:realfull} gives the complete counts behind Table~\ref{tab:real},
-including four-team groups and the five-team groups with eight and nine matches.
-
-\begin{table}[t]\centering\small
-\caption{\textbf{Dense four- and five-team groups appear in every real draw, and the 2025/26 Champions League draw has the most
-five-team groups with eight or more matches.} The six real draws in full. $N_{k,m}$: number of $k$-team groups
-with at least $m$ internal matches. $N_{4,6}$ counts four teams that all play each other, and $N_{5,9}$ the
-five-team groups with exactly nine (no real draw has one with all ten). Dense groups: $N_{5,7}$ and $N_{6,10}$; a
-schedule at the floor has $D_5=6$ and $N_{5,7}=0$. $D_5$, $D_6$: internal matches of the densest five- and six-team
-group; the $N_{5,m}$ entry with $m=D_5$ counts the five-team groups at the maximum. Simulated: mean of $N_{5,7}$ in
-20{,}000 draws of the field under UEFA's procedure, and the share of them with no
-larger $N_{5,7}$ than the real draw.}\label{tab:realfull}
-\setlength{\tabcolsep}{4.5pt}
-\begin{tabular}{lrrrrrrrrrrr}\toprule
- & & \multicolumn{2}{c}{four teams} & \multicolumn{4}{c}{five teams} & \multicolumn{2}{c}{six teams} &
-\multicolumn{2}{c}{simulated}\\
-\cmidrule(lr){3-4}\cmidrule(lr){5-8}\cmidrule(lr){9-10}\cmidrule(l){11-12}
-Draw & triangles & $N_{4,5}$ & $N_{4,6}$ & $D_5$ & $N_{5,7}$ & $N_{5,8}$ & $N_{5,9}$ & $D_6$ & $N_{6,10}$ &
-$N_{5,7}$ & percentile\\\midrule
-UCL 2024/25 & 63 & 84 & 4 & 9 & 225 & 17 & 3 & 12 & 106 & 253.7 & 33\%\\
-UCL 2025/26 & 72 & 109 & 5 & 9 & 332 & 29 & 1 & 11 & 159 & 262.2 & 88\%\\
-UCL 2026/27 & 68 & 89 & 4 & 8 & 265 & 17 & 0 & 11 & 89 & 251.4 & 62\%\\
-UEL 2024/25 & 62 & 87 & 3 & 9 & 240 & 17 & 2 & 12 & 104 & 225.0 & 63\%\\
-UEL 2025/26 & 49 & 60 & 0 & 8 & 146 & 6 & 0 & 11 & 42 & 224.5 & 6\%\\
-UEL 2026/27 & 64 & 89 & 2 & 8 & 238 & 16 & 0 & 11 & 90 & 223.3 & 63\%\\\bottomrule
-\end{tabular}\end{table}
-
-\paragraph{Typical draws.} Under UEFA's procedure, five teams with at least eight internal matches occur in at least
-99.6\% of draws, and five with at least nine in 34--48\%. Over the 330 drawable fields of the random set, the expected number of dense five-team
-groups rises with the size of the largest association, $a_{\max}$: 243 for $a_{\max}=4$, 255 for 5 and 267 for 6.
-A schedule that ignores overlap does the same. Wiring each pot and each pair of pots at random under the pot rule
-alone gives 59 triangles and 216 dense five-team groups on average, and a dense group in all 2{,}000 samples.
 
 \paragraph{Clubs from large associations.} Clubs from large associations sit in slightly more dense groups. In the
 2025/26 Champions League field, after removing pot effects, the count rises steadily from one-club to six-club
@@ -1436,7 +1328,7 @@ draw reaches, and all three real fields fit under the draw rules, including UEFA
 the template draw itself and its effect on opponent probabilities are not tested, and our evaluation covers three fields and
 500 simulated draws of each.
 
-\section{Proofs, the census of designs and further structural results}\label{app:proofs}
+\section{Proofs and the census of designs}\label{app:proofs}
 \subsection{Proofs}
 \paragraph{Proof of Theorem~\ref{thm:floor}.}
 \emph{$G$ has no triangle.} Fix a team $v$. Its eight opponents do not play each other, so each has seven matches

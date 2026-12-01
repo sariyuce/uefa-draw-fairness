@@ -39,7 +39,7 @@ def load(p):
 
 # Claims of text that is no longer typeset (the Conference League appendix and the parts of the earlier, longer appendix kept
 # commented out in paper/main.tex). Their assertions still run; only the check that the text quotes them is retired.
-RETIRED = ['example caption', 'example five', 'example pots', 'example row A', 'example row B', 'example row C', 'example row D', 'example row E', 'example row F', 'example row G', 'example row X', 'example slots', 'example splits', 'example tight', 'example xy', 'exceptions 346', 'groups all', 'groups best', 'groups count', 'groups pots', 'groups setup', 'groups sparsest', 'maximal count', 'maximal infeasible', 'maximal valid', 'maximal vms', 'named 2025/26 uecl', 'next uecl', 'orientation uecl', 'table 1 uecl draws', 'table 1 uecl floor', 'table real (main): uecl-24-25', 'table real (main): uecl-25-26', 'table real (main): uecl-26-27', 'table real: uecl-24-25', 'table real: uecl-25-26', 'table real: uecl-26-27', 'uecl S', 'uecl all dense', 'uecl classes', 'uecl conclusion', 'uecl connection sets', 'uecl connection sets (footnote)', 'uecl count', 'uecl dense', 'uecl draws', 'uecl floor lead', 'uecl footnote', 'uecl format', 'uecl group', 'uecl home away', 'uecl involutions', 'uecl lead', 'uecl lead seats', 'uecl mantel', 'uecl no K23', 'uecl no circulant', 'uecl note', 'uecl note floor', 'uecl note rings', 'uecl note seats', 'uecl pots', 'uecl proof', 'uecl proof end', 'uecl prop', 'uecl real D', 'uecl real vs sim', 'uecl recommend condition', 'uecl recommend effect', 'uecl recommend eval', 'uecl residues', 'uecl rules obeyed', 'uecl seating', 'uecl simulator', 'uecl subgroup', 'uecl table D5', 'uecl table D6', 'uecl table caption', 'uecl table dense', 'uecl table floor', 'uecl table seats', 'uecl table takeaway', 'uecl table triangles', 'uecl two classes', 'universe 7s', 'universe appendix', 'universe row 1', 'universe row 2', 'universe row 3', 'universe row 4', 'universe row 5', 'universe row 6', 'universe row 7', 'universe sixes', 'universe totals']
+RETIRED = ['TV mean', 'breaks', 'capped per-team (app)', 'capped resolution', 'capped se', 'capped timing', 'capped z', 'ceremony draws (app)', 'ceremony time (app)', 'clique eight', 'compare caption', 'compare caption draws', 'compare caption other', 'compare caption ucl', 'compare lottery', 'compare opponents', 'compare per-team', 'count by amax', 'draws per field (table 1)', 'draws per field (typical)', 'example caption', 'example five', 'example pots', 'example row A', 'example row B', 'example row C', 'example row D', 'example row E', 'example row F', 'example row G', 'example row X', 'example slots', 'example splits', 'example tight', 'example xy', 'exceptions 346', 'field set random', 'groups all', 'groups best', 'groups count', 'groups pots', 'groups setup', 'groups sparsest', 'match days split', 'max pair change', 'maximal count', 'maximal infeasible', 'maximal valid', 'maximal vms', 'named 2025/26 uecl', 'next uecl', 'orientation uecl', 'p(5,8)', 'p(5,8) words', 'p(5,9)', 'pairings 2pp', 'pot balance', 'random baseline', 'random baseline (3.3)', 'synthetic fields with draws', 'table 1 no ten', 'table 1 uecl draws', 'table 1 uecl floor', 'table full draws', 'table full takeaway', 'table full takeaway (dense)', 'table real (main): uecl-24-25', 'table real (main): uecl-25-26', 'table real (main): uecl-26-27', 'table real: ucl-24-25', 'table real: ucl-25-26', 'table real: ucl-26-27', 'table real: uecl-24-25', 'table real: uecl-25-26', 'table real: uecl-26-27', 'table real: uel-24-25', 'table real: uel-25-26', 'table real: uel-26-27', 'triangles per draw', 'uecl S', 'uecl all dense', 'uecl classes', 'uecl conclusion', 'uecl connection sets', 'uecl connection sets (footnote)', 'uecl count', 'uecl dense', 'uecl draws', 'uecl floor lead', 'uecl footnote', 'uecl format', 'uecl group', 'uecl home away', 'uecl involutions', 'uecl lead', 'uecl lead seats', 'uecl mantel', 'uecl no K23', 'uecl no circulant', 'uecl note', 'uecl note floor', 'uecl note rings', 'uecl note seats', 'uecl pots', 'uecl proof', 'uecl proof end', 'uecl prop', 'uecl real D', 'uecl real vs sim', 'uecl recommend condition', 'uecl recommend effect', 'uecl recommend eval', 'uecl residues', 'uecl rules obeyed', 'uecl seating', 'uecl simulator', 'uecl subgroup', 'uecl table D5', 'uecl table D6', 'uecl table caption', 'uecl table dense', 'uecl table floor', 'uecl table seats', 'uecl table takeaway', 'uecl table triangles', 'uecl two classes', 'universe 7s', 'universe appendix', 'universe row 1', 'universe row 2', 'universe row 3', 'universe row 4', 'universe row 5', 'universe row 6', 'universe row 7', 'universe sixes', 'universe totals']
 
 
 def claim(label, text):
@@ -953,7 +953,7 @@ assert sum(exc.values()) == 8 and set(exc) == {5}
 # Sec. 2.3 (Fields): the two sets of synthetic fields that remain (the existence grid and the random exposure runs),
 # one bullet each; the realistic set is no longer defined in the paper
 assert len(by) % len(P) == 0 and len(S["profiles"]) == len(_runs) == 2 * len(P)
-claim("field sets profiles", f"we use three sets of synthetic fields, built from the {len(P)} Champions League profiles (the Europa League is covered only by its three real fields)")
+claim("field sets profiles", f"we use two sets of synthetic fields, built from the {len(P)} Champions League profiles (the Europa League is covered only by its three real fields)")
 claim("field set realistic", f"the \\emph{{realistic set}}: four placements per profile built by resampling the pot placements of the real "
       f"fields, {4 * len(P)} fields")
 claim("field set existence", f"the \\emph{{existence set}}: {WORDS[len(by) // len(P)]} pot placements per profile "
@@ -2153,8 +2153,8 @@ claim("seasons (main)", f"came out lower than strength-matched sparser groups in
 claim("next (main)", f"The 2026/27 Champions League draw has {WORDS[NX['ucl-26-27']['n_groups']]} six-team groups with {NX['ucl-26-27']['max_internal']} of their "
       f"{NX['ucl-26-27']['of']} possible matches, {WORDS[len(UB)]} of them balanced in strength")
 claim("simulated draws (main)", f"{thou(D_)} draws per real field give none without a dense five-team group or a dense six-team group")
-claim("tail (main)", f"Under the template and the baseline it has {WORDS[cd5]} in every draw, while the average five-team group has the same "
-      f"{th['mean']:.2f} internal matches in every draw of all three")
+claim("tail (main)", f"Under the template and the baseline it has {WORDS[cd5]} in every draw. The average five-team group is the same in all three, with "
+      f"{th['mean']:.2f} internal matches in every draw")
 
 # Table existence (Sec. 3.2) and the one-sentence account of the seating result (Sec. 5.3)
 import make_figures as _mf  # noqa: E402
@@ -2315,6 +2315,9 @@ claim("edge-transitive (5.3)", "It is also the only candidate in which every mat
 # Sec. 7 (what it changes) and Sec. 6.1 (sampling limits): the number of valid draws on one design, the grids' profiles
 claim("recommend draws", f"there are at least ${sci(_tot['uel-25-26'])}$ valid assignments of clubs to positions")
 claim("sampling limits", "the grids behind Section~\\ref{sec:possible} use the 187 Champions League profiles only")
+
+# Table 1 (main text) caption: the simulated columns come from 20,000 draws of each field under UEFA's procedure
+claim("draws per field (table 1, main)", f"Simulated: mean number of dense five-team groups in {thou(D_)} draws of the field under UEFA's procedure")
 
 ok = sum(c[2] for c in claims)
 for label, text, good in claims:
