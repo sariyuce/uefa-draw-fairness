@@ -1,4 +1,4 @@
-# Reproduces every result, table and figure of the paper.
+# Reproduces every result, table and figure in paper/main.tex.
 #
 #   make test        unit tests (seconds)
 #   make light       everything except the two long Monte Carlo / existence runs (~4 h on 8 cores)
@@ -6,7 +6,9 @@
 #   make fields      the exact counts of valid fields from the stored outputs plus the short runs (see below)
 #   make fields-heavy  the cloud runs behind them (B1 on 5 VMs, Phase C on 1 VM); prints the commands, does not run them
 #   make all         heavy + light + figures
-#   make figures-only  redraw the figures from the stored outputs
+#   make verify      check that every number quoted in the paper matches the outputs
+#   make paper       build paper/main.pdf (rebuilds the file targets it depends on)
+#   make paper-only  figures from the stored outputs, then paper/main.pdf (no recomputation of outputs)
 #   make cayley matchdays symm_vs_tf   the three short runs added for Sections 5 and 6 (see README)
 #
 # Targets are files, so finished steps are not recomputed. PROCS sets the number of processes.
@@ -16,9 +18,9 @@ PROCS  ?= 8
 CEN    := data/census/alltrans36_k=08.gz
 C      := out/census
 
-.PHONY: all light heavy test figures-only cayley matchdays symm_vs_tf figures checks implications team summaries clean-light uecl web empirical deploy fields fields-heavy
+.PHONY: all light heavy test verify paper paper-only figures-only cayley matchdays symm_vs_tf figures checks implications team summaries clean-light uecl web empirical deploy fields fields-heavy
 
-all: heavy light figures
+all: heavy light paper verify
 
 light: $(C)/design_select.json $(C)/capacity_cap2.json $(C)/c_invariant.json checks implications team uecl empirical \
 	deploy fields summaries cayley matchdays symm_vs_tf figures
@@ -174,6 +176,15 @@ figures-only:
 	$(PY) code/make_figures.py
 	$(PY) code/fig_designs.py
 	$(PY) code/fig_designs4.py
+
+paper-only: figures-only
+	cd paper && latexmk -pdf -interaction=nonstopmode main.tex
+
+verify:
+	$(PY) code/paper_numbers.py
+
+paper: figures
+	cd paper && latexmk -pdf -interaction=nonstopmode main.tex
 
 test:
 	$(PY) tests/test_core.py
