@@ -1,6 +1,6 @@
 # Hidden clusters in UEFA's league-phase draw
 
-Code and data for the SSAC 2027 paper *Hidden Clusters in UEFA's League-Phase Draw: A Structural
+Code and data for the paper *Hidden Clusters in UEFA's League-Phase Draw: A Structural
 Fairness Analysis and a Cayley Graph Fix*. Every number, table and figure in `paper/main.tex` is produced
 by the scripts here, and `make verify` checks that the paper quotes them correctly.
 
