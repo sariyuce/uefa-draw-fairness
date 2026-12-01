@@ -1,0 +1,71 @@
+{
+ "profile": "6 5 4^2 3 2^3 1^8 (UCL 2025/26)",
+ "all_tables": {
+  "labelled": 3720036368,
+  "up_to_pot_relabelling": 155093072
+ },
+ "tables_passing_single_association_condition": {
+  "labelled": 2152182456,
+  "up_to_pot_relabelling": 89736093
+ },
+ "valid_fields": {
+  "labelled": 2152182456,
+  "up_to_pot_relabelling": 89736093
+ },
+ "invalid_among_condition_passing": {
+  "labelled": 0,
+  "up_to_pot_relabelling": 0
+ },
+ "undecided": {
+  "labelled": 0,
+  "up_to_pot_relabelling": 0
+ },
+ "invalid_overall": {
+  "labelled": 1567853912,
+  "up_to_pot_relabelling": 65356979
+ },
+ "failing_single_association_condition": {
+  "6-club association only": {
+   "labelled": 1399498836,
+   "up_to_pot_relabelling": 58335168
+  },
+  "5-club association only": {
+   "labelled": 95061536,
+   "up_to_pot_relabelling": 3966292
+  },
+  "both": {
+   "labelled": 73293540,
+   "up_to_pot_relabelling": 3055519
+  }
+ },
+ "cores": {
+  "orbits": 930498,
+  "labelled": 22227232,
+  "free_feasible_orbits": 930498,
+  "free_infeasible_orbits": 0,
+  "unknown_or_failed_orbits": 0,
+  "free_feasible_labelled": 22227232,
+  "free_infeasible_labelled": 0,
+  "residual_tables": 31282,
+  "residual_status": {
+   "FEASIBLE": 31282
+  }
+ },
+ "labelled_breakdown": {
+  "tables": 2152182456,
+  "valid": 2152182456,
+  "invalid": 0,
+  "undecided": 0,
+  "invalid_core": 0,
+  "invalid_pairs": 0,
+  "valid_by_relabelling": 2151434364,
+  "valid_by_swap": 0,
+  "valid_by_exact_model": 748092
+ },
+ "up_to_pot_relabelling_breakdown": {
+  "tables": 89736093,
+  "valid": 89736093,
+  "invalid": 0,
+  "undecided": 0
+ }
+}

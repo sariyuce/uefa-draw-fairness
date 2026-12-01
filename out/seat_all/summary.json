@@ -1,0 +1,42 @@
+{
+ "maximal_tables": 45644261,
+ "seated_C36_1234": 44603610,
+ "seated_6586": 868867,
+ "failures": 171784,
+ "share_C36": 0.9772008358290651,
+ "share_6586": 0.019035624215714655,
+ "share_both": 0.9962364600447797,
+ "share_fail": 0.003763539955220219,
+ "failures_checked": 171784,
+ "ucl_patterns": 68,
+ "uel_patterns": 49,
+ "ucl_realistic_profiles": 429,
+ "uel_realistic_profiles": 507,
+ "ucl_access_profiles": 187,
+ "uel_access_profiles": 405,
+ "ucl_access_all_pass": true,
+ "uel_access_all_pass": true,
+ "failures_in_ucl_realistic": 0,
+ "failures_in_uel_realistic": 0,
+ "maximal_in_ucl_realistic": 0,
+ "maximal_in_uel_realistic": 0,
+ "rule31_failures": 341,
+ "rule31_seated_third": 323,
+ "rule31_none": 18,
+ "none18_profiles": [
+  "6 5^2 4^2 3^4"
+ ],
+ "descendant_pairs": 11623774285002,
+ "descendant_median": 40166288,
+ "descendant_tables": 171784,
+ "C36_1234": {
+  "D5": 10,
+  "triangles": 216
+ },
+ "g6586": {
+  "D5": 8,
+  "triangles": 120
+ },
+ "designs_tested": 443,
+ "shards": 220050
+}

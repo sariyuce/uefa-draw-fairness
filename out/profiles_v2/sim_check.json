@@ -1,0 +1,14 @@
+{
+ "samples": 1000000,
+ "seed": 11,
+ "ucl": {
+  "enumerated": 187,
+  "hit": 183,
+  "outside": []
+ },
+ "uel": {
+  "enumerated": 405,
+  "hit": 209,
+  "outside": []
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "graphs": 2000,
+ "seed": 2,
+ "sampler": "pot rule only, configuration model with rejection per pot and pot pair",
+ "tri_mean": 59.385,
+ "tri_sd": 6.736970758434387,
+ "n57_mean": 215.926,
+ "n57_min": 74,
+ "n57_max": 442,
+ "share_d5_ge7": 1.0,
+ "share_d5_ge8": 0.991,
+ "share_d5_ge9": 0.2795,
+ "d5_counts": {
+  "7": 18,
+  "8": 1423,
+  "9": 541,
+  "10": 18
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "trifree": {
+  "status": "FEASIBLE",
+  "triangles": 0,
+  "max5": 6,
+  "max6": 9,
+  "violations": 0
+ },
+ "max5_le6": {
+  "status": "FEASIBLE",
+  "triangles": 20,
+  "max5": 6,
+  "max6": 9,
+  "violations": 0
+ },
+ "four_K9": {
+  "edges": 144,
+  "violations": 48
+ }
+}

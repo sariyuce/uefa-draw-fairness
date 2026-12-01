@@ -1,0 +1,37 @@
+{
+ "sims": 20000,
+ "seed": 42,
+ "group": [
+  "napoli",
+  "benfica",
+  "chelsea",
+  "ajax",
+  "qarabag"
+ ],
+ "matched_n": 200,
+ "rows": [
+  {
+   "draw_prob": 0.1893939393939394,
+   "hfa_elo": 76.67413776183074,
+   "joint_top24": 0.01125,
+   "se": 0.0007457693175506753,
+   "matched_mean": 0.02136025,
+   "matched_reduction": 0.4733207710583912
+  }
+ ],
+ "reduction_min": 0.4733207710583912,
+ "reduction_max": 0.4733207710583912,
+ "observed": {
+  "phases": [
+   "ucl-24-25",
+   "ucl-25-26",
+   "uecl-24-25",
+   "uecl-25-26",
+   "uel-24-25",
+   "uel-25-26"
+  ],
+  "matches": 792,
+  "draw_rate": 0.1893939393939394,
+  "implied_hfa_elo": 76.67413776183074
+ }
+}

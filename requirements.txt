@@ -1,2 +1,6 @@
-ortools>=9.0
-numpy>=1.21
+# Versions used for the paper (Python 3.9 locally, 3.11 on the cloud VM)
+numpy==2.0.2
+networkx==3.2.1
+ortools==9.15.6755
+matplotlib==3.9.4
+pynauty==2.8.8.1   # only for code/cayley_all.py

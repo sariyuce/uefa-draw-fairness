@@ -1,0 +1,200 @@
+{
+ "balance_ratio": 3.5,
+ "rows": [
+  {
+   "season": "ucl-24-25",
+   "k": 5,
+   "M": 9,
+   "ratio": 4.0,
+   "kind": "weak-link",
+   "cluster": [
+    "Bayer Leverkusen",
+    "Atl\u00e9tico Madrid",
+    "Feyenoord",
+    "Red Bull Salzburg",
+    "Sparta Prague"
+   ],
+   "actual_top24": 3,
+   "baseline_n": 100,
+   "baseline_mean": 3.62,
+   "baseline_std": 0.5993262210114949,
+   "delta_sigma": -1.0344950350305275
+  },
+  {
+   "season": "ucl-24-25",
+   "k": 6,
+   "M": 12,
+   "ratio": 6.733502917851265,
+   "kind": "weak-link",
+   "cluster": [
+    "Bayer Leverkusen",
+    "Atl\u00e9tico Madrid",
+    "Feyenoord",
+    "Red Bull Salzburg",
+    "Sparta Prague",
+    "Brest"
+   ],
+   "actual_top24": 4,
+   "baseline_n": 100,
+   "baseline_mean": 4.14,
+   "baseline_std": 0.778758400574046,
+   "delta_sigma": -0.17977334163817882
+  },
+  {
+   "season": "ucl-25-26",
+   "k": 5,
+   "M": 9,
+   "ratio": 3.40625,
+   "kind": "balanced",
+   "cluster": [
+    "Ajax",
+    "Benfica",
+    "Chelsea",
+    "Napoli",
+    "Qaraba\u011f"
+   ],
+   "actual_top24": 3,
+   "baseline_n": 100,
+   "baseline_mean": 3.31,
+   "baseline_std": 0.8609954304833048,
+   "delta_sigma": -0.3600483684634504
+  },
+  {
+   "season": "ucl-25-26",
+   "k": 6,
+   "M": 11,
+   "ratio": 3.5,
+   "kind": "balanced",
+   "cluster": [
+    "Bod\u00f8/Glimt",
+    "Borussia Dortmund",
+    "Juventus",
+    "Manchester City",
+    "Monaco",
+    "Real Madrid"
+   ],
+   "actual_top24": 6,
+   "baseline_n": 100,
+   "baseline_mean": 4.81,
+   "baseline_std": 0.7479939501726933,
+   "delta_sigma": 1.590921958292923
+  },
+  {
+   "season": "uel-24-25",
+   "k": 5,
+   "M": 9,
+   "ratio": 23.48837209302326,
+   "kind": "weak-link",
+   "cluster": [
+    "Roma",
+    "Tottenham Hotspur",
+    "AZ",
+    "Galatasaray",
+    "IF Elfsborg"
+   ],
+   "actual_top24": 4,
+   "baseline_n": 100,
+   "baseline_mean": 3.23,
+   "baseline_std": 0.7365631354644709,
+   "delta_sigma": 1.0453957888001604
+  },
+  {
+   "season": "uel-24-25",
+   "k": 6,
+   "M": 12,
+   "ratio": 23.48837209302326,
+   "kind": "weak-link",
+   "cluster": [
+    "Roma",
+    "Tottenham Hotspur",
+    "AZ",
+    "Galatasaray",
+    "Athletic Bilbao",
+    "IF Elfsborg"
+   ],
+   "actual_top24": 5,
+   "baseline_n": 100,
+   "baseline_mean": 3.51,
+   "baseline_std": 0.9044781965756874,
+   "delta_sigma": 1.6473586711554478
+  },
+  {
+   "season": "uel-25-26",
+   "k": 5,
+   "M": 8,
+   "ratio": 3.0869565217391304,
+   "kind": "balanced",
+   "cluster": [
+    "Feyenoord",
+    "Braga",
+    "Red Star Belgrade",
+    "Celtic",
+    "Sturm Graz"
+   ],
+   "actual_top24": 3,
+   "baseline_n": 100,
+   "baseline_mean": 3.08,
+   "baseline_std": 0.6768912897813195,
+   "delta_sigma": -0.11818736805705587
+  },
+  {
+   "season": "uel-25-26",
+   "k": 6,
+   "M": 11,
+   "ratio": 2.468373958654736,
+   "kind": "balanced",
+   "cluster": [
+    "Red Bull Salzburg",
+    "Aston Villa",
+    "Maccabi Tel Aviv",
+    "Basel",
+    "SC Freiburg",
+    "Bologna"
+   ],
+   "actual_top24": 3,
+   "baseline_n": 100,
+   "baseline_mean": 3.98,
+   "baseline_std": 0.9318169499868674,
+   "delta_sigma": -1.0517087073956013
+  },
+  {
+   "season": "uecl-25-26",
+   "k": 5,
+   "M": 7,
+   "ratio": 7.266666666666667,
+   "kind": "weak-link",
+   "cluster": [
+    "AZ",
+    "Slovan Bratislava",
+    "Rayo Vallecano",
+    "Jagiellonia Bia\u0142ystok",
+    "Shk\u00ebndija"
+   ],
+   "actual_top24": 4,
+   "baseline_n": 100,
+   "baseline_mean": 3.58,
+   "baseline_std": 0.5717243101956457,
+   "delta_sigma": 0.7346198027792009
+  },
+  {
+   "season": "uecl-25-26",
+   "k": 6,
+   "M": 10,
+   "ratio": 7.266666666666667,
+   "kind": "weak-link",
+   "cluster": [
+    "AZ",
+    "Slovan Bratislava",
+    "Rayo Vallecano",
+    "Jagiellonia Bia\u0142ystok",
+    "Drita",
+    "Shk\u00ebndija"
+   ],
+   "actual_top24": 5,
+   "baseline_n": 100,
+   "baseline_mean": 4.54,
+   "baseline_std": 0.575948931518387,
+   "delta_sigma": 0.7986819226963261
+  }
+ ]
+}

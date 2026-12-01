@@ -1,0 +1,145 @@
+{
+ "phases": {
+  "ucl-24-25": {
+   "matches": 144,
+   "home_wins": 77,
+   "draws": 18,
+   "away_wins": 49
+  },
+  "ucl-25-26": {
+   "matches": 144,
+   "home_wins": 71,
+   "draws": 25,
+   "away_wins": 48
+  },
+  "uecl-24-25": {
+   "matches": 108,
+   "home_wins": 57,
+   "draws": 22,
+   "away_wins": 29
+  },
+  "uecl-25-26": {
+   "matches": 108,
+   "home_wins": 56,
+   "draws": 25,
+   "away_wins": 27
+  },
+  "uel-24-25": {
+   "matches": 144,
+   "home_wins": 70,
+   "draws": 35,
+   "away_wins": 39
+  },
+  "uel-25-26": {
+   "matches": 144,
+   "home_wins": 76,
+   "draws": 25,
+   "away_wins": 43
+  }
+ },
+ "by_competition": {
+  "ucl": {
+   "matches": 288,
+   "home_wins": 148,
+   "draws": 43,
+   "away_wins": 97,
+   "phases": [
+    "ucl-24-25",
+    "ucl-25-26"
+   ],
+   "draw_rate": 0.14930555555555555,
+   "draw_rate_se": 0.02100044697240944,
+   "home_expected_score": 0.5885416666666666,
+   "implied_hfa_elo": 62.180540877191305
+  },
+  "uecl": {
+   "matches": 216,
+   "home_wins": 113,
+   "draws": 47,
+   "away_wins": 56,
+   "phases": [
+    "uecl-24-25",
+    "uecl-25-26"
+   ],
+   "draw_rate": 0.2175925925925926,
+   "draw_rate_se": 0.02807447570842421,
+   "home_expected_score": 0.6319444444444444,
+   "implied_hfa_elo": 93.90620908812181
+  },
+  "uel": {
+   "matches": 288,
+   "home_wins": 146,
+   "draws": 60,
+   "away_wins": 82,
+   "phases": [
+    "uel-24-25",
+    "uel-25-26"
+   ],
+   "draw_rate": 0.20833333333333334,
+   "draw_rate_se": 0.023930640194601078,
+   "home_expected_score": 0.6111111111111112,
+   "implied_hfa_elo": 78.51785805758733
+  }
+ },
+ "all": {
+  "matches": 792,
+  "home_wins": 407,
+  "draws": 150,
+  "away_wins": 235,
+  "phases": [
+   "ucl-24-25",
+   "ucl-25-26",
+   "uecl-24-25",
+   "uecl-25-26",
+   "uel-24-25",
+   "uel-25-26"
+  ],
+  "draw_rate": 0.1893939393939394,
+  "draw_rate_se": 0.013922761100445595,
+  "home_expected_score": 0.6085858585858586,
+  "implied_hfa_elo": 76.67413776183074
+ },
+ "home_away_per_team": {
+  "ucl-24-25": [
+   [
+    4,
+    4
+   ]
+  ],
+  "ucl-25-26": [
+   [
+    4,
+    4
+   ]
+  ],
+  "uecl-24-25": [
+   [
+    3,
+    3
+   ]
+  ],
+  "uecl-25-26": [
+   [
+    3,
+    3
+   ]
+  ],
+  "uel-24-25": [
+   [
+    4,
+    4
+   ]
+  ],
+  "uel-25-26": [
+   [
+    4,
+    4
+   ]
+  ]
+ },
+ "model_c": {
+  "draw": "ucl-25-26",
+  "matches": 144,
+  "mean_draw_prob": 0.18977327728580484
+ }
+}

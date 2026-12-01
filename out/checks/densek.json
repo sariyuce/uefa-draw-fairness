@@ -1,0 +1,272 @@
+{
+ "C36(1,4,10,17)": {
+  "5": {
+   "edges": 6,
+   "status": "OPTIMAL",
+   "turan": 6
+  },
+  "6": {
+   "edges": 8,
+   "status": "OPTIMAL",
+   "turan": 9
+  },
+  "7": {
+   "edges": 10,
+   "status": "FEASIBLE",
+   "turan": 12
+  },
+  "8": {
+   "edges": 13,
+   "status": "FEASIBLE",
+   "turan": 16
+  },
+  "9": {
+   "edges": 15,
+   "status": "FEASIBLE",
+   "turan": 20
+  }
+ },
+ "C36(1,8,10,17)": {
+  "5": {
+   "edges": 6,
+   "status": "OPTIMAL",
+   "turan": 6
+  },
+  "6": {
+   "edges": 9,
+   "status": "OPTIMAL",
+   "turan": 9
+  },
+  "7": {
+   "edges": 12,
+   "status": "FEASIBLE",
+   "turan": 12
+  },
+  "8": {
+   "edges": 16,
+   "status": "FEASIBLE",
+   "turan": 16
+  },
+  "9": {
+   "edges": 20,
+   "status": "FEASIBLE",
+   "turan": 20
+  }
+ },
+ "C36(1,4,6,17)": {
+  "5": {
+   "edges": 6,
+   "status": "OPTIMAL",
+   "turan": 6
+  },
+  "6": {
+   "edges": 8,
+   "status": "OPTIMAL",
+   "turan": 9
+  },
+  "7": {
+   "edges": 10,
+   "status": "FEASIBLE",
+   "turan": 12
+  },
+  "8": {
+   "edges": 13,
+   "status": "FEASIBLE",
+   "turan": 16
+  },
+  "9": {
+   "edges": 16,
+   "status": "FEASIBLE",
+   "turan": 20
+  }
+ },
+ "H977": {
+  "5": {
+   "edges": 6,
+   "status": "OPTIMAL",
+   "turan": 6
+  },
+  "6": {
+   "edges": 8,
+   "status": "OPTIMAL",
+   "turan": 9
+  },
+  "7": {
+   "edges": 10,
+   "status": "FEASIBLE",
+   "turan": 12
+  },
+  "8": {
+   "edges": 13,
+   "status": "FEASIBLE",
+   "turan": 16
+  },
+  "9": {
+   "edges": 15,
+   "status": "FEASIBLE",
+   "turan": 20
+  }
+ },
+ "ucl-24-25": {
+  "5": {
+   "edges": 9,
+   "status": "OPTIMAL",
+   "turan": 6
+  },
+  "6": {
+   "edges": 12,
+   "status": "FEASIBLE",
+   "turan": 9
+  },
+  "7": {
+   "edges": 14,
+   "status": "FEASIBLE",
+   "turan": 12
+  },
+  "8": {
+   "edges": 17,
+   "status": "FEASIBLE",
+   "turan": 16
+  },
+  "9": {
+   "edges": 20,
+   "status": "FEASIBLE",
+   "turan": 20
+  }
+ },
+ "ucl-25-26": {
+  "5": {
+   "edges": 9,
+   "status": "OPTIMAL",
+   "turan": 6
+  },
+  "6": {
+   "edges": 11,
+   "status": "FEASIBLE",
+   "turan": 9
+  },
+  "7": {
+   "edges": 15,
+   "status": "FEASIBLE",
+   "turan": 12
+  },
+  "8": {
+   "edges": 18,
+   "status": "FEASIBLE",
+   "turan": 16
+  },
+  "9": {
+   "edges": 21,
+   "status": "FEASIBLE",
+   "turan": 20
+  }
+ },
+ "ucl-26-27": {
+  "5": {
+   "edges": 8,
+   "status": "OPTIMAL",
+   "turan": 6
+  },
+  "6": {
+   "edges": 11,
+   "status": "FEASIBLE",
+   "turan": 9
+  },
+  "7": {
+   "edges": 13,
+   "status": "FEASIBLE",
+   "turan": 12
+  },
+  "8": {
+   "edges": 16,
+   "status": "FEASIBLE",
+   "turan": 16
+  },
+  "9": {
+   "edges": 20,
+   "status": "FEASIBLE",
+   "turan": 20
+  }
+ },
+ "uel-24-25": {
+  "5": {
+   "edges": 9,
+   "status": "OPTIMAL",
+   "turan": 6
+  },
+  "6": {
+   "edges": 12,
+   "status": "FEASIBLE",
+   "turan": 9
+  },
+  "7": {
+   "edges": 14,
+   "status": "FEASIBLE",
+   "turan": 12
+  },
+  "8": {
+   "edges": 17,
+   "status": "FEASIBLE",
+   "turan": 16
+  },
+  "9": {
+   "edges": 19,
+   "status": "FEASIBLE",
+   "turan": 20
+  }
+ },
+ "uel-25-26": {
+  "5": {
+   "edges": 8,
+   "status": "OPTIMAL",
+   "turan": 6
+  },
+  "6": {
+   "edges": 11,
+   "status": "FEASIBLE",
+   "turan": 9
+  },
+  "7": {
+   "edges": 14,
+   "status": "FEASIBLE",
+   "turan": 12
+  },
+  "8": {
+   "edges": 17,
+   "status": "FEASIBLE",
+   "turan": 16
+  },
+  "9": {
+   "edges": 20,
+   "status": "FEASIBLE",
+   "turan": 20
+  }
+ },
+ "uel-26-27": {
+  "5": {
+   "edges": 8,
+   "status": "OPTIMAL",
+   "turan": 6
+  },
+  "6": {
+   "edges": 11,
+   "status": "FEASIBLE",
+   "turan": 9
+  },
+  "7": {
+   "edges": 14,
+   "status": "FEASIBLE",
+   "turan": 12
+  },
+  "8": {
+   "edges": 17,
+   "status": "FEASIBLE",
+   "turan": 16
+  },
+  "9": {
+   "edges": 20,
+   "status": "FEASIBLE",
+   "turan": 20
+  }
+ }
+}

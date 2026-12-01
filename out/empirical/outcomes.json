@@ -1,0 +1,784 @@
+{
+ "seasons": {
+  "ucl-24-25": {
+   "max_internal": 9,
+   "n_tied": 3,
+   "final_table": [
+    "Liverpool",
+    "Barcelona",
+    "Arsenal",
+    "Inter Milan",
+    "Atlético Madrid",
+    "Bayer Leverkusen",
+    "Lille",
+    "Aston Villa",
+    "Atalanta",
+    "Borussia Dortmund",
+    "Bayern Munich",
+    "Real Madrid",
+    "Milan",
+    "PSV Eindhoven",
+    "Paris Saint-Germain",
+    "Benfica",
+    "Monaco",
+    "Brest",
+    "Feyenoord",
+    "Juventus",
+    "Celtic",
+    "Manchester City",
+    "Sporting CP",
+    "Club Brugge",
+    "Dinamo Zagreb",
+    "VfB Stuttgart",
+    "Shakhtar Donetsk",
+    "Bologna",
+    "Red Star Belgrade",
+    "Sturm Graz",
+    "Sparta Prague",
+    "RB Leipzig",
+    "Girona",
+    "Red Bull Salzburg",
+    "Slovan Bratislava",
+    "Young Boys"
+   ],
+   "groups": [
+    {
+     "teams": [
+      "Bayer Leverkusen",
+      "Atlético Madrid",
+      "Feyenoord",
+      "Red Bull Salzburg",
+      "Sparta Prague"
+     ],
+     "ids": [
+      "bayer-leverkusen",
+      "atletico-madrid",
+      "feyenoord",
+      "red-bull-salzburg",
+      "sparta-prague"
+     ],
+     "pots": [
+      2,
+      2,
+      3,
+      3,
+      4
+     ],
+     "internal": 9,
+     "missing_pairs": [
+      [
+       "Atlético Madrid",
+       "Feyenoord"
+      ]
+     ],
+     "ranks": {
+      "Bayer Leverkusen": 6,
+      "Atlético Madrid": 5,
+      "Feyenoord": 19,
+      "Red Bull Salzburg": 34,
+      "Sparta Prague": 31
+     },
+     "top24": [
+      "Bayer Leverkusen",
+      "Atlético Madrid",
+      "Feyenoord"
+     ],
+     "missed": [
+      "Red Bull Salzburg",
+      "Sparta Prague"
+     ],
+     "n_top24": 3
+    },
+    {
+     "teams": [
+      "Bayer Leverkusen",
+      "Atlético Madrid",
+      "Red Bull Salzburg",
+      "Sparta Prague",
+      "Brest"
+     ],
+     "ids": [
+      "bayer-leverkusen",
+      "atletico-madrid",
+      "red-bull-salzburg",
+      "sparta-prague",
+      "brest"
+     ],
+     "pots": [
+      2,
+      2,
+      3,
+      4,
+      4
+     ],
+     "internal": 9,
+     "missing_pairs": [
+      [
+       "Atlético Madrid",
+       "Brest"
+      ]
+     ],
+     "ranks": {
+      "Bayer Leverkusen": 6,
+      "Atlético Madrid": 5,
+      "Red Bull Salzburg": 34,
+      "Sparta Prague": 31,
+      "Brest": 18
+     },
+     "top24": [
+      "Bayer Leverkusen",
+      "Atlético Madrid",
+      "Brest"
+     ],
+     "missed": [
+      "Red Bull Salzburg",
+      "Sparta Prague"
+     ],
+     "n_top24": 3
+    },
+    {
+     "teams": [
+      "Bayer Leverkusen",
+      "Feyenoord",
+      "Red Bull Salzburg",
+      "Sparta Prague",
+      "Brest"
+     ],
+     "ids": [
+      "bayer-leverkusen",
+      "feyenoord",
+      "red-bull-salzburg",
+      "sparta-prague",
+      "brest"
+     ],
+     "pots": [
+      2,
+      3,
+      3,
+      4,
+      4
+     ],
+     "internal": 9,
+     "missing_pairs": [
+      [
+       "Feyenoord",
+       "Brest"
+      ]
+     ],
+     "ranks": {
+      "Bayer Leverkusen": 6,
+      "Feyenoord": 19,
+      "Red Bull Salzburg": 34,
+      "Sparta Prague": 31,
+      "Brest": 18
+     },
+     "top24": [
+      "Bayer Leverkusen",
+      "Feyenoord",
+      "Brest"
+     ],
+     "missed": [
+      "Red Bull Salzburg",
+      "Sparta Prague"
+     ],
+     "n_top24": 3
+    }
+   ],
+   "blog_group": {
+    "teams": [
+     "Bayer Leverkusen",
+     "Atlético Madrid",
+     "Feyenoord",
+     "Red Bull Salzburg",
+     "Sparta Prague"
+    ],
+    "ids": [
+     "bayer-leverkusen",
+     "atletico-madrid",
+     "feyenoord",
+     "red-bull-salzburg",
+     "sparta-prague"
+    ],
+    "pots": [
+     2,
+     2,
+     3,
+     3,
+     4
+    ],
+    "internal": 9,
+    "missing_pairs": [
+     [
+      "Atlético Madrid",
+      "Feyenoord"
+     ]
+    ],
+    "ranks": {
+     "Bayer Leverkusen": 6,
+     "Atlético Madrid": 5,
+     "Feyenoord": 19,
+     "Red Bull Salzburg": 34,
+     "Sparta Prague": 31
+    },
+    "top24": [
+     "Bayer Leverkusen",
+     "Atlético Madrid",
+     "Feyenoord"
+    ],
+    "missed": [
+     "Red Bull Salzburg",
+     "Sparta Prague"
+    ],
+    "n_top24": 3
+   }
+  },
+  "ucl-25-26": {
+   "max_internal": 9,
+   "n_tied": 1,
+   "final_table": [
+    "Arsenal",
+    "Bayern Munich",
+    "Liverpool",
+    "Tottenham",
+    "Barcelona",
+    "Chelsea",
+    "Sporting CP",
+    "Manchester City",
+    "Real Madrid",
+    "Inter",
+    "Paris Saint-Germain",
+    "Newcastle",
+    "Juventus",
+    "Atlético Madrid",
+    "Atalanta",
+    "Leverkusen",
+    "Borussia Dortmund",
+    "Olympiacos",
+    "Club Brugge",
+    "Galatasaray",
+    "Monaco",
+    "Qarabağ",
+    "Bodø/Glimt",
+    "Benfica",
+    "Marseille",
+    "Pafos",
+    "Union SG",
+    "PSV",
+    "Athletic Club",
+    "Napoli",
+    "Copenhagen",
+    "Ajax",
+    "Eintracht Frankfurt",
+    "Slavia Praha",
+    "Villarreal",
+    "Kairat Almaty"
+   ],
+   "groups": [
+    {
+     "teams": [
+      "Chelsea",
+      "Benfica",
+      "Ajax",
+      "Napoli",
+      "Qarabağ"
+     ],
+     "ids": [
+      "chelsea",
+      "benfica",
+      "ajax",
+      "napoli",
+      "qarabag"
+     ],
+     "pots": [
+      1,
+      2,
+      3,
+      3,
+      4
+     ],
+     "internal": 9,
+     "missing_pairs": [
+      [
+       "Ajax",
+       "Napoli"
+      ]
+     ],
+     "ranks": {
+      "Chelsea": 6,
+      "Benfica": 24,
+      "Ajax": 32,
+      "Napoli": 30,
+      "Qarabağ": 22
+     },
+     "top24": [
+      "Chelsea",
+      "Benfica",
+      "Qarabağ"
+     ],
+     "missed": [
+      "Ajax",
+      "Napoli"
+     ],
+     "n_top24": 3
+    }
+   ],
+   "blog_group": {
+    "teams": [
+     "Chelsea",
+     "Benfica",
+     "Ajax",
+     "Napoli",
+     "Qarabağ"
+    ],
+    "ids": [
+     "chelsea",
+     "benfica",
+     "ajax",
+     "napoli",
+     "qarabag"
+    ],
+    "pots": [
+     1,
+     2,
+     3,
+     3,
+     4
+    ],
+    "internal": 9,
+    "missing_pairs": [
+     [
+      "Ajax",
+      "Napoli"
+     ]
+    ],
+    "ranks": {
+     "Chelsea": 6,
+     "Benfica": 24,
+     "Ajax": 32,
+     "Napoli": 30,
+     "Qarabağ": 22
+    },
+    "top24": [
+     "Chelsea",
+     "Benfica",
+     "Qarabağ"
+    ],
+    "missed": [
+     "Ajax",
+     "Napoli"
+    ],
+    "n_top24": 3
+   }
+  },
+  "uel-24-25": {
+   "max_internal": 9,
+   "n_tied": 2,
+   "final_table": [
+    "Lazio",
+    "Athletic Bilbao",
+    "Manchester United",
+    "Tottenham Hotspur",
+    "Eintracht Frankfurt",
+    "Lyon",
+    "Olympiacos",
+    "Rangers",
+    "Bodø/Glimt",
+    "Anderlecht",
+    "FCSB",
+    "Ajax",
+    "Real Sociedad",
+    "Galatasaray",
+    "Roma",
+    "Viktoria Plzeň",
+    "Ferencváros",
+    "Porto",
+    "AZ",
+    "Midtjylland",
+    "Union Saint-Gilloise",
+    "PAOK",
+    "Twente",
+    "Fenerbahçe",
+    "Braga",
+    "IF Elfsborg",
+    "TSG Hoffenheim",
+    "Beşiktaş",
+    "Maccabi Tel Aviv",
+    "Slavia Prague",
+    "Malmö FF",
+    "RFS",
+    "Ludogorets Razgrad",
+    "Dynamo Kyiv",
+    "Nice",
+    "Qarabağ"
+   ],
+   "groups": [
+    {
+     "teams": [
+      "Roma",
+      "Tottenham Hotspur",
+      "AZ",
+      "Galatasaray",
+      "IF Elfsborg"
+     ],
+     "ids": [
+      "roma",
+      "tottenham-hotspur",
+      "az",
+      "galatasaray",
+      "if-elfsborg"
+     ],
+     "pots": [
+      1,
+      1,
+      2,
+      3,
+      4
+     ],
+     "internal": 9,
+     "missing_pairs": [
+      [
+       "Roma",
+       "Galatasaray"
+      ]
+     ],
+     "ranks": {
+      "Roma": 15,
+      "Tottenham Hotspur": 4,
+      "AZ": 19,
+      "Galatasaray": 14,
+      "IF Elfsborg": 26
+     },
+     "top24": [
+      "Roma",
+      "Tottenham Hotspur",
+      "AZ",
+      "Galatasaray"
+     ],
+     "missed": [
+      "IF Elfsborg"
+     ],
+     "n_top24": 4
+    },
+    {
+     "teams": [
+      "Roma",
+      "Tottenham Hotspur",
+      "AZ",
+      "Athletic Bilbao",
+      "IF Elfsborg"
+     ],
+     "ids": [
+      "roma",
+      "tottenham-hotspur",
+      "az",
+      "athletic-bilbao",
+      "if-elfsborg"
+     ],
+     "pots": [
+      1,
+      1,
+      2,
+      4,
+      4
+     ],
+     "internal": 9,
+     "missing_pairs": [
+      [
+       "Tottenham Hotspur",
+       "Athletic Bilbao"
+      ]
+     ],
+     "ranks": {
+      "Roma": 15,
+      "Tottenham Hotspur": 4,
+      "AZ": 19,
+      "Athletic Bilbao": 2,
+      "IF Elfsborg": 26
+     },
+     "top24": [
+      "Roma",
+      "Tottenham Hotspur",
+      "AZ",
+      "Athletic Bilbao"
+     ],
+     "missed": [
+      "IF Elfsborg"
+     ],
+     "n_top24": 4
+    }
+   ],
+   "blog_group": {
+    "teams": [
+     "Roma",
+     "Tottenham Hotspur",
+     "AZ",
+     "Galatasaray",
+     "IF Elfsborg"
+    ],
+    "ids": [
+     "roma",
+     "tottenham-hotspur",
+     "az",
+     "galatasaray",
+     "if-elfsborg"
+    ],
+    "pots": [
+     1,
+     1,
+     2,
+     3,
+     4
+    ],
+    "internal": 9,
+    "missing_pairs": [
+     [
+      "Roma",
+      "Galatasaray"
+     ]
+    ],
+    "ranks": {
+     "Roma": 15,
+     "Tottenham Hotspur": 4,
+     "AZ": 19,
+     "Galatasaray": 14,
+     "IF Elfsborg": 26
+    },
+    "top24": [
+     "Roma",
+     "Tottenham Hotspur",
+     "AZ",
+     "Galatasaray"
+    ],
+    "missed": [
+     "IF Elfsborg"
+    ],
+    "n_top24": 4
+   }
+  },
+  "uel-25-26": {
+   "max_internal": 8,
+   "n_tied": 6,
+   "final_table": [
+    "Lyon",
+    "Aston Villa",
+    "Midtjylland",
+    "Porto",
+    "Real Betis",
+    "Braga",
+    "SC Freiburg",
+    "Roma",
+    "Genk",
+    "Bologna",
+    "VfB Stuttgart",
+    "Ferencváros",
+    "Nottingham Forest",
+    "Viktoria Plzeň",
+    "Red Star Belgrade",
+    "Celta Vigo",
+    "PAOK",
+    "Lille",
+    "Fenerbahçe",
+    "Panathinaikos",
+    "Celtic",
+    "Ludogorets Razgrad",
+    "Dinamo Zagreb",
+    "Brann",
+    "Young Boys",
+    "Sturm Graz",
+    "FCSB",
+    "Go Ahead Eagles",
+    "Feyenoord",
+    "Basel",
+    "Red Bull Salzburg",
+    "Rangers",
+    "Nice",
+    "Utrecht",
+    "Malmö FF",
+    "Maccabi Tel Aviv"
+   ],
+   "n_top24_distribution": {
+    "2": 1,
+    "3": 3,
+    "4": 2
+   },
+   "mean_n_top24": 3.1666666666666665,
+   "blog_group": {
+    "teams": [
+     "Feyenoord",
+     "Braga",
+     "Red Star Belgrade",
+     "Celtic",
+     "Sturm Graz"
+    ],
+    "ids": [
+     "feyenoord",
+     "braga",
+     "red-star-belgrade",
+     "celtic",
+     "sturm-graz"
+    ],
+    "pots": [
+     1,
+     2,
+     2,
+     2,
+     3
+    ],
+    "internal": 8,
+    "missing_pairs": [
+     [
+      "Feyenoord",
+      "Red Star Belgrade"
+     ],
+     [
+      "Braga",
+      "Sturm Graz"
+     ]
+    ],
+    "ranks": {
+     "Feyenoord": 29,
+     "Braga": 6,
+     "Red Star Belgrade": 15,
+     "Celtic": 21,
+     "Sturm Graz": 26
+    },
+    "top24": [
+     "Braga",
+     "Red Star Belgrade",
+     "Celtic"
+    ],
+    "missed": [
+     "Feyenoord",
+     "Sturm Graz"
+    ],
+    "n_top24": 3
+   }
+  },
+  "uecl-25-26": {
+   "max_internal": 7,
+   "n_tied": 35,
+   "final_table": [
+    "Strasbourg",
+    "Raków Częstochowa",
+    "AEK Athens",
+    "Sparta Prague",
+    "Rayo Vallecano",
+    "Shakhtar Donetsk",
+    "Mainz 05",
+    "AEK Larnaca",
+    "Lausanne-Sport",
+    "Crystal Palace",
+    "Lech Poznań",
+    "Samsunspor",
+    "Celje",
+    "AZ",
+    "Fiorentina",
+    "Rijeka",
+    "Jagiellonia Białystok",
+    "Omonia",
+    "Noah",
+    "Drita",
+    "KuPS",
+    "Shkëndija",
+    "Zrinjski Mostar",
+    "Sigma Olomouc",
+    "Universitatea Craiova",
+    "Lincoln Red Imps",
+    "Dynamo Kyiv",
+    "Legia Warsaw",
+    "Slovan Bratislava",
+    "Breiðablik",
+    "Shamrock Rovers",
+    "BK Häcken",
+    "Hamrun Spartans",
+    "Shelbourne",
+    "Aberdeen",
+    "Rapid Wien"
+   ],
+   "n_top24_distribution": {
+    "2": 3,
+    "3": 15,
+    "4": 15,
+    "5": 2
+   },
+   "mean_n_top24": 3.4571428571428573,
+   "blog_group": {
+    "teams": [
+     "AZ",
+     "Slovan Bratislava",
+     "Rayo Vallecano",
+     "Jagiellonia Białystok",
+     "Shkëndija"
+    ],
+    "ids": [
+     "az",
+     "slovan-bratislava",
+     "rayo-vallecano",
+     "jagiellonia-biaystok",
+     "shkendija"
+    ],
+    "pots": [
+     1,
+     1,
+     2,
+     3,
+     5
+    ],
+    "internal": 7,
+    "missing_pairs": [
+     [
+      "AZ",
+      "Rayo Vallecano"
+     ],
+     [
+      "AZ",
+      "Shkëndija"
+     ],
+     [
+      "Slovan Bratislava",
+      "Jagiellonia Białystok"
+     ]
+    ],
+    "ranks": {
+     "AZ": 14,
+     "Slovan Bratislava": 29,
+     "Rayo Vallecano": 5,
+     "Jagiellonia Białystok": 17,
+     "Shkëndija": 22
+    },
+    "top24": [
+     "AZ",
+     "Rayo Vallecano",
+     "Jagiellonia Białystok",
+     "Shkëndija"
+    ],
+    "missed": [
+     "Slovan Bratislava"
+    ],
+    "n_top24": 4
+   }
+  }
+ },
+ "checks": [
+  {
+   "claim": "UCL 24/25: Leverkusen, Atletico, Feyenoord made the top 24; Salzburg and Sparta did not",
+   "top24": [
+    "Bayer Leverkusen",
+    "Atlético Madrid",
+    "Feyenoord"
+   ],
+   "missed": [
+    "Red Bull Salzburg",
+    "Sparta Prague"
+   ],
+   "ranks": {
+    "Bayer Leverkusen": 6,
+    "Atlético Madrid": 5,
+    "Feyenoord": 19,
+    "Red Bull Salzburg": 34,
+    "Sparta Prague": 31
+   },
+   "ok": true
+  }
+ ]
+}

@@ -1,0 +1,467 @@
+{
+ "uecl-24-25": {
+  "status": "FEASIBLE",
+  "max_assoc": 3,
+  "associations": 29,
+  "violations": 0,
+  "banned_clashes": 0,
+  "D5": 5,
+  "triangles": 0,
+  "assignment": {
+   "APOEL": [
+    0,
+    0
+   ],
+   "St. Gallen": [
+    1,
+    0
+   ],
+   "Celje": [
+    2,
+    0
+   ],
+   "İstanbul Başakşehir": [
+    3,
+    0
+   ],
+   "TSC": [
+    4,
+    0
+   ],
+   "Víkingur Reykjavík": [
+    5,
+    0
+   ],
+   "Djurgårdens IF": [
+    6,
+    0
+   ],
+   "Jagiellonia Białystok": [
+    7,
+    0
+   ],
+   "Pafos": [
+    8,
+    0
+   ],
+   "Molde": [
+    9,
+    0
+   ],
+   "Petrocub Hîncești": [
+    10,
+    0
+   ],
+   "Dinamo Minsk": [
+    11,
+    0
+   ],
+   "Legia Warsaw": [
+    12,
+    0
+   ],
+   "Panathinaikos": [
+    13,
+    0
+   ],
+   "Noah": [
+    14,
+    0
+   ],
+   "1. FC Heidenheim": [
+    15,
+    0
+   ],
+   "Borac Banja Luka": [
+    16,
+    0
+   ],
+   "Larne": [
+    17,
+    0
+   ],
+   "Vitória de Guimarães": [
+    0,
+    1
+   ],
+   "Fiorentina": [
+    1,
+    1
+   ],
+   "Heart of Midlothian": [
+    2,
+    1
+   ],
+   "Astana": [
+    3,
+    1
+   ],
+   "Real Betis": [
+    4,
+    1
+   ],
+   "Shamrock Rovers": [
+    5,
+    1
+   ],
+   "Olimpija Ljubljana": [
+    6,
+    1
+   ],
+   "Copenhagen": [
+    7,
+    1
+   ],
+   "Mladá Boleslav": [
+    8,
+    1
+   ],
+   "HJK": [
+    9,
+    1
+   ],
+   "LASK": [
+    10,
+    1
+   ],
+   "Cercle Brugge": [
+    11,
+    1
+   ],
+   "Omonia": [
+    12,
+    1
+   ],
+   "Chelsea": [
+    13,
+    1
+   ],
+   "The New Saints": [
+    14,
+    1
+   ],
+   "Rapid Wien": [
+    15,
+    1
+   ],
+   "Gent": [
+    16,
+    1
+   ],
+   "Lugano": [
+    17,
+    1
+   ]
+  }
+ },
+ "uecl-25-26": {
+  "status": "FEASIBLE",
+  "max_assoc": 4,
+  "associations": 29,
+  "violations": 0,
+  "banned_clashes": 0,
+  "D5": 5,
+  "triangles": 0,
+  "assignment": {
+   "Legia Warsaw": [
+    0,
+    0
+   ],
+   "Shkëndija": [
+    1,
+    0
+   ],
+   "Drita": [
+    2,
+    0
+   ],
+   "Shakhtar Donetsk": [
+    3,
+    0
+   ],
+   "Breiðablik": [
+    4,
+    0
+   ],
+   "KuPS": [
+    5,
+    0
+   ],
+   "Slovan Bratislava": [
+    6,
+    0
+   ],
+   "Raków Częstochowa": [
+    7,
+    0
+   ],
+   "Aberdeen": [
+    8,
+    0
+   ],
+   "AZ": [
+    9,
+    0
+   ],
+   "Sigma Olomouc": [
+    10,
+    0
+   ],
+   "AEK Athens": [
+    11,
+    0
+   ],
+   "Fiorentina": [
+    12,
+    0
+   ],
+   "AEK Larnaca": [
+    13,
+    0
+   ],
+   "Lincoln Red Imps": [
+    14,
+    0
+   ],
+   "Rapid Wien": [
+    15,
+    0
+   ],
+   "Samsunspor": [
+    16,
+    0
+   ],
+   "Zrinjski Mostar": [
+    17,
+    0
+   ],
+   "Noah": [
+    0,
+    1
+   ],
+   "Dynamo Kyiv": [
+    1,
+    1
+   ],
+   "Mainz 05": [
+    2,
+    1
+   ],
+   "Lausanne-Sport": [
+    3,
+    1
+   ],
+   "Rayo Vallecano": [
+    4,
+    1
+   ],
+   "Jagiellonia Białystok": [
+    5,
+    1
+   ],
+   "BK Häcken": [
+    6,
+    1
+   ],
+   "Shamrock Rovers": [
+    7,
+    1
+   ],
+   "Strasbourg": [
+    8,
+    1
+   ],
+   "Universitatea Craiova": [
+    9,
+    1
+   ],
+   "Lech Poznań": [
+    10,
+    1
+   ],
+   "Omonia": [
+    11,
+    1
+   ],
+   "Shelbourne": [
+    12,
+    1
+   ],
+   "Crystal Palace": [
+    13,
+    1
+   ],
+   "Rijeka": [
+    14,
+    1
+   ],
+   "Hamrun Spartans": [
+    15,
+    1
+   ],
+   "Sparta Prague": [
+    16,
+    1
+   ],
+   "Celje": [
+    17,
+    1
+   ]
+  }
+ },
+ "uecl-26-27": {
+  "status": "FEASIBLE",
+  "max_assoc": 4,
+  "associations": 30,
+  "violations": 0,
+  "banned_clashes": 0,
+  "D5": 5,
+  "triangles": 0,
+  "assignment": {
+   "Copenhagen": [
+    0,
+    0
+   ],
+   "Brighton & Hove Albion": [
+    1,
+    0
+   ],
+   "Lugano": [
+    2,
+    0
+   ],
+   "Ajax": [
+    3,
+    0
+   ],
+   "Pafos": [
+    4,
+    0
+   ],
+   "Twente": [
+    5,
+    0
+   ],
+   "Braga": [
+    6,
+    0
+   ],
+   "Midtjylland": [
+    7,
+    0
+   ],
+   "KuPS": [
+    8,
+    0
+   ],
+   "Atalanta": [
+    9,
+    0
+   ],
+   "Panathinaikos": [
+    10,
+    0
+   ],
+   "Lincoln Red Imps": [
+    11,
+    0
+   ],
+   "SC Freiburg": [
+    12,
+    0
+   ],
+   "Gent": [
+    13,
+    0
+   ],
+   "Borac Banja Luka": [
+    14,
+    0
+   ],
+   "Monaco": [
+    15,
+    0
+   ],
+   "Red Star Belgrade": [
+    16,
+    0
+   ],
+   "Getafe": [
+    17,
+    0
+   ],
+   "Inter Club d'Escaldes": [
+    0,
+    1
+   ],
+   "Universitatea Craiova": [
+    1,
+    1
+   ],
+   "Kauno Žalgiris": [
+    2,
+    1
+   ],
+   "Riga": [
+    3,
+    1
+   ],
+   "Trabzonspor": [
+    4,
+    1
+   ],
+   "Iberia 1999": [
+    5,
+    1
+   ],
+   "Jablonec": [
+    6,
+    1
+   ],
+   "Kairat": [
+    7,
+    1
+   ],
+   "CSKA Sofia": [
+    8,
+    1
+   ],
+   "Hajduk Split": [
+    9,
+    1
+   ],
+   "Sint-Truiden": [
+    10,
+    1
+   ],
+   "Egnatia": [
+    11,
+    1
+   ],
+   "Nordsjælland": [
+    12,
+    1
+   ],
+   "Brann": [
+    13,
+    1
+   ],
+   "Thun": [
+    14,
+    1
+   ],
+   "AGF": [
+    15,
+    1
+   ],
+   "Heart of Midlothian": [
+    16,
+    1
+   ],
+   "Mjällby AIF": [
+    17,
+    1
+   ]
+  }
+ }
+}

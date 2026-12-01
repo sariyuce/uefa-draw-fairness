@@ -1,0 +1,4230 @@
+{
+ "rows": [
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      1,
+      9
+     ]
+    ],
+    0
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      1,
+      9
+     ]
+    ],
+    1
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      1,
+      9
+     ]
+    ],
+    2
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      1,
+      9
+     ]
+    ],
+    3
+   ],
+   "amax": 7,
+   "valid": "FEASIBLE",
+   "trifree": "FEASIBLE"
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      8
+     ]
+    ],
+    0
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      8
+     ]
+    ],
+    1
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      8
+     ]
+    ],
+    2
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      8
+     ]
+    ],
+    3
+   ],
+   "amax": 7,
+   "valid": "FEASIBLE",
+   "trifree": "FEASIBLE"
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      10
+     ]
+    ],
+    0
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      10
+     ]
+    ],
+    1
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      10
+     ]
+    ],
+    2
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      10
+     ]
+    ],
+    3
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      8
+     ]
+    ],
+    0
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      8
+     ]
+    ],
+    1
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      8
+     ]
+    ],
+    2
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      8
+     ]
+    ],
+    3
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      1,
+      10
+     ]
+    ],
+    0
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      1,
+      10
+     ]
+    ],
+    1
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      1,
+      10
+     ]
+    ],
+    2
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      1,
+      10
+     ]
+    ],
+    3
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      1,
+      7
+     ]
+    ],
+    0
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      1,
+      7
+     ]
+    ],
+    1
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      1,
+      7
+     ]
+    ],
+    2
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      1,
+      7
+     ]
+    ],
+    3
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      9
+     ]
+    ],
+    0
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      9
+     ]
+    ],
+    1
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      9
+     ]
+    ],
+    2
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      9
+     ]
+    ],
+    3
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      11
+     ]
+    ],
+    0
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      11
+     ]
+    ],
+    1
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      11
+     ]
+    ],
+    2
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      11
+     ]
+    ],
+    3
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      1,
+      9
+     ]
+    ],
+    0
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      1,
+      9
+     ]
+    ],
+    1
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      1,
+      9
+     ]
+    ],
+    2
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      1,
+      9
+     ]
+    ],
+    3
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      8
+     ]
+    ],
+    0
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      8
+     ]
+    ],
+    1
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      8
+     ]
+    ],
+    2
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      8
+     ]
+    ],
+    3
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      1,
+      10
+     ]
+    ],
+    0
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      1,
+      10
+     ]
+    ],
+    1
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      1,
+      10
+     ]
+    ],
+    2
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      1,
+      10
+     ]
+    ],
+    3
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      1,
+      7
+     ]
+    ],
+    0
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      1,
+      7
+     ]
+    ],
+    1
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      1,
+      7
+     ]
+    ],
+    2
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      1,
+      7
+     ]
+    ],
+    3
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      9
+     ]
+    ],
+    0
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      9
+     ]
+    ],
+    1
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      9
+     ]
+    ],
+    2
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      9
+     ]
+    ],
+    3
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      11
+     ]
+    ],
+    0
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      11
+     ]
+    ],
+    1
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      11
+     ]
+    ],
+    2
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      11
+     ]
+    ],
+    3
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      1,
+      8
+     ]
+    ],
+    0
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      1,
+      8
+     ]
+    ],
+    1
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      1,
+      8
+     ]
+    ],
+    2
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      1,
+      8
+     ]
+    ],
+    3
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      7
+     ]
+    ],
+    0
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      7
+     ]
+    ],
+    1
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      7
+     ]
+    ],
+    2
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      7
+     ]
+    ],
+    3
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      9
+     ]
+    ],
+    0
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      9
+     ]
+    ],
+    1
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      9
+     ]
+    ],
+    2
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      9
+     ]
+    ],
+    3
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      1,
+      11
+     ]
+    ],
+    0
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      1,
+      11
+     ]
+    ],
+    1
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      1,
+      11
+     ]
+    ],
+    2
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      1,
+      11
+     ]
+    ],
+    3
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      1,
+      6
+     ]
+    ],
+    0
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      1,
+      6
+     ]
+    ],
+    1
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      1,
+      6
+     ]
+    ],
+    2
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      1,
+      6
+     ]
+    ],
+    3
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      1,
+      8
+     ]
+    ],
+    0
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      1,
+      8
+     ]
+    ],
+    1
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      1,
+      8
+     ]
+    ],
+    2
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      1,
+      8
+     ]
+    ],
+    3
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      10
+     ]
+    ],
+    0
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      10
+     ]
+    ],
+    1
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      10
+     ]
+    ],
+    2
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      10
+     ]
+    ],
+    3
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      12
+     ]
+    ],
+    0
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      12
+     ]
+    ],
+    1
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      12
+     ]
+    ],
+    2
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      7,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      12
+     ]
+    ],
+    3
+   ],
+   "amax": 7,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      6,
+      2
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      1,
+      9
+     ]
+    ],
+    3
+   ],
+   "amax": 6,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      6,
+      2
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      8
+     ]
+    ],
+    3
+   ],
+   "amax": 6,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      6,
+      2
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      10
+     ]
+    ],
+    3
+   ],
+   "amax": 6,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      6,
+      2
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      8
+     ]
+    ],
+    1
+   ],
+   "amax": 6,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      6,
+      2
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      1,
+      10
+     ]
+    ],
+    1
+   ],
+   "amax": 6,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      6,
+      2
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      1,
+      7
+     ]
+    ],
+    1
+   ],
+   "amax": 6,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      6,
+      2
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      9
+     ]
+    ],
+    1
+   ],
+   "amax": 6,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      6,
+      2
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      11
+     ]
+    ],
+    1
+   ],
+   "amax": 6,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      6,
+      2
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      11
+     ]
+    ],
+    3
+   ],
+   "amax": 6,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      6,
+      1
+     ],
+     [
+      5,
+      2
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      8
+     ]
+    ],
+    1
+   ],
+   "amax": 6,
+   "valid": "FEASIBLE",
+   "trifree": "INFEASIBLE"
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      6,
+      1
+     ],
+     [
+      5,
+      2
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      1,
+      10
+     ]
+    ],
+    1
+   ],
+   "amax": 6,
+   "valid": "FEASIBLE",
+   "trifree": "INFEASIBLE"
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      6,
+      1
+     ],
+     [
+      5,
+      2
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      1,
+      7
+     ]
+    ],
+    1
+   ],
+   "amax": 6,
+   "valid": "FEASIBLE",
+   "trifree": "INFEASIBLE"
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      6,
+      1
+     ],
+     [
+      5,
+      2
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      9
+     ]
+    ],
+    1
+   ],
+   "amax": 6,
+   "valid": "FEASIBLE",
+   "trifree": "INFEASIBLE"
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      6,
+      1
+     ],
+     [
+      5,
+      2
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      11
+     ]
+    ],
+    1
+   ],
+   "amax": 6,
+   "valid": "FEASIBLE",
+   "trifree": "INFEASIBLE"
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      6,
+      1
+     ],
+     [
+      5,
+      2
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      11
+     ]
+    ],
+    3
+   ],
+   "amax": 6,
+   "valid": "FEASIBLE",
+   "trifree": "INFEASIBLE"
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      6,
+      1
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      1,
+      6
+     ]
+    ],
+    0
+   ],
+   "amax": 6,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      6,
+      1
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      12
+     ]
+    ],
+    3
+   ],
+   "amax": 6,
+   "valid": "FEASIBLE",
+   "trifree": "INFEASIBLE"
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      6,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      7
+     ]
+    ],
+    0
+   ],
+   "amax": 6,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      6,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      1,
+      9
+     ]
+    ],
+    0
+   ],
+   "amax": 6,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      6,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      1,
+      6
+     ]
+    ],
+    0
+   ],
+   "amax": 6,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      6,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      8
+     ]
+    ],
+    0
+   ],
+   "amax": 6,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      6,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      10
+     ]
+    ],
+    0
+   ],
+   "amax": 6,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      6,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      1,
+      12
+     ]
+    ],
+    0
+   ],
+   "amax": 6,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      6,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      1,
+      7
+     ]
+    ],
+    0
+   ],
+   "amax": 6,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      6,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      1,
+      9
+     ]
+    ],
+    0
+   ],
+   "amax": 6,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      6,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      11
+     ]
+    ],
+    0
+   ],
+   "amax": 6,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      6,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      13
+     ]
+    ],
+    0
+   ],
+   "amax": 6,
+   "valid": "INFEASIBLE",
+   "trifree": null
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      5,
+      4
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      1,
+      9
+     ]
+    ],
+    2
+   ],
+   "amax": 5,
+   "valid": "FEASIBLE",
+   "trifree": "FEASIBLE"
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      5,
+      4
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      10
+     ]
+    ],
+    2
+   ],
+   "amax": 5,
+   "valid": "FEASIBLE",
+   "trifree": "FEASIBLE"
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      5,
+      3
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      1,
+      6
+     ]
+    ],
+    0
+   ],
+   "amax": 5,
+   "valid": "FEASIBLE",
+   "trifree": "INFEASIBLE"
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      5,
+      2
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      7
+     ]
+    ],
+    0
+   ],
+   "amax": 5,
+   "valid": "FEASIBLE",
+   "trifree": "INFEASIBLE"
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      5,
+      2
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      1,
+      9
+     ]
+    ],
+    0
+   ],
+   "amax": 5,
+   "valid": "FEASIBLE",
+   "trifree": "INFEASIBLE"
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      5,
+      2
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      8
+     ]
+    ],
+    0
+   ],
+   "amax": 5,
+   "valid": "FEASIBLE",
+   "trifree": "INFEASIBLE"
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      5,
+      2
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      10
+     ]
+    ],
+    0
+   ],
+   "amax": 5,
+   "valid": "FEASIBLE",
+   "trifree": "INFEASIBLE"
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      5,
+      2
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      1,
+      12
+     ]
+    ],
+    0
+   ],
+   "amax": 5,
+   "valid": "FEASIBLE",
+   "trifree": "INFEASIBLE"
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      5,
+      2
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      1,
+      7
+     ]
+    ],
+    0
+   ],
+   "amax": 5,
+   "valid": "FEASIBLE",
+   "trifree": "INFEASIBLE"
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      5,
+      2
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      1,
+      9
+     ]
+    ],
+    0
+   ],
+   "amax": 5,
+   "valid": "FEASIBLE",
+   "trifree": "INFEASIBLE"
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      5,
+      2
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      11
+     ]
+    ],
+    0
+   ],
+   "amax": 5,
+   "valid": "FEASIBLE",
+   "trifree": "INFEASIBLE"
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      5,
+      2
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      13
+     ]
+    ],
+    0
+   ],
+   "amax": 5,
+   "valid": "FEASIBLE",
+   "trifree": "INFEASIBLE"
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      1,
+      11
+     ]
+    ],
+    0
+   ],
+   "amax": 5,
+   "valid": "FEASIBLE",
+   "trifree": "INFEASIBLE"
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      1,
+      7
+     ]
+    ],
+    0
+   ],
+   "amax": 5,
+   "valid": "FEASIBLE",
+   "trifree": "INFEASIBLE"
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      8
+     ]
+    ],
+    0
+   ],
+   "amax": 5,
+   "valid": "FEASIBLE",
+   "trifree": "INFEASIBLE"
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      1,
+      10
+     ]
+    ],
+    0
+   ],
+   "amax": 5,
+   "valid": "FEASIBLE",
+   "trifree": "INFEASIBLE"
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      1,
+      7
+     ]
+    ],
+    0
+   ],
+   "amax": 5,
+   "valid": "FEASIBLE",
+   "trifree": "INFEASIBLE"
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      9
+     ]
+    ],
+    0
+   ],
+   "amax": 5,
+   "valid": "FEASIBLE",
+   "trifree": "INFEASIBLE"
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      11
+     ]
+    ],
+    0
+   ],
+   "amax": 5,
+   "valid": "FEASIBLE",
+   "trifree": "INFEASIBLE"
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      1,
+      13
+     ]
+    ],
+    0
+   ],
+   "amax": 5,
+   "valid": "FEASIBLE",
+   "trifree": "INFEASIBLE"
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      1,
+      8
+     ]
+    ],
+    0
+   ],
+   "amax": 5,
+   "valid": "FEASIBLE",
+   "trifree": "INFEASIBLE"
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      1,
+      10
+     ]
+    ],
+    0
+   ],
+   "amax": 5,
+   "valid": "FEASIBLE",
+   "trifree": "INFEASIBLE"
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      12
+     ]
+    ],
+    0
+   ],
+   "amax": 5,
+   "valid": "FEASIBLE",
+   "trifree": "INFEASIBLE"
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      14
+     ]
+    ],
+    0
+   ],
+   "amax": 5,
+   "valid": "FEASIBLE",
+   "trifree": "INFEASIBLE"
+  }
+ ],
+ "valid": {
+  "7:INFEASIBLE": 86,
+  "7:FEASIBLE": 2,
+  "6:INFEASIBLE": 20,
+  "6:FEASIBLE": 7,
+  "5:FEASIBLE": 24
+ },
+ "trifree": {
+  "7:FEASIBLE": 2,
+  "6:INFEASIBLE": 7,
+  "5:FEASIBLE": 2,
+  "5:INFEASIBLE": 22
+ }
+}

@@ -1,0 +1,259 @@
+{
+ "z36_residue_circulants": 0,
+ "connection_sets": 72,
+ "trifree_connected_nonbipartite_classes": 5,
+ "classes": [
+  {
+   "S": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     11,
+     1
+    ],
+    [
+     17,
+     0
+    ]
+   ],
+   "n_sets": 6,
+   "triangles": 0,
+   "D5": 5,
+   "at_D5": 2304,
+   "D6": 7,
+   "four_cycles": 117,
+   "connected": true,
+   "bipartite": false
+  },
+  {
+   "S": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     14,
+     0
+    ],
+    [
+     17,
+     1
+    ]
+   ],
+   "n_sets": 6,
+   "triangles": 0,
+   "D5": 5,
+   "at_D5": 2340,
+   "D6": 7,
+   "four_cycles": 117,
+   "connected": true,
+   "bipartite": false
+  },
+  {
+   "S": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     13,
+     1
+    ],
+    [
+     17,
+     0
+    ]
+   ],
+   "n_sets": 6,
+   "triangles": 0,
+   "D5": 6,
+   "at_D5": 180,
+   "D6": 9,
+   "four_cycles": 225,
+   "connected": true,
+   "bipartite": false
+  },
+  {
+   "S": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     14,
+     1
+    ],
+    [
+     16,
+     0
+    ]
+   ],
+   "n_sets": 6,
+   "triangles": 0,
+   "D5": 6,
+   "at_D5": 180,
+   "D6": 9,
+   "four_cycles": 225,
+   "connected": true,
+   "bipartite": false
+  },
+  {
+   "S": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     10,
+     0
+    ],
+    [
+     17,
+     1
+    ]
+   ],
+   "n_sets": 6,
+   "triangles": 0,
+   "D5": 6,
+   "at_D5": 648,
+   "D6": 9,
+   "four_cycles": 387,
+   "connected": true,
+   "bipartite": false
+  }
+ ],
+ "old_draft_S": [
+  [
+   1,
+   0
+  ],
+  [
+   2,
+   1
+  ],
+  [
+   9,
+   0
+  ],
+  [
+   9,
+   1
+  ],
+  [
+   16,
+   1
+  ],
+  [
+   17,
+   0
+  ]
+ ],
+ "old_draft_metrics": {
+  "triangles": 0,
+  "D5": 5,
+  "at_D5": 2304,
+  "D6": 7,
+  "four_cycles": 117,
+  "connected": true,
+  "bipartite": false
+ },
+ "chosen": {
+  "S": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    7,
+    1
+   ],
+   [
+    9,
+    0
+   ],
+   [
+    11,
+    1
+   ],
+   [
+    17,
+    0
+   ]
+  ],
+  "n_sets": 6,
+  "triangles": 0,
+  "D5": 5,
+  "at_D5": 2304,
+  "D6": 7,
+  "four_cycles": 117,
+  "connected": true,
+  "bipartite": false
+ },
+ "chosen_is_old_draft_class": true
+}

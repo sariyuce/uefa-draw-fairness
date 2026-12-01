@@ -1,0 +1,80 @@
+{
+ "sims": 20000,
+ "seed": 42,
+ "group": [
+  "napoli",
+  "benfica",
+  "chelsea",
+  "ajax",
+  "qarabag"
+ ],
+ "matched_n": 200,
+ "rows": [
+  {
+   "draw_prob": 0.15,
+   "hfa_elo": 50.0,
+   "joint_top24": 0.00935,
+   "se": 0.0006805357264684933,
+   "matched_mean": 0.01844,
+   "matched_reduction": 0.49295010845986986
+  },
+  {
+   "draw_prob": 0.15,
+   "hfa_elo": 100.0,
+   "joint_top24": 0.01085,
+   "se": 0.0007325393334149369,
+   "matched_mean": 0.020849,
+   "matched_reduction": 0.47959134730682523
+  },
+  {
+   "draw_prob": 0.2,
+   "hfa_elo": 50.0,
+   "joint_top24": 0.00965,
+   "se": 0.0006912625224905514,
+   "matched_mean": 0.01999725,
+   "matched_reduction": 0.5174336471264799
+  },
+  {
+   "draw_prob": 0.2,
+   "hfa_elo": 100.0,
+   "joint_top24": 0.01235,
+   "se": 0.0007809442201591609,
+   "matched_mean": 0.023062,
+   "matched_reduction": 0.4644870349492672
+  },
+  {
+   "draw_prob": 0.25,
+   "hfa_elo": 50.0,
+   "joint_top24": 0.01295,
+   "se": 0.0007994466054715599,
+   "matched_mean": 0.02271625,
+   "matched_reduction": 0.42992351290375835
+  },
+  {
+   "draw_prob": 0.25,
+   "hfa_elo": 100.0,
+   "joint_top24": 0.0133,
+   "se": 0.0008100342585347857,
+   "matched_mean": 0.02620775,
+   "matched_reduction": 0.4925165265999561
+  },
+  {
+   "draw_prob": 0.3,
+   "hfa_elo": 50.0,
+   "joint_top24": 0.0153,
+   "se": 0.0008679259761062576,
+   "matched_mean": 0.02591875,
+   "matched_reduction": 0.40969375452134077
+  },
+  {
+   "draw_prob": 0.3,
+   "hfa_elo": 100.0,
+   "joint_top24": 0.01625,
+   "se": 0.0008940340457723073,
+   "matched_mean": 0.02824125,
+   "matched_reduction": 0.4246005399902624
+  }
+ ],
+ "reduction_min": 0.40969375452134077,
+ "reduction_max": 0.5174336471264799
+}

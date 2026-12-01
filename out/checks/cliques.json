@@ -1,0 +1,56 @@
+{
+ "(2, 1, 1, 1)": {
+  "size": 5,
+  "witness": [
+   "Paris Saint-Germain",
+   "Liverpool",
+   "Leverkusen",
+   "Bod\u00f8/Glimt",
+   "Kairat Almaty"
+  ]
+ },
+ "(2, 2, 1, 1)": {
+  "size": 6,
+  "witness": [
+   "Barcelona",
+   "Paris Saint-Germain",
+   "Club Brugge",
+   "Atalanta",
+   "Olympiacos",
+   "Galatasaray"
+  ]
+ },
+ "(2, 2, 2, 1)": {
+  "size": 7,
+  "witness": [
+   "Paris Saint-Germain",
+   "Bayern Munich",
+   "Villarreal",
+   "Atalanta",
+   "Bod\u00f8/Glimt",
+   "Tottenham",
+   "Pafos"
+  ]
+ },
+ "(2, 2, 2, 2)": {
+  "size": 8,
+  "witness": [
+   "Chelsea",
+   "Real Madrid",
+   "Eintracht Frankfurt",
+   "Benfica",
+   "Napoli",
+   "Marseille",
+   "Copenhagen",
+   "Galatasaray"
+  ]
+ },
+ "(3, 1, 1, 1)": {
+  "size": 6,
+  "witness": null
+ },
+ "(3, 2, 2, 2)": {
+  "size": 9,
+  "witness": null
+ }
+}

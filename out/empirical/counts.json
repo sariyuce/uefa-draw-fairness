@@ -1,0 +1,95 @@
+{
+ "rows": [
+  {
+   "draw": "ucl-24-25",
+   "n5_ge7": 225,
+   "n5_ge8": 17,
+   "n5_eq9": 3,
+   "n5_eq10": 0,
+   "n4_ge5": 84,
+   "n4_eq6": 4,
+   "n5_ge7_matches_real_draws_json": true
+  },
+  {
+   "draw": "ucl-25-26",
+   "n5_ge7": 332,
+   "n5_ge8": 29,
+   "n5_eq9": 1,
+   "n5_eq10": 0,
+   "n4_ge5": 109,
+   "n4_eq6": 5,
+   "n5_ge7_matches_real_draws_json": true
+  },
+  {
+   "draw": "ucl-26-27",
+   "n5_ge7": 265,
+   "n5_ge8": 17,
+   "n5_eq9": 0,
+   "n5_eq10": 0,
+   "n4_ge5": 89,
+   "n4_eq6": 4,
+   "n5_ge7_matches_real_draws_json": true
+  },
+  {
+   "draw": "uel-24-25",
+   "n5_ge7": 240,
+   "n5_ge8": 17,
+   "n5_eq9": 2,
+   "n5_eq10": 0,
+   "n4_ge5": 87,
+   "n4_eq6": 3,
+   "n5_ge7_matches_real_draws_json": true
+  },
+  {
+   "draw": "uel-25-26",
+   "n5_ge7": 146,
+   "n5_ge8": 6,
+   "n5_eq9": 0,
+   "n5_eq10": 0,
+   "n4_ge5": 60,
+   "n4_eq6": 0,
+   "n5_ge7_matches_real_draws_json": true
+  },
+  {
+   "draw": "uel-26-27",
+   "n5_ge7": 238,
+   "n5_ge8": 16,
+   "n5_eq9": 0,
+   "n5_eq10": 0,
+   "n4_ge5": 89,
+   "n4_eq6": 2,
+   "n5_ge7_matches_real_draws_json": true
+  },
+  {
+   "draw": "uecl-24-25",
+   "n5_ge7": 10,
+   "n5_ge8": 0,
+   "n5_eq9": 0,
+   "n5_eq10": 0,
+   "n4_ge5": 7,
+   "n4_eq6": 0,
+   "n5_ge7_matches_real_draws_json": true
+  },
+  {
+   "draw": "uecl-25-26",
+   "n5_ge7": 35,
+   "n5_ge8": 0,
+   "n5_eq9": 0,
+   "n5_eq10": 0,
+   "n4_ge5": 14,
+   "n4_eq6": 0,
+   "n5_ge7_matches_real_draws_json": true
+  },
+  {
+   "draw": "uecl-26-27",
+   "n5_ge7": 62,
+   "n5_ge8": 7,
+   "n5_eq9": 0,
+   "n5_eq10": 0,
+   "n4_ge5": 31,
+   "n4_eq6": 2,
+   "n5_ge7_matches_real_draws_json": true
+  }
+ ],
+ "note": "n5_ge7 asserted equal to out/analysis/real_draws.json n5_dense"
+}

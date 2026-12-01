@@ -1,0 +1,14 @@
+{
+ "ucl-24-25|cap2": "INFEASIBLE",
+ "ucl-24-25|cap3": "FEASIBLE",
+ "ucl-25-26|cap2": "INFEASIBLE",
+ "ucl-25-26|cap3": "FEASIBLE",
+ "ucl-26-27|cap2": "INFEASIBLE",
+ "ucl-26-27|cap3": "FEASIBLE",
+ "H977|ucl-24-25|cap2": "INFEASIBLE",
+ "H977|ucl-24-25|cap3": "FEASIBLE",
+ "H977|ucl-25-26|cap2": "INFEASIBLE",
+ "H977|ucl-25-26|cap3": "FEASIBLE",
+ "H977|ucl-26-27|cap2": "INFEASIBLE",
+ "H977|ucl-26-27|cap3": "FEASIBLE"
+}

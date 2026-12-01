@@ -1,0 +1,15 @@
+{
+ "ucl-24-25": {
+  "all": 778663956,
+  "single_assoc_ok": 711237356
+ },
+ "ucl-25-26": {
+  "all": 3720036368,
+  "single_assoc_ok": 2152182456
+ },
+ "ucl-26-27": {
+  "all": 3227858132,
+  "single_assoc_ok": 2956628252
+ },
+ "all_profiles_single_assoc_ok": 140947924903
+}

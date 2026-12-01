@@ -1,0 +1,102 @@
+{
+ "theory": {
+  "matches": 144,
+  "groups": 376992,
+  "sum": 861696,
+  "sum_sq": 2520576,
+  "mean": 2.2857142857142856,
+  "var": 1.4615300665720836,
+  "top": 24,
+  "top_groups": 42504,
+  "top_share": 0.11274509803921569
+ },
+ "real": {
+  "ucl-24-25": {
+   "sum": 861696,
+   "sum_sq": 2520576,
+   "max": 9,
+   "zeros": 21062
+  },
+  "ucl-25-26": {
+   "sum": 861696,
+   "sum_sq": 2520576,
+   "max": 9,
+   "zeros": 20382
+  },
+  "ucl-26-27": {
+   "sum": 861696,
+   "sum_sq": 2520576,
+   "max": 8,
+   "zeros": 20601
+  },
+  "uel-24-25": {
+   "sum": 861696,
+   "sum_sq": 2520576,
+   "max": 9,
+   "zeros": 21390
+  },
+  "uel-25-26": {
+   "sum": 861696,
+   "sum_sq": 2520576,
+   "max": 8,
+   "zeros": 22573
+  },
+  "uel-26-27": {
+   "sum": 861696,
+   "sum_sq": 2520576,
+   "max": 8,
+   "zeros": 20991
+  }
+ },
+ "simulated": {
+  "team_effects_uefa": {
+   "draws": 1000,
+   "sum_equal": true,
+   "sum_sq_equal": true,
+   "max": [
+    8,
+    10
+   ],
+   "zeros": [
+    18951,
+    22788
+   ],
+   "field": "ucl-25-26",
+   "p24_sum": [
+    23.999999999999986,
+    24.000000000000014
+   ]
+  },
+  "team_effects_capped": {
+   "draws": 1000,
+   "sum_equal": true,
+   "sum_sq_equal": true,
+   "max": [
+    6,
+    6
+   ],
+   "zeros": [
+    26203,
+    28114
+   ],
+   "field": "ucl-25-26",
+   "p24_sum": [
+    23.999999999999986,
+    24.000000000000018
+   ]
+  }
+ },
+ "real_summary": {
+  "draws": 6,
+  "sum_equal": true,
+  "sum_sq_equal": true,
+  "max": [
+   8,
+   9
+  ],
+  "zeros": [
+   20382,
+   22573
+  ]
+ }
+}

@@ -1,0 +1,859 @@
+{
+ "rows": [
+  {
+   "field": [
+    "profile",
+    [
+     [
+      6,
+      1
+     ],
+     [
+      5,
+      2
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      8
+     ]
+    ],
+    1
+   ],
+   "max5_le6": "FEASIBLE",
+   "max5": 6,
+   "triangles": 26,
+   "violations": 0
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      6,
+      1
+     ],
+     [
+      5,
+      2
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      1,
+      10
+     ]
+    ],
+    1
+   ],
+   "max5_le6": "FEASIBLE",
+   "max5": 6,
+   "triangles": 24,
+   "violations": 0
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      6,
+      1
+     ],
+     [
+      5,
+      2
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      1,
+      7
+     ]
+    ],
+    1
+   ],
+   "max5_le6": "FEASIBLE",
+   "max5": 6,
+   "triangles": 24,
+   "violations": 0
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      6,
+      1
+     ],
+     [
+      5,
+      2
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      9
+     ]
+    ],
+    1
+   ],
+   "max5_le6": "FEASIBLE",
+   "max5": 6,
+   "triangles": 19,
+   "violations": 0
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      6,
+      1
+     ],
+     [
+      5,
+      2
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      11
+     ]
+    ],
+    3
+   ],
+   "max5_le6": "FEASIBLE",
+   "max5": 6,
+   "triangles": 22,
+   "violations": 0
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      5,
+      3
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      1,
+      6
+     ]
+    ],
+    0
+   ],
+   "max5_le6": "FEASIBLE",
+   "max5": 6,
+   "triangles": 21,
+   "violations": 0
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      5,
+      2
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      7
+     ]
+    ],
+    0
+   ],
+   "max5_le6": "FEASIBLE",
+   "max5": 6,
+   "triangles": 28,
+   "violations": 0
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      5,
+      2
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      1,
+      9
+     ]
+    ],
+    0
+   ],
+   "max5_le6": "FEASIBLE",
+   "max5": 6,
+   "triangles": 23,
+   "violations": 0
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      5,
+      2
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      8
+     ]
+    ],
+    0
+   ],
+   "max5_le6": "FEASIBLE",
+   "max5": 6,
+   "triangles": 29,
+   "violations": 0
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      5,
+      2
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      10
+     ]
+    ],
+    0
+   ],
+   "max5_le6": "FEASIBLE",
+   "max5": 6,
+   "triangles": 30,
+   "violations": 0
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      5,
+      2
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      1,
+      12
+     ]
+    ],
+    0
+   ],
+   "max5_le6": "FEASIBLE",
+   "max5": 6,
+   "triangles": 23,
+   "violations": 0
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      5,
+      2
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      1,
+      7
+     ]
+    ],
+    0
+   ],
+   "max5_le6": "FEASIBLE",
+   "max5": 6,
+   "triangles": 22,
+   "violations": 0
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      5,
+      2
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      1,
+      9
+     ]
+    ],
+    0
+   ],
+   "max5_le6": "FEASIBLE",
+   "max5": 6,
+   "triangles": 21,
+   "violations": 0
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      5,
+      2
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      11
+     ]
+    ],
+    0
+   ],
+   "max5_le6": "FEASIBLE",
+   "max5": 6,
+   "triangles": 22,
+   "violations": 0
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      5,
+      2
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      13
+     ]
+    ],
+    0
+   ],
+   "max5_le6": "FEASIBLE",
+   "max5": 6,
+   "triangles": 25,
+   "violations": 0
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      1,
+      11
+     ]
+    ],
+    0
+   ],
+   "max5_le6": "FEASIBLE",
+   "max5": 6,
+   "triangles": 23,
+   "violations": 0
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      1,
+      7
+     ]
+    ],
+    0
+   ],
+   "max5_le6": "FEASIBLE",
+   "max5": 6,
+   "triangles": 30,
+   "violations": 0
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      8
+     ]
+    ],
+    0
+   ],
+   "max5_le6": "FEASIBLE",
+   "max5": 6,
+   "triangles": 23,
+   "violations": 0
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      1,
+      10
+     ]
+    ],
+    0
+   ],
+   "max5_le6": "FEASIBLE",
+   "max5": 6,
+   "triangles": 24,
+   "violations": 0
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      1,
+      7
+     ]
+    ],
+    0
+   ],
+   "max5_le6": "FEASIBLE",
+   "max5": 6,
+   "triangles": 26,
+   "violations": 0
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      9
+     ]
+    ],
+    0
+   ],
+   "max5_le6": "FEASIBLE",
+   "max5": 6,
+   "triangles": 28,
+   "violations": 0
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      11
+     ]
+    ],
+    0
+   ],
+   "max5_le6": "FEASIBLE",
+   "max5": 6,
+   "triangles": 19,
+   "violations": 0
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      1,
+      13
+     ]
+    ],
+    0
+   ],
+   "max5_le6": "FEASIBLE",
+   "max5": 6,
+   "triangles": 20,
+   "violations": 0
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      1,
+      8
+     ]
+    ],
+    0
+   ],
+   "max5_le6": "FEASIBLE",
+   "max5": 6,
+   "triangles": 23,
+   "violations": 0
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      1,
+      10
+     ]
+    ],
+    0
+   ],
+   "max5_le6": "FEASIBLE",
+   "max5": 6,
+   "triangles": 22,
+   "violations": 0
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      12
+     ]
+    ],
+    0
+   ],
+   "max5_le6": "FEASIBLE",
+   "max5": 6,
+   "triangles": 23,
+   "violations": 0
+  },
+  {
+   "field": [
+    "profile",
+    [
+     [
+      5,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      14
+     ]
+    ],
+    0
+   ],
+   "max5_le6": "FEASIBLE",
+   "max5": 6,
+   "triangles": 22,
+   "violations": 0
+  }
+ ],
+ "status": {
+  "FEASIBLE": 27
+ }
+}

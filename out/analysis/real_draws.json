@@ -1,0 +1,172 @@
+[
+ {
+  "draw": "ucl-24-25",
+  "degree": 8,
+  "triangles": 63,
+  "max5": 9,
+  "max6": 12,
+  "n5_dense": 225,
+  "n6_dense": 106,
+  "hist5_tail": {
+   "7": 208,
+   "8": 14,
+   "9": 3
+  },
+  "hist6_tail": {
+   "10": 92,
+   "11": 13,
+   "12": 1
+  },
+  "sim_n5_dense_mean": 253.7385,
+  "sim_pct_le": 0.3275,
+  "sim_tri_mean": 63.7944
+ },
+ {
+  "draw": "ucl-25-26",
+  "degree": 8,
+  "triangles": 72,
+  "max5": 9,
+  "max6": 11,
+  "n5_dense": 332,
+  "n6_dense": 159,
+  "hist5_tail": {
+   "7": 303,
+   "8": 28,
+   "9": 1
+  },
+  "hist6_tail": {
+   "10": 142,
+   "11": 17
+  },
+  "sim_n5_dense_mean": 262.16505,
+  "sim_pct_le": 0.87785,
+  "sim_tri_mean": 64.8004
+ },
+ {
+  "draw": "ucl-26-27",
+  "degree": 8,
+  "triangles": 68,
+  "max5": 8,
+  "max6": 11,
+  "n5_dense": 265,
+  "n6_dense": 89,
+  "hist5_tail": {
+   "7": 248,
+   "8": 17
+  },
+  "hist6_tail": {
+   "10": 85,
+   "11": 4
+  },
+  "sim_n5_dense_mean": 251.38635,
+  "sim_pct_le": 0.61585,
+  "sim_tri_mean": 63.5073
+ },
+ {
+  "draw": "uel-24-25",
+  "degree": 8,
+  "triangles": 62,
+  "max5": 9,
+  "max6": 12,
+  "n5_dense": 240,
+  "n6_dense": 104,
+  "hist5_tail": {
+   "7": 223,
+   "8": 15,
+   "9": 2
+  },
+  "hist6_tail": {
+   "10": 93,
+   "11": 10,
+   "12": 1
+  },
+  "sim_n5_dense_mean": 224.98995,
+  "sim_pct_le": 0.63215,
+  "sim_tri_mean": 60.1251
+ },
+ {
+  "draw": "uel-25-26",
+  "degree": 8,
+  "triangles": 49,
+  "max5": 8,
+  "max6": 11,
+  "n5_dense": 146,
+  "n6_dense": 42,
+  "hist5_tail": {
+   "7": 140,
+   "8": 6
+  },
+  "hist6_tail": {
+   "10": 41,
+   "11": 1
+  },
+  "sim_n5_dense_mean": 224.46235,
+  "sim_pct_le": 0.06265,
+  "sim_tri_mean": 60.05615
+ },
+ {
+  "draw": "uel-26-27",
+  "degree": 8,
+  "triangles": 64,
+  "max5": 8,
+  "max6": 11,
+  "n5_dense": 238,
+  "n6_dense": 90,
+  "hist5_tail": {
+   "7": 222,
+   "8": 16
+  },
+  "hist6_tail": {
+   "10": 85,
+   "11": 5
+  },
+  "sim_n5_dense_mean": 223.3419,
+  "sim_pct_le": 0.6324,
+  "sim_tri_mean": 59.88045
+ },
+ {
+  "draw": "uecl-24-25",
+  "degree": 6,
+  "triangles": 16,
+  "max5": 7,
+  "max6": 9,
+  "n5_dense": 10,
+  "n6_dense": 0,
+  "hist5_tail": {
+   "7": 10
+  },
+  "hist6_tail": {}
+ },
+ {
+  "draw": "uecl-25-26",
+  "degree": 6,
+  "triangles": 18,
+  "max5": 7,
+  "max6": 10,
+  "n5_dense": 35,
+  "n6_dense": 8,
+  "hist5_tail": {
+   "7": 35
+  },
+  "hist6_tail": {
+   "10": 8
+  }
+ },
+ {
+  "draw": "uecl-26-27",
+  "degree": 6,
+  "triangles": 31,
+  "max5": 8,
+  "max6": 11,
+  "n5_dense": 62,
+  "n6_dense": 14,
+  "hist5_tail": {
+   "7": 55,
+   "8": 7
+  },
+  "hist6_tail": {
+   "10": 13,
+   "11": 1
+  }
+ }
+]

@@ -1,0 +1,1107 @@
+{
+ "balance_ratio": 3.5,
+ "draws": {
+  "ucl-26-27": {
+   "max_internal": 11,
+   "of": 15,
+   "n_groups": 4,
+   "n_balanced": 2,
+   "n_weak_link": 2,
+   "groups": [
+    {
+     "teams": [
+      "Paris Saint-Germain",
+      "Manchester City",
+      "Barcelona",
+      "Sporting CP",
+      "Aston Villa",
+      "Galatasaray"
+     ],
+     "ids": [
+      "paris-saint-germain",
+      "manchester-city",
+      "barcelona",
+      "sporting-cp",
+      "aston-villa",
+      "galatasaray"
+     ],
+     "pots": [
+      1,
+      1,
+      1,
+      2,
+      2,
+      3
+     ],
+     "internal": 11,
+     "missing_pairs": [
+      [
+       "Paris Saint-Germain",
+       "Sporting CP"
+      ],
+      [
+       "Manchester City",
+       "Aston Villa"
+      ],
+      [
+       "Manchester City",
+       "Galatasaray"
+      ],
+      [
+       "Sporting CP",
+       "Aston Villa"
+      ]
+     ],
+     "coef": {
+      "Paris Saint-Germain": 132.0,
+      "Manchester City": 125.5,
+      "Barcelona": 113.25,
+      "Sporting CP": 84.0,
+      "Aston Villa": 83.0,
+      "Galatasaray": 53.5
+     },
+     "ratio": 2.467289719626168,
+     "kind": "balanced",
+     "weakest": "Galatasaray",
+     "strong3": [
+      "Paris Saint-Germain",
+      "Manchester City",
+      "Barcelona"
+     ],
+     "weak3": [
+      {
+       "team": "Sporting CP",
+       "coef": 84.0,
+       "pot": 2,
+       "internal_opponents": [
+        "Manchester City",
+        "Barcelona",
+        "Galatasaray"
+       ],
+       "internal_strong": [
+        "Manchester City",
+        "Barcelona"
+       ],
+       "internal_weak": [
+        "Galatasaray"
+       ],
+       "n_external": 5,
+       "external_opponents": [
+        "Roma",
+        "Manchester United",
+        "Shakhtar Donetsk",
+        "LASK",
+        "Lens"
+       ]
+      },
+      {
+       "team": "Aston Villa",
+       "coef": 83.0,
+       "pot": 2,
+       "internal_opponents": [
+        "Paris Saint-Germain",
+        "Barcelona",
+        "Galatasaray"
+       ],
+       "internal_strong": [
+        "Paris Saint-Germain",
+        "Barcelona"
+       ],
+       "internal_weak": [
+        "Galatasaray"
+       ],
+       "n_external": 5,
+       "external_opponents": [
+        "Borussia Dortmund",
+        "Club Brugge",
+        "Fenerbahçe",
+        "Slavia Praha",
+        "Viking"
+       ]
+      },
+      {
+       "team": "Galatasaray",
+       "coef": 53.5,
+       "pot": 3,
+       "internal_opponents": [
+        "Paris Saint-Germain",
+        "Barcelona",
+        "Sporting CP",
+        "Aston Villa"
+       ],
+       "internal_strong": [
+        "Paris Saint-Germain",
+        "Barcelona"
+       ],
+       "internal_weak": [
+        "Sporting CP",
+        "Aston Villa"
+       ],
+       "n_external": 4,
+       "external_opponents": [
+        "Feyenoord",
+        "Lille",
+        "VfB Stuttgart",
+        "AEK Athens"
+       ]
+      }
+     ]
+    },
+    {
+     "teams": [
+      "Paris Saint-Germain",
+      "Barcelona",
+      "Aston Villa",
+      "Feyenoord",
+      "Galatasaray",
+      "Como"
+     ],
+     "ids": [
+      "paris-saint-germain",
+      "barcelona",
+      "aston-villa",
+      "feyenoord",
+      "galatasaray",
+      "como"
+     ],
+     "pots": [
+      1,
+      1,
+      2,
+      3,
+      3,
+      4
+     ],
+     "internal": 11,
+     "missing_pairs": [
+      [
+       "Paris Saint-Germain",
+       "Feyenoord"
+      ],
+      [
+       "Aston Villa",
+       "Feyenoord"
+      ],
+      [
+       "Aston Villa",
+       "Como"
+      ],
+      [
+       "Galatasaray",
+       "Como"
+      ]
+     ],
+     "coef": {
+      "Paris Saint-Germain": 132.0,
+      "Barcelona": 113.25,
+      "Aston Villa": 83.0,
+      "Feyenoord": 71.0,
+      "Galatasaray": 53.5,
+      "Como": 19.989
+     },
+     "ratio": 6.603631997598679,
+     "kind": "weak-link",
+     "weakest": "Como"
+    },
+    {
+     "teams": [
+      "Bayern Munich",
+      "Arsenal",
+      "Borussia Dortmund",
+      "Real Betis",
+      "Lille",
+      "Bodø/Glimt"
+     ],
+     "ids": [
+      "bayern-munich",
+      "arsenal",
+      "borussia-dortmund",
+      "real-betis",
+      "lille",
+      "bodo-glimt"
+     ],
+     "pots": [
+      1,
+      1,
+      2,
+      2,
+      3,
+      3
+     ],
+     "internal": 11,
+     "missing_pairs": [
+      [
+       "Bayern Munich",
+       "Borussia Dortmund"
+      ],
+      [
+       "Arsenal",
+       "Bodø/Glimt"
+      ],
+      [
+       "Borussia Dortmund",
+       "Lille"
+      ],
+      [
+       "Real Betis",
+       "Bodø/Glimt"
+      ]
+     ],
+     "coef": {
+      "Bayern Munich": 147.5,
+      "Arsenal": 119.0,
+      "Borussia Dortmund": 100.75,
+      "Real Betis": 74.5,
+      "Lille": 68.75,
+      "Bodø/Glimt": 64.0
+     },
+     "ratio": 2.3046875,
+     "kind": "balanced",
+     "weakest": "Bodø/Glimt",
+     "strong3": [
+      "Bayern Munich",
+      "Arsenal",
+      "Borussia Dortmund"
+     ],
+     "weak3": [
+      {
+       "team": "Real Betis",
+       "coef": 74.5,
+       "pot": 2,
+       "internal_opponents": [
+        "Bayern Munich",
+        "Arsenal",
+        "Borussia Dortmund",
+        "Lille"
+       ],
+       "internal_strong": [
+        "Bayern Munich",
+        "Arsenal",
+        "Borussia Dortmund"
+       ],
+       "internal_weak": [
+        "Lille"
+       ],
+       "n_external": 4,
+       "external_opponents": [
+        "Porto",
+        "Feyenoord",
+        "Slovan Bratislava",
+        "Como"
+       ]
+      },
+      {
+       "team": "Lille",
+       "coef": 68.75,
+       "pot": 3,
+       "internal_opponents": [
+        "Bayern Munich",
+        "Arsenal",
+        "Real Betis",
+        "Bodø/Glimt"
+       ],
+       "internal_strong": [
+        "Bayern Munich",
+        "Arsenal"
+       ],
+       "internal_weak": [
+        "Real Betis",
+        "Bodø/Glimt"
+       ],
+       "n_external": 4,
+       "external_opponents": [
+        "Roma",
+        "Galatasaray",
+        "Slovan Bratislava",
+        "VfB Stuttgart"
+       ]
+      },
+      {
+       "team": "Bodø/Glimt",
+       "coef": 64.0,
+       "pot": 3,
+       "internal_opponents": [
+        "Bayern Munich",
+        "Borussia Dortmund",
+        "Lille"
+       ],
+       "internal_strong": [
+        "Bayern Munich",
+        "Borussia Dortmund"
+       ],
+       "internal_weak": [
+        "Lille"
+       ],
+       "n_external": 5,
+       "external_opponents": [
+        "Atlético Madrid",
+        "Club Brugge",
+        "Napoli",
+        "LASK",
+        "Lens"
+       ]
+      }
+     ]
+    },
+    {
+     "teams": [
+      "Arsenal",
+      "Borussia Dortmund",
+      "Napoli",
+      "Villarreal",
+      "Slavia Praha",
+      "Sabah"
+     ],
+     "ids": [
+      "arsenal",
+      "borussia-dortmund",
+      "napoli",
+      "villarreal",
+      "slavia-praha",
+      "sabah"
+     ],
+     "pots": [
+      1,
+      2,
+      3,
+      3,
+      4,
+      4
+     ],
+     "internal": 11,
+     "missing_pairs": [
+      [
+       "Arsenal",
+       "Villarreal"
+      ],
+      [
+       "Borussia Dortmund",
+       "Napoli"
+      ],
+      [
+       "Borussia Dortmund",
+       "Slavia Praha"
+      ],
+      [
+       "Napoli",
+       "Slavia Praha"
+      ]
+     ],
+     "coef": {
+      "Arsenal": 119.0,
+      "Borussia Dortmund": 100.75,
+      "Napoli": 63.0,
+      "Villarreal": 59.0,
+      "Slavia Praha": 44.0,
+      "Sabah": 6.0
+     },
+     "ratio": 19.833333333333332,
+     "kind": "weak-link",
+     "weakest": "Sabah"
+    }
+   ]
+  },
+  "uel-26-27": {
+   "max_internal": 11,
+   "of": 15,
+   "n_groups": 5,
+   "n_balanced": 2,
+   "n_weak_link": 3,
+   "groups": [
+    {
+     "teams": [
+      "Lyon",
+      "Real Sociedad",
+      "Viktoria Plzeň",
+      "Union Saint-Gilloise",
+      "Bournemouth",
+      "Lillestrøm"
+     ],
+     "ids": [
+      "lyon",
+      "real-sociedad",
+      "viktoria-plzen",
+      "union-saint-gilloise",
+      "bournemouth",
+      "lillestrom"
+     ],
+     "pots": [
+      1,
+      1,
+      2,
+      2,
+      3,
+      4
+     ],
+     "internal": 11,
+     "missing_pairs": [
+      [
+       "Lyon",
+       "Viktoria Plzeň"
+      ],
+      [
+       "Lyon",
+       "Bournemouth"
+      ],
+      [
+       "Union Saint-Gilloise",
+       "Bournemouth"
+      ],
+      [
+       "Union Saint-Gilloise",
+       "Lillestrøm"
+      ]
+     ],
+     "coef": {
+      "Lyon": 65.75,
+      "Real Sociedad": 57.0,
+      "Viktoria Plzeň": 50.5,
+      "Union Saint-Gilloise": 48.0,
+      "Bournemouth": 23.903,
+      "Lillestrøm": 8.247
+     },
+     "ratio": 7.972596095549897,
+     "kind": "weak-link",
+     "weakest": "Lillestrøm"
+    },
+    {
+     "teams": [
+      "Real Sociedad",
+      "Viktoria Plzeň",
+      "Union Saint-Gilloise",
+      "Bournemouth",
+      "Celta Vigo",
+      "Lillestrøm"
+     ],
+     "ids": [
+      "real-sociedad",
+      "viktoria-plzen",
+      "union-saint-gilloise",
+      "bournemouth",
+      "celta-vigo",
+      "lillestrom"
+     ],
+     "pots": [
+      1,
+      2,
+      2,
+      3,
+      3,
+      4
+     ],
+     "internal": 11,
+     "missing_pairs": [
+      [
+       "Real Sociedad",
+       "Celta Vigo"
+      ],
+      [
+       "Viktoria Plzeň",
+       "Celta Vigo"
+      ],
+      [
+       "Union Saint-Gilloise",
+       "Bournemouth"
+      ],
+      [
+       "Union Saint-Gilloise",
+       "Lillestrøm"
+      ]
+     ],
+     "coef": {
+      "Real Sociedad": 57.0,
+      "Viktoria Plzeň": 50.5,
+      "Union Saint-Gilloise": 48.0,
+      "Bournemouth": 23.903,
+      "Celta Vigo": 19.409,
+      "Lillestrøm": 8.247
+     },
+     "ratio": 6.911604219716261,
+     "kind": "weak-link",
+     "weakest": "Lillestrøm"
+    },
+    {
+     "teams": [
+      "Marseille",
+      "Union Saint-Gilloise",
+      "Celtic",
+      "Omonia",
+      "Celta Vigo",
+      "Beşiktaş"
+     ],
+     "ids": [
+      "marseille",
+      "union-saint-gilloise",
+      "celtic",
+      "omonia",
+      "celta-vigo",
+      "besiktas"
+     ],
+     "pots": [
+      1,
+      2,
+      2,
+      3,
+      3,
+      4
+     ],
+     "internal": 11,
+     "missing_pairs": [
+      [
+       "Marseille",
+       "Union Saint-Gilloise"
+      ],
+      [
+       "Marseille",
+       "Omonia"
+      ],
+      [
+       "Union Saint-Gilloise",
+       "Omonia"
+      ],
+      [
+       "Celta Vigo",
+       "Beşiktaş"
+      ]
+     ],
+     "coef": {
+      "Marseille": 54.0,
+      "Union Saint-Gilloise": 48.0,
+      "Celtic": 44.0,
+      "Omonia": 21.25,
+      "Celta Vigo": 19.409,
+      "Beşiktaş": 15.5
+     },
+     "ratio": 3.4838709677419355,
+     "kind": "balanced",
+     "weakest": "Beşiktaş",
+     "strong3": [
+      "Marseille",
+      "Union Saint-Gilloise",
+      "Celtic"
+     ],
+     "weak3": [
+      {
+       "team": "Omonia",
+       "coef": 21.25,
+       "pot": 3,
+       "internal_opponents": [
+        "Celtic",
+        "Celta Vigo",
+        "Beşiktaş"
+       ],
+       "internal_strong": [
+        "Celtic"
+       ],
+       "internal_weak": [
+        "Celta Vigo",
+        "Beşiktaş"
+       ],
+       "n_external": 5,
+       "external_opponents": [
+        "Benfica",
+        "Juventus",
+        "Rennes",
+        "Celje",
+        "NEC"
+       ]
+      },
+      {
+       "team": "Celta Vigo",
+       "coef": 19.409,
+       "pot": 3,
+       "internal_opponents": [
+        "Marseille",
+        "Union Saint-Gilloise",
+        "Celtic",
+        "Omonia"
+       ],
+       "internal_strong": [
+        "Marseille",
+        "Union Saint-Gilloise",
+        "Celtic"
+       ],
+       "internal_weak": [
+        "Omonia"
+       ],
+       "n_external": 4,
+       "external_opponents": [
+        "Juventus",
+        "Bournemouth",
+        "Hapoel Be'er Sheva",
+        "Lillestrøm"
+       ]
+      },
+      {
+       "team": "Beşiktaş",
+       "coef": 15.5,
+       "pot": 4,
+       "internal_opponents": [
+        "Marseille",
+        "Union Saint-Gilloise",
+        "Celtic",
+        "Omonia"
+       ],
+       "internal_strong": [
+        "Marseille",
+        "Union Saint-Gilloise",
+        "Celtic"
+       ],
+       "internal_weak": [
+        "Omonia"
+       ],
+       "n_external": 4,
+       "external_opponents": [
+        "Bayer Leverkusen",
+        "Crystal Palace",
+        "TSG Hoffenheim",
+        "Hapoel Be'er Sheva"
+       ]
+      }
+     ]
+    },
+    {
+     "teams": [
+      "Marseille",
+      "Union Saint-Gilloise",
+      "Celtic",
+      "Celta Vigo",
+      "Beşiktaş",
+      "Hapoel Be'er Sheva"
+     ],
+     "ids": [
+      "marseille",
+      "union-saint-gilloise",
+      "celtic",
+      "celta-vigo",
+      "besiktas",
+      "hapoel-beer-sheva"
+     ],
+     "pots": [
+      1,
+      2,
+      2,
+      3,
+      4,
+      4
+     ],
+     "internal": 11,
+     "missing_pairs": [
+      [
+       "Marseille",
+       "Union Saint-Gilloise"
+      ],
+      [
+       "Marseille",
+       "Hapoel Be'er Sheva"
+      ],
+      [
+       "Celtic",
+       "Hapoel Be'er Sheva"
+      ],
+      [
+       "Celta Vigo",
+       "Beşiktaş"
+      ]
+     ],
+     "coef": {
+      "Marseille": 54.0,
+      "Union Saint-Gilloise": 48.0,
+      "Celtic": 44.0,
+      "Celta Vigo": 19.409,
+      "Beşiktaş": 15.5,
+      "Hapoel Be'er Sheva": 14.0
+     },
+     "ratio": 3.857142857142857,
+     "kind": "weak-link",
+     "weakest": "Hapoel Be'er Sheva"
+    },
+    {
+     "teams": [
+      "Union Saint-Gilloise",
+      "Celtic",
+      "Omonia",
+      "Celta Vigo",
+      "Beşiktaş",
+      "Hapoel Be'er Sheva"
+     ],
+     "ids": [
+      "union-saint-gilloise",
+      "celtic",
+      "omonia",
+      "celta-vigo",
+      "besiktas",
+      "hapoel-beer-sheva"
+     ],
+     "pots": [
+      2,
+      2,
+      3,
+      3,
+      4,
+      4
+     ],
+     "internal": 11,
+     "missing_pairs": [
+      [
+       "Union Saint-Gilloise",
+       "Omonia"
+      ],
+      [
+       "Celtic",
+       "Hapoel Be'er Sheva"
+      ],
+      [
+       "Omonia",
+       "Hapoel Be'er Sheva"
+      ],
+      [
+       "Celta Vigo",
+       "Beşiktaş"
+      ]
+     ],
+     "coef": {
+      "Union Saint-Gilloise": 48.0,
+      "Celtic": 44.0,
+      "Omonia": 21.25,
+      "Celta Vigo": 19.409,
+      "Beşiktaş": 15.5,
+      "Hapoel Be'er Sheva": 14.0
+     },
+     "ratio": 3.4285714285714284,
+     "kind": "balanced",
+     "weakest": "Hapoel Be'er Sheva",
+     "strong3": [
+      "Union Saint-Gilloise",
+      "Celtic",
+      "Omonia"
+     ],
+     "weak3": [
+      {
+       "team": "Celta Vigo",
+       "coef": 19.409,
+       "pot": 3,
+       "internal_opponents": [
+        "Union Saint-Gilloise",
+        "Celtic",
+        "Omonia",
+        "Hapoel Be'er Sheva"
+       ],
+       "internal_strong": [
+        "Union Saint-Gilloise",
+        "Celtic",
+        "Omonia"
+       ],
+       "internal_weak": [
+        "Hapoel Be'er Sheva"
+       ],
+       "n_external": 4,
+       "external_opponents": [
+        "Juventus",
+        "Marseille",
+        "Bournemouth",
+        "Lillestrøm"
+       ]
+      },
+      {
+       "team": "Beşiktaş",
+       "coef": 15.5,
+       "pot": 4,
+       "internal_opponents": [
+        "Union Saint-Gilloise",
+        "Celtic",
+        "Omonia",
+        "Hapoel Be'er Sheva"
+       ],
+       "internal_strong": [
+        "Union Saint-Gilloise",
+        "Celtic",
+        "Omonia"
+       ],
+       "internal_weak": [
+        "Hapoel Be'er Sheva"
+       ],
+       "n_external": 4,
+       "external_opponents": [
+        "Bayer Leverkusen",
+        "Marseille",
+        "Crystal Palace",
+        "TSG Hoffenheim"
+       ]
+      },
+      {
+       "team": "Hapoel Be'er Sheva",
+       "coef": 14.0,
+       "pot": 4,
+       "internal_opponents": [
+        "Union Saint-Gilloise",
+        "Celta Vigo",
+        "Beşiktaş"
+       ],
+       "internal_strong": [
+        "Union Saint-Gilloise"
+       ],
+       "internal_weak": [
+        "Celta Vigo",
+        "Beşiktaş"
+       ],
+       "n_external": 5,
+       "external_opponents": [
+        "Juventus",
+        "AZ",
+        "Dinamo Zagreb",
+        "Bournemouth",
+        "OFI"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "uecl-26-27": {
+   "max_internal": 11,
+   "of": 15,
+   "n_groups": 1,
+   "n_balanced": 0,
+   "n_weak_link": 1,
+   "groups": [
+    {
+     "teams": [
+      "Atalanta",
+      "Pafos",
+      "Borac Banja Luka",
+      "Kairat",
+      "Riga",
+      "Mjällby AIF"
+     ],
+     "ids": [
+      "atalanta",
+      "pafos",
+      "borac-banja-luka",
+      "kairat",
+      "riga",
+      "mjallby"
+     ],
+     "pots": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "internal": 11,
+     "missing_pairs": [
+      [
+       "Pafos",
+       "Borac Banja Luka"
+      ],
+      [
+       "Pafos",
+       "Kairat"
+      ],
+      [
+       "Borac Banja Luka",
+       "Kairat"
+      ],
+      [
+       "Riga",
+       "Mjällby AIF"
+      ]
+     ],
+     "coef": {
+      "Atalanta": 84.0,
+      "Pafos": 24.125,
+      "Borac Banja Luka": 13.125,
+      "Kairat": 11.0,
+      "Riga": 12.5,
+      "Mjällby AIF": 5.2
+     },
+     "ratio": 16.153846153846153,
+     "kind": "weak-link",
+     "weakest": "Mjällby AIF"
+    }
+   ]
+  }
+ },
+ "draft_checks": [
+  {
+   "draw": "uel-26-27",
+   "blog": "max-density six-team group(s) have one clearly weakest team: Lillestrøm",
+   "n_groups": 5,
+   "n_weak_link": 3,
+   "weakest_per_group": [
+    "Lillestrøm",
+    "Lillestrøm",
+    "Beşiktaş",
+    "Hapoel Be'er Sheva",
+    "Hapoel Be'er Sheva"
+   ],
+   "ratios": [
+    7.97,
+    6.91,
+    3.48,
+    3.86,
+    3.43
+   ],
+   "all_weak_link_with_blog_weakest": false
+  },
+  {
+   "draw": "uecl-26-27",
+   "blog": "max-density six-team group(s) have one clearly weakest team: Kairat",
+   "n_groups": 1,
+   "n_weak_link": 1,
+   "weakest_per_group": [
+    "Mjällby AIF"
+   ],
+   "ratios": [
+    16.15
+   ],
+   "all_weak_link_with_blog_weakest": false
+  },
+  {
+   "group": "A",
+   "teams": [
+    "Paris Saint-Germain",
+    "Manchester City",
+    "Barcelona",
+    "Sporting CP",
+    "Aston Villa",
+    "Galatasaray"
+   ],
+   "found_at_max": true,
+   "internal": 11,
+   "kind": "balanced",
+   "ratio": 2.467289719626168,
+   "strong3": [
+    "Paris Saint-Germain",
+    "Manchester City",
+    "Barcelona"
+   ],
+   "weak3": [
+    "Sporting CP",
+    "Aston Villa",
+    "Galatasaray"
+   ],
+   "external[Galatasaray]": 4,
+   "plays[Sporting CP-Galatasaray]": true,
+   "plays[Aston Villa-Galatasaray]": true,
+   "n_internal_strong_per_weak": {
+    "Sporting CP": 2,
+    "Aston Villa": 2,
+    "Galatasaray": 2
+   },
+   "weak_weak_pairs": [
+    [
+     "Aston Villa",
+     "Galatasaray"
+    ],
+    [
+     "Galatasaray",
+     "Sporting CP"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "group": "B",
+   "teams": [
+    "Bayern Munich",
+    "Arsenal",
+    "Borussia Dortmund",
+    "Real Betis",
+    "Lille",
+    "Bodø/Glimt"
+   ],
+   "found_at_max": true,
+   "internal": 11,
+   "kind": "balanced",
+   "ratio": 2.3046875,
+   "strong3": [
+    "Bayern Munich",
+    "Arsenal",
+    "Borussia Dortmund"
+   ],
+   "weak3": [
+    "Real Betis",
+    "Lille",
+    "Bodø/Glimt"
+   ],
+   "external[Real Betis]": 4,
+   "internal_opponents[Real Betis]": [
+    "Bayern Munich",
+    "Arsenal",
+    "Borussia Dortmund",
+    "Lille"
+   ],
+   "plays[Lille-Real Betis]": true,
+   "plays[Lille-Bodø/Glimt]": true,
+   "weak_weak_pairs": [
+    [
+     "Bodø/Glimt",
+     "Lille"
+    ],
+    [
+     "Lille",
+     "Real Betis"
+    ]
+   ],
+   "ok": true
+  }
+ ],
+ "mismatches": [
+  {
+   "draw": "uel-26-27",
+   "blog": "max-density six-team group(s) have one clearly weakest team: Lillestrøm",
+   "n_groups": 5,
+   "n_weak_link": 3,
+   "weakest_per_group": [
+    "Lillestrøm",
+    "Lillestrøm",
+    "Beşiktaş",
+    "Hapoel Be'er Sheva",
+    "Hapoel Be'er Sheva"
+   ],
+   "ratios": [
+    7.97,
+    6.91,
+    3.48,
+    3.86,
+    3.43
+   ],
+   "all_weak_link_with_blog_weakest": false
+  },
+  {
+   "draw": "uecl-26-27",
+   "blog": "max-density six-team group(s) have one clearly weakest team: Kairat",
+   "n_groups": 1,
+   "n_weak_link": 1,
+   "weakest_per_group": [
+    "Mjällby AIF"
+   ],
+   "ratios": [
+    16.15
+   ],
+   "all_weak_link_with_blog_weakest": false
+  }
+ ],
+ "results": {
+  "ucl-26-27": {
+   "matches": 144,
+   "scored": 0,
+   "complete": false
+  },
+  "uel-26-27": {
+   "matches": 144,
+   "scored": 0,
+   "complete": false
+  },
+  "uecl-26-27": {
+   "matches": 108,
+   "scored": 0,
+   "complete": false
+  }
+ },
+ "any_2026_27_results": false,
+ "status": "no 2026/27 results in data/draws: every match has homeGoals/awayGoals = null; no current standings can be reported and the league phases are not complete in the data"
+}

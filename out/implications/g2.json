@@ -1,0 +1,88 @@
+{
+ "sims": 10000,
+ "seed": 42,
+ "clusters": {
+  "G2": {
+   "teams": [
+    "napoli",
+    "benfica",
+    "chelsea",
+    "ajax",
+    "qarabag"
+   ],
+   "internal": 9,
+   "joint_top24": 0.0135,
+   "baseline_n": 200,
+   "baseline_mean": 0.041097,
+   "baseline_std": 0.03511070347475912,
+   "relative_reduction": 0.67150886926053,
+   "matched_n": 200,
+   "matched_mean": 0.026387,
+   "matched_max_member_gap": 47.466796869999826,
+   "matched_reduction": 0.48838443172774476,
+   "members_p24": {
+    "napoli": 0.8386,
+    "benfica": 0.6862,
+    "chelsea": 0.926,
+    "ajax": 0.4749,
+    "qarabag": 0.1273
+   },
+   "dependence_ratio": 0.4190700624506005,
+   "dependence_ratio_matched": 0.7899478234400352,
+   "matched56_n": 200,
+   "matched56_mean": 0.018234,
+   "matched56_max_member_gap": 78.62902832000009,
+   "matched56_reduction": 0.2596248766041461,
+   "dependence_ratio_matched56": 0.585894656823944,
+   "matched_internal": [
+    0,
+    2
+   ],
+   "matched56_internal": [
+    5,
+    6
+   ]
+  },
+  "G3": {
+   "teams": [
+    "psv",
+    "eintracht-frankfurt",
+    "liverpool",
+    "galatasaray",
+    "atletico-madrid"
+   ],
+   "internal": 8,
+   "joint_top24": 0.0866,
+   "baseline_n": 200,
+   "baseline_mean": 0.152862,
+   "baseline_std": 0.09244877520108584,
+   "relative_reduction": 0.43347594562415775,
+   "matched_n": 200,
+   "matched_mean": 0.1297645,
+   "matched_max_member_gap": 28.26977538999995,
+   "matched_reduction": 0.3326372004669999,
+   "members_p24": {
+    "psv": 0.6162,
+    "eintracht-frankfurt": 0.5559,
+    "liverpool": 0.9641,
+    "galatasaray": 0.4678,
+    "atletico-madrid": 0.7989
+   },
+   "dependence_ratio": 0.7016569034641364,
+   "dependence_ratio_matched": 0.8797532204741142,
+   "matched56_n": 200,
+   "matched56_mean": 0.09965450000000001,
+   "matched56_max_member_gap": 66.3381347699999,
+   "matched56_reduction": 0.1309975966965868,
+   "dependence_ratio_matched56": 0.7556396419679221,
+   "matched_internal": [
+    0,
+    2
+   ],
+   "matched56_internal": [
+    5,
+    6
+   ]
+  }
+ }
+}

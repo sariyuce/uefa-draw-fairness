@@ -1,0 +1,1170 @@
+{
+  "ucl-24-25": {
+    "real-madrid": {
+      "club": "Real Madrid",
+      "coef": 136.0
+    },
+    "manchester-city": {
+      "club": "Manchester City",
+      "coef": 148.0
+    },
+    "bayern-munich": {
+      "club": "Bayern München",
+      "coef": 144.0
+    },
+    "paris-saint-germain": {
+      "club": "Paris Saint-Germain",
+      "coef": 116.0
+    },
+    "liverpool": {
+      "club": "Liverpool",
+      "coef": 114.0
+    },
+    "inter-milan": {
+      "club": "Internazionale",
+      "coef": 101.0
+    },
+    "borussia-dortmund": {
+      "club": "Borussia Dortmund",
+      "coef": 97.0
+    },
+    "rb-leipzig": {
+      "club": "RB Leipzig",
+      "coef": 97.0
+    },
+    "barcelona": {
+      "club": "FC Barcelona",
+      "coef": 91.0
+    },
+    "bayer-leverkusen": {
+      "club": "Bayer Leverkusen",
+      "coef": 90.0
+    },
+    "atletico-madrid": {
+      "club": "Atlético Madrid",
+      "coef": 89.0
+    },
+    "atalanta": {
+      "club": "Atalanta",
+      "coef": 81.0
+    },
+    "juventus": {
+      "club": "Juventus",
+      "coef": 80.0
+    },
+    "benfica": {
+      "club": "Benfica",
+      "coef": 79.0
+    },
+    "arsenal": {
+      "club": "Arsenal",
+      "coef": 72.0
+    },
+    "club-brugge": {
+      "club": "Club Brugge",
+      "coef": 64.0
+    },
+    "shakhtar-donetsk": {
+      "club": "Shakhtar Donetsk",
+      "coef": 63.0
+    },
+    "milan": {
+      "club": "AC Milan",
+      "coef": 59.0
+    },
+    "feyenoord": {
+      "club": "Feyenoord",
+      "coef": 57.0
+    },
+    "sporting-cp": {
+      "club": "Sporting CP Lisbon",
+      "coef": 54.5
+    },
+    "psv-eindhoven": {
+      "club": "PSV Eindhoven",
+      "coef": 54.0
+    },
+    "dinamo-zagreb": {
+      "club": "Dinamo Zagreb",
+      "coef": 50.0
+    },
+    "red-bull-salzburg": {
+      "club": "FC Salzburg",
+      "coef": 50.0
+    },
+    "lille": {
+      "club": "Lille OSC",
+      "coef": 47.0
+    },
+    "red-star-belgrade": {
+      "club": "Red Star Belgrade",
+      "coef": 40.0
+    },
+    "young-boys": {
+      "club": "Young Boys",
+      "coef": 34.5
+    },
+    "celtic": {
+      "club": "Celtic",
+      "coef": 32.0
+    },
+    "slovan-bratislava": {
+      "club": "Slovan Bratislava",
+      "coef": 30.5
+    },
+    "monaco": {
+      "club": "AS Monaco",
+      "coef": 24.0
+    },
+    "sparta-prague": {
+      "club": "Sparta Praha",
+      "coef": 22.5
+    },
+    "aston-villa": {
+      "club": "Aston Villa",
+      "coef": 20.86
+    },
+    "bologna": {
+      "club": "Bologna (country floor)",
+      "coef": 20.062
+    },
+    "girona": {
+      "club": "Girona (country floor)",
+      "coef": 17.897
+    },
+    "vfb-stuttgart": {
+      "club": "VfB Stuttgart (country floor)",
+      "coef": 17.324
+    },
+    "sturm-graz": {
+      "club": "Sturm Graz",
+      "coef": 14.5
+    },
+    "brest": {
+      "club": "Brest (country floor)",
+      "coef": 13.366
+    }
+  },
+  "uel-24-25": {
+    "roma": {
+      "club": "AS Roma",
+      "coef": 101.0
+    },
+    "manchester-united": {
+      "club": "Manchester United",
+      "coef": 92.0
+    },
+    "porto": {
+      "club": "FC Porto",
+      "coef": 77.0
+    },
+    "ajax": {
+      "club": "Ajax",
+      "coef": 67.0
+    },
+    "rangers": {
+      "club": "Glasgow Rangers",
+      "coef": 63.0
+    },
+    "eintracht-frankfurt": {
+      "club": "Eintracht Frankfurt",
+      "coef": 60.0
+    },
+    "lazio": {
+      "club": "Lazio",
+      "coef": 54.0
+    },
+    "tottenham-hotspur": {
+      "club": "Tottenham Hotspur",
+      "coef": 54.0
+    },
+    "slavia-prague": {
+      "club": "Slavia Praha",
+      "coef": 53.0
+    },
+    "real-sociedad": {
+      "club": "Real Sociedad",
+      "coef": 51.0
+    },
+    "az": {
+      "club": "AZ Alkmaar",
+      "coef": 50.0
+    },
+    "braga": {
+      "club": "Sporting Braga",
+      "coef": 49.0
+    },
+    "olympiacos": {
+      "club": "Olympiakos Piraeus",
+      "coef": 48.0
+    },
+    "lyon": {
+      "club": "Olympique Lyon",
+      "coef": 44.0
+    },
+    "paok": {
+      "club": "PAOK Thessaloniki",
+      "coef": 37.0
+    },
+    "fenerbahce": {
+      "club": "Fenerbahçe",
+      "coef": 36.0
+    },
+    "maccabi-tel-aviv": {
+      "club": "Maccabi Tel-Aviv",
+      "coef": 35.5
+    },
+    "ferencvaros": {
+      "club": "Ferencváros",
+      "coef": 35.0
+    },
+    "qarabag": {
+      "club": "Qarabag FK",
+      "coef": 33.0
+    },
+    "galatasaray": {
+      "club": "Galatasaray",
+      "coef": 31.5
+    },
+    "viktoria-plzen": {
+      "club": "Viktoria Plzen",
+      "coef": 28.0
+    },
+    "bod-glimt": {
+      "club": "Bodø/Glimt",
+      "coef": 28.0
+    },
+    "union-saint-gilloise": {
+      "club": "Union Saint-Gilloise",
+      "coef": 27.0
+    },
+    "dynamo-kyiv": {
+      "club": "Dynamo Kyiv",
+      "coef": 26.5
+    },
+    "ludogorets-razgrad": {
+      "club": "Ludogorets Razgrad",
+      "coef": 26.0
+    },
+    "midtjylland": {
+      "club": "FC Midtjylland",
+      "coef": 25.5
+    },
+    "malmo-ff": {
+      "club": "Malmö FF",
+      "coef": 18.5
+    },
+    "athletic-bilbao": {
+      "club": "Athletic Bilbao (country floor)",
+      "coef": 17.897
+    },
+    "tsg-hoffenheim": {
+      "club": "1899 Hoffenheim",
+      "coef": 17.324
+    },
+    "nice": {
+      "club": "OGC Nice",
+      "coef": 17.0
+    },
+    "anderlecht": {
+      "club": "Anderlecht",
+      "coef": 14.5
+    },
+    "twente": {
+      "club": "FC Twente Enschede",
+      "coef": 12.26
+    },
+    "besiktas": {
+      "club": "Besiktas",
+      "coef": 12.0
+    },
+    "fcsb": {
+      "club": "FCSB",
+      "coef": 10.5
+    },
+    "rfs": {
+      "club": "RFS Riga",
+      "coef": 8.0
+    },
+    "if-elfsborg": {
+      "club": "IF Elfsborg",
+      "coef": 4.3
+    }
+  },
+  "ucl-25-26": {
+    "ajax": {
+      "club": "Ajax",
+      "coef": 67.25
+    },
+    "arsenal": {
+      "club": "Arsenal",
+      "coef": 98.0
+    },
+    "atalanta": {
+      "club": "Atalanta",
+      "coef": 82.0
+    },
+    "athletic-club": {
+      "club": "Athletic Bilbao",
+      "coef": 26.75
+    },
+    "atletico-madrid": {
+      "club": "Atlético Madrid",
+      "coef": 93.5
+    },
+    "barcelona": {
+      "club": "FC Barcelona",
+      "coef": 103.25
+    },
+    "bayern-munich": {
+      "club": "Bayern München",
+      "coef": 135.25
+    },
+    "benfica": {
+      "club": "Benfica",
+      "coef": 87.75
+    },
+    "bod-glimt": {
+      "club": "Bodø/Glimt",
+      "coef": 49.0
+    },
+    "borussia-dortmund": {
+      "club": "Borussia Dortmund",
+      "coef": 106.75
+    },
+    "chelsea": {
+      "club": "Chelsea",
+      "coef": 109.0
+    },
+    "club-brugge": {
+      "club": "Club Brugge",
+      "coef": 71.75
+    },
+    "copenhagen": {
+      "club": "FC København",
+      "coef": 44.875
+    },
+    "eintracht-frankfurt": {
+      "club": "Eintracht Frankfurt",
+      "coef": 74.0
+    },
+    "galatasaray": {
+      "club": "Galatasaray",
+      "coef": 38.25
+    },
+    "inter": {
+      "club": "Internazionale",
+      "coef": 116.25
+    },
+    "juventus": {
+      "club": "Juventus",
+      "coef": 74.25
+    },
+    "kairat-almaty": {
+      "club": "Kairat Almaty",
+      "coef": 5.5
+    },
+    "leverkusen": {
+      "club": "Bayer Leverkusen",
+      "coef": 95.25
+    },
+    "liverpool": {
+      "club": "Liverpool",
+      "coef": 125.5
+    },
+    "manchester-city": {
+      "club": "Manchester City",
+      "coef": 137.75
+    },
+    "marseille": {
+      "club": "Olympique Marseille",
+      "coef": 48.0
+    },
+    "monaco": {
+      "club": "AS Monaco",
+      "coef": 41.0
+    },
+    "napoli": {
+      "club": "Napoli",
+      "coef": 61.0
+    },
+    "newcastle": {
+      "club": "Newcastle United",
+      "coef": 23.039
+    },
+    "olympiacos": {
+      "club": "Olympiakos Piraeus",
+      "coef": 56.5
+    },
+    "pafos": {
+      "club": "Pafos FC",
+      "coef": 11.125
+    },
+    "paris-saint-germain": {
+      "club": "Paris Saint-Germain",
+      "coef": 118.5
+    },
+    "psv": {
+      "club": "PSV Eindhoven",
+      "coef": 69.25
+    },
+    "qarabag": {
+      "club": "Qarabag FK",
+      "coef": 32.0
+    },
+    "real-madrid": {
+      "club": "Real Madrid",
+      "coef": 143.5
+    },
+    "slavia-praha": {
+      "club": "Slavia Praha",
+      "coef": 51.0
+    },
+    "sporting-cp": {
+      "club": "Sporting CP Lisbon",
+      "coef": 59.0
+    },
+    "tottenham": {
+      "club": "Tottenham Hotspur",
+      "coef": 70.25
+    },
+    "union-sg": {
+      "club": "Union Saint-Gilloise",
+      "coef": 36.0
+    },
+    "villarreal": {
+      "club": "Villarreal",
+      "coef": 82.0
+    }
+  },
+  "uel-25-26": {
+    "roma": {
+      "club": "AS Roma",
+      "coef": 104.5
+    },
+    "porto": {
+      "club": "FC Porto",
+      "coef": 79.75
+    },
+    "rangers": {
+      "club": "Glasgow Rangers",
+      "coef": 71.25
+    },
+    "feyenoord": {
+      "club": "Feyenoord",
+      "coef": 71.0
+    },
+    "lille": {
+      "club": "Lille OSC",
+      "coef": 66.0
+    },
+    "dinamo-zagreb": {
+      "club": "Dinamo Zagreb",
+      "coef": 56.0
+    },
+    "real-betis": {
+      "club": "Real Betis",
+      "coef": 52.25
+    },
+    "red-bull-salzburg": {
+      "club": "FC Salzburg",
+      "coef": 48.0
+    },
+    "aston-villa": {
+      "club": "Aston Villa",
+      "coef": 47.25
+    },
+    "fenerbahce": {
+      "club": "Fenerbahçe",
+      "coef": 47.25
+    },
+    "braga": {
+      "club": "Sporting Braga",
+      "coef": 46.0
+    },
+    "red-star-belgrade": {
+      "club": "Red Star Belgrade",
+      "coef": 44.0
+    },
+    "lyon": {
+      "club": "Olympique Lyon",
+      "coef": 43.75
+    },
+    "paok": {
+      "club": "PAOK Thessaloniki",
+      "coef": 42.25
+    },
+    "viktoria-plzen": {
+      "club": "Viktoria Plzen",
+      "coef": 39.25
+    },
+    "ferencvaros": {
+      "club": "Ferencváros",
+      "coef": 39.0
+    },
+    "celtic": {
+      "club": "Celtic",
+      "coef": 38.0
+    },
+    "maccabi-tel-aviv": {
+      "club": "Maccabi Tel-Aviv",
+      "coef": 37.5
+    },
+    "young-boys": {
+      "club": "Young Boys",
+      "coef": 34.5
+    },
+    "basel": {
+      "club": "FC Basel",
+      "coef": 33.0
+    },
+    "midtjylland": {
+      "club": "FC Midtjylland",
+      "coef": 32.75
+    },
+    "sc-freiburg": {
+      "club": "SC Freiburg",
+      "coef": 28.0
+    },
+    "ludogorets-razgrad": {
+      "club": "Ludogorets Razgrad",
+      "coef": 24.0
+    },
+    "nottingham-forest": {
+      "club": "Nottingham Forest (country floor)",
+      "coef": 23.039
+    },
+    "sturm-graz": {
+      "club": "Sturm Graz",
+      "coef": 23.0
+    },
+    "fcsb": {
+      "club": "FCSB",
+      "coef": 22.5
+    },
+    "nice": {
+      "club": "OGC Nice",
+      "coef": 20.0
+    },
+    "bologna": {
+      "club": "Bologna",
+      "coef": 19.446
+    },
+    "celta-vigo": {
+      "club": "Celta Vigo (country floor)",
+      "coef": 18.89
+    },
+    "vfb-stuttgart": {
+      "club": "VfB Stuttgart",
+      "coef": 17.266
+    },
+    "panathinaikos": {
+      "club": "Panathinaikos",
+      "coef": 16.0
+    },
+    "malmo-ff": {
+      "club": "Malmö FF",
+      "coef": 14.5
+    },
+    "go-ahead-eagles": {
+      "club": "Go Ahead Eagles",
+      "coef": 13.43
+    },
+    "utrecht": {
+      "club": "Utrecht (country floor)",
+      "coef": 12.36
+    },
+    "genk": {
+      "club": "Genk (country floor)",
+      "coef": 10.55
+    },
+    "brann": {
+      "club": "Brann (country floor)",
+      "coef": 7.937
+    }
+  },
+  "uecl-25-26": {
+    "fiorentina": {
+      "club": "Fiorentina",
+      "coef": 62.0
+    },
+    "az": {
+      "club": "AZ Alkmaar",
+      "coef": 54.5
+    },
+    "shakhtar-donetsk": {
+      "club": "Shakhtar Donetsk",
+      "coef": 52.0
+    },
+    "slovan-bratislava": {
+      "club": "Slovan Bratislava",
+      "coef": 33.5
+    },
+    "rapid-wien": {
+      "club": "Rapid Wien",
+      "coef": 32.25
+    },
+    "legia-warsaw": {
+      "club": "Legia Warsaw",
+      "coef": 31.0
+    },
+    "sparta-prague": {
+      "club": "Sparta Praha",
+      "coef": 29.5
+    },
+    "dynamo-kyiv": {
+      "club": "Dynamo Kyiv",
+      "coef": 23.5
+    },
+    "crystal-palace": {
+      "club": "Crystal Palace (country floor)",
+      "coef": 23.039
+    },
+    "lech-poznan": {
+      "club": "Lech Poznan",
+      "coef": 19.0
+    },
+    "rayo-vallecano": {
+      "club": "Rayo Vallecano (country floor)",
+      "coef": 18.89
+    },
+    "shamrock-rovers": {
+      "club": "Shamrock Rovers",
+      "coef": 17.875
+    },
+    "omonia": {
+      "club": "Omonia Nicosia",
+      "coef": 17.375
+    },
+    "mainz-05": {
+      "club": "Mainz 05 (country floor)",
+      "coef": 17.266
+    },
+    "strasbourg": {
+      "club": "Strasbourg (country floor)",
+      "coef": 14.618
+    },
+    "jagiellonia-biaystok": {
+      "club": "Jagiellonia Bialystok",
+      "coef": 14.0
+    },
+    "celje": {
+      "club": "NK Celje",
+      "coef": 14.0
+    },
+    "rijeka": {
+      "club": "NK Rijeka",
+      "coef": 12.0
+    },
+    "zrinjski-mostar": {
+      "club": "Zrinjski Mostar",
+      "coef": 10.0
+    },
+    "lincoln-red-imps": {
+      "club": "Lincoln Red Imps",
+      "coef": 10.0
+    },
+    "kups": {
+      "club": "KuPS Kuopio",
+      "coef": 10.0
+    },
+    "aek-athens": {
+      "club": "AEK Athens",
+      "coef": 9.5
+    },
+    "aberdeen": {
+      "club": "Aberdeen",
+      "coef": 9.5
+    },
+    "drita": {
+      "club": "FC Drita",
+      "coef": 9.0
+    },
+    "breiablik": {
+      "club": "Breidablik",
+      "coef": 9.0
+    },
+    "sigma-olomouc": {
+      "club": "Sigma Olomouc (country floor)",
+      "coef": 8.82
+    },
+    "samsunspor": {
+      "club": "Samsunspor (country floor)",
+      "coef": 9.0
+    },
+    "rakow-czestochowa": {
+      "club": "Raków Czestochowa",
+      "coef": 8.0
+    },
+    "aek-larnaca": {
+      "club": "AEK Larnaca",
+      "coef": 7.5
+    },
+    "shkendija": {
+      "club": "Shkendija Tetovo",
+      "coef": 7.5
+    },
+    "bk-hacken": {
+      "club": "BK Häcken",
+      "coef": 7.0
+    },
+    "lausanne-sport": {
+      "club": "Lausanne-Sport (country floor)",
+      "coef": 6.725
+    },
+    "universitatea-craiova": {
+      "club": "Universitatea Craiova",
+      "coef": 6.5
+    },
+    "hamrun-spartans": {
+      "club": "Hamrun Spartans",
+      "coef": 6.0
+    },
+    "noah": {
+      "club": "FC Noah",
+      "coef": 5.0
+    },
+    "shelbourne": {
+      "club": "Shelbourne",
+      "coef": 2.993
+    }
+  },
+  "ucl-26-27": {
+    "paris-saint-germain": {
+      "club": "Paris Saint-Germain",
+      "coef": 132.0
+    },
+    "bayern-munich": {
+      "club": "Bayern München",
+      "coef": 147.5
+    },
+    "real-madrid": {
+      "club": "Real Madrid",
+      "coef": 144.5
+    },
+    "liverpool": {
+      "club": "Liverpool",
+      "coef": 130.0
+    },
+    "inter": {
+      "club": "Internazionale",
+      "coef": 127.0
+    },
+    "manchester-city": {
+      "club": "Manchester City",
+      "coef": 125.5
+    },
+    "arsenal": {
+      "club": "Arsenal",
+      "coef": 119.0
+    },
+    "barcelona": {
+      "club": "FC Barcelona",
+      "coef": 113.25
+    },
+    "atletico-madrid": {
+      "club": "Atlético Madrid",
+      "coef": 104.75
+    },
+    "borussia-dortmund": {
+      "club": "Borussia Dortmund",
+      "coef": 100.75
+    },
+    "roma": {
+      "club": "AS Roma",
+      "coef": 97.75
+    },
+    "sporting-cp": {
+      "club": "Sporting CP Lisbon",
+      "coef": 84.0
+    },
+    "aston-villa": {
+      "club": "Aston Villa",
+      "coef": 83.0
+    },
+    "porto": {
+      "club": "FC Porto",
+      "coef": 80.75
+    },
+    "manchester-united": {
+      "club": "Manchester United",
+      "coef": 76.5
+    },
+    "club-brugge": {
+      "club": "Club Brugge",
+      "coef": 75.25
+    },
+    "real-betis": {
+      "club": "Real Betis",
+      "coef": 74.5
+    },
+    "psv": {
+      "club": "PSV Eindhoven",
+      "coef": 71.25
+    },
+    "feyenoord": {
+      "club": "Feyenoord",
+      "coef": 71.0
+    },
+    "lille": {
+      "club": "Lille OSC",
+      "coef": 68.75
+    },
+    "bodo-glimt": {
+      "club": "Bodø/Glimt",
+      "coef": 64.0
+    },
+    "napoli": {
+      "club": "Napoli",
+      "coef": 63.0
+    },
+    "rb-leipzig": {
+      "club": "RB Leipzig",
+      "coef": 61.0
+    },
+    "villarreal": {
+      "club": "Villarreal",
+      "coef": 59.0
+    },
+    "fenerbahce": {
+      "club": "Fenerbahçe",
+      "coef": 57.75
+    },
+    "shakhtar-donetsk": {
+      "club": "Shakhtar Donetsk",
+      "coef": 56.25
+    },
+    "galatasaray": {
+      "club": "Galatasaray",
+      "coef": 53.5
+    },
+    "slavia-praha": {
+      "club": "Slavia Praha",
+      "coef": 44.0
+    },
+    "slovan-bratislava": {
+      "club": "Slovan Bratislava",
+      "coef": 36.0
+    },
+    "vfb-stuttgart": {
+      "club": "VfB Stuttgart",
+      "coef": 27.5
+    },
+    "aek-athens": {
+      "club": "AEK Athens",
+      "coef": 24.0
+    },
+    "lask": {
+      "club": "LASK",
+      "coef": 21.0
+    },
+    "como": {
+      "club": "Como (country floor)",
+      "coef": 19.989
+    },
+    "lens": {
+      "club": "RC Lens",
+      "coef": 16.699
+    },
+    "viking": {
+      "club": "Vikingur Reykjavik",
+      "coef": 11.75
+    },
+    "sabah": {
+      "club": "Sabah FK",
+      "coef": 6.0
+    }
+  },
+  "uel-26-27": {
+    "bayer-leverkusen": {
+      "club": "Bayer Leverkusen",
+      "coef": 105.0
+    },
+    "benfica": {
+      "club": "Benfica",
+      "coef": 90.0
+    },
+    "juventus": {
+      "club": "Juventus",
+      "coef": 72.25
+    },
+    "milan": {
+      "club": "AC Milan",
+      "coef": 66.0
+    },
+    "lyon": {
+      "club": "Olympique Lyon",
+      "coef": 65.75
+    },
+    "az": {
+      "club": "AZ Alkmaar",
+      "coef": 62.875
+    },
+    "olympiacos": {
+      "club": "Olympiakos Piraeus",
+      "coef": 62.25
+    },
+    "real-sociedad": {
+      "club": "Real Sociedad",
+      "coef": 57.0
+    },
+    "marseille": {
+      "club": "Olympique Marseille",
+      "coef": 54.0
+    },
+    "ferencvaros": {
+      "club": "Ferencváros",
+      "coef": 51.25
+    },
+    "viktoria-plzen": {
+      "club": "Viktoria Plzen",
+      "coef": 50.5
+    },
+    "union-saint-gilloise": {
+      "club": "Union Saint-Gilloise",
+      "coef": 48.0
+    },
+    "dinamo-zagreb": {
+      "club": "Dinamo Zagreb",
+      "coef": 46.5
+    },
+    "red-bull-salzburg": {
+      "club": "FC Salzburg",
+      "coef": 45.0
+    },
+    "celtic": {
+      "club": "Celtic",
+      "coef": 44.0
+    },
+    "sparta-prague": {
+      "club": "Sparta Praha",
+      "coef": 38.25
+    },
+    "rennes": {
+      "club": "Stade Rennais",
+      "coef": 35.0
+    },
+    "anderlecht": {
+      "club": "Anderlecht",
+      "coef": 30.75
+    },
+    "sturm-graz": {
+      "club": "Sturm Graz",
+      "coef": 28.0
+    },
+    "lech-poznan": {
+      "club": "Lech Poznan",
+      "coef": 27.25
+    },
+    "crystal-palace": {
+      "club": "Crystal Palace",
+      "coef": 23.903
+    },
+    "bournemouth": {
+      "club": "Bournemouth (country floor)",
+      "coef": 23.903
+    },
+    "sunderland": {
+      "club": "Sunderland (country floor)",
+      "coef": 23.903
+    },
+    "celje": {
+      "club": "NK Celje",
+      "coef": 23.0
+    },
+    "jagiellonia": {
+      "club": "Jagiellonia Bialystok",
+      "coef": 22.0
+    },
+    "omonia": {
+      "club": "Omonia Nicosia",
+      "coef": 21.25
+    },
+    "celta-vigo": {
+      "club": "Celta de Vigo",
+      "coef": 19.409
+    },
+    "tsg-hoffenheim": {
+      "club": "1899 Hoffenheim",
+      "coef": 18.58
+    },
+    "besiktas": {
+      "club": "Besiktas",
+      "coef": 15.5
+    },
+    "torreense": {
+      "club": "Torreense (country floor)",
+      "coef": 14.658
+    },
+    "hapoel-beer-sheva": {
+      "club": "Hapoel Beer-Sheva",
+      "coef": 14.0
+    },
+    "nec": {
+      "club": "NEC (country floor)",
+      "coef": 13.585
+    },
+    "ofi": {
+      "club": "OFI (country floor)",
+      "coef": 12.45
+    },
+    "lillestrom": {
+      "club": "Lillestrøm SK",
+      "coef": 8.247
+    },
+    "levski-sofia": {
+      "club": "Levski Sofia",
+      "coef": 7.0
+    },
+    "ararat-armenia": {
+      "club": "Ararat-Armenia",
+      "coef": 7.0
+    }
+  },
+  "uecl-26-27": {
+    "atalanta": {
+      "club": "Atalanta",
+      "coef": 84.0
+    },
+    "braga": {
+      "club": "Sporting Braga",
+      "coef": 63.75
+    },
+    "ajax": {
+      "club": "Ajax",
+      "coef": 58.25
+    },
+    "sc-freiburg": {
+      "club": "SC Freiburg",
+      "coef": 56.5
+    },
+    "monaco": {
+      "club": "AS Monaco",
+      "coef": 56.0
+    },
+    "copenhagen": {
+      "club": "FC København",
+      "coef": 54.375
+    },
+    "midtjylland": {
+      "club": "FC Midtjylland",
+      "coef": 48.25
+    },
+    "red-star-belgrade": {
+      "club": "Red Star Belgrade",
+      "coef": 46.5
+    },
+    "gent": {
+      "club": "AA Gent",
+      "coef": 39.0
+    },
+    "panathinaikos": {
+      "club": "Panathinaikos",
+      "coef": 29.25
+    },
+    "pafos": {
+      "club": "Pafos FC",
+      "coef": 24.125
+    },
+    "brighton": {
+      "club": "Brighton & Hove Albion",
+      "coef": 23.903
+    },
+    "lugano": {
+      "club": "FC Lugano",
+      "coef": 21.25
+    },
+    "getafe": {
+      "club": "Getafe (country floor)",
+      "coef": 19.409
+    },
+    "kups": {
+      "club": "KuPS Kuopio",
+      "coef": 14.0
+    },
+    "twente": {
+      "club": "FC Twente Enschede",
+      "coef": 13.585
+    },
+    "lincoln-red-imps": {
+      "club": "Lincoln Red Imps",
+      "coef": 13.5
+    },
+    "borac-banja-luka": {
+      "club": "Borac Banja Luka",
+      "coef": 13.125
+    },
+    "sint-truiden": {
+      "club": "Sint-Truiden (country floor)",
+      "coef": 10.799
+    },
+    "brann": {
+      "club": "Brann (country floor)",
+      "coef": 8.247
+    },
+    "hearts": {
+      "club": "Hearts FC",
+      "coef": 11.5
+    },
+    "kairat": {
+      "club": "Kairat Almaty",
+      "coef": 11.0
+    },
+    "trabzonspor": {
+      "club": "Trabzonspor",
+      "coef": 11.0
+    },
+    "universitatea-craiova": {
+      "club": "Universitatea Craiova",
+      "coef": 10.5
+    },
+    "riga": {
+      "club": "RFS Riga",
+      "coef": 12.5
+    },
+    "hajduk-split": {
+      "club": "Hajduk Split",
+      "coef": 10.0
+    },
+    "jablonec": {
+      "club": "FK Jablonec",
+      "coef": 9.705
+    },
+    "nordsjaelland": {
+      "club": "FC Nordsjælland",
+      "coef": 8.421
+    },
+    "agf": {
+      "club": "AGF Aarhus",
+      "coef": 8.421
+    },
+    "inter-club-escaldes": {
+      "club": "Inter Club d'Escaldes",
+      "coef": 7.5
+    },
+    "thun": {
+      "club": "Thun (country floor)",
+      "coef": 6.94
+    },
+    "cska-sofia": {
+      "club": "CSKA Sofia",
+      "coef": 6.5
+    },
+    "kauno-zalgiris": {
+      "club": "Kauno Zalgiris",
+      "coef": 6.0
+    },
+    "mjallby": {
+      "club": "Mjällby AIF (country floor)",
+      "coef": 5.2
+    },
+    "iberia-1999": {
+      "club": "Iberia 1999",
+      "coef": 5.0
+    },
+    "egnatia": {
+      "club": "Egnatia Rrogozhinë",
+      "coef": 4.5
+    }
+  }
+}

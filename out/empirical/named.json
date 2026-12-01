@@ -1,0 +1,1048 @@
+{
+ "list_max": 5,
+ "draws": {
+  "ucl-24-25": {
+   "5": {
+    "k": 5,
+    "max_internal": 9,
+    "of": 10,
+    "n_tied": 3,
+    "groups": [
+     {
+      "teams": [
+       "Bayer Leverkusen",
+       "Atlético Madrid",
+       "Feyenoord",
+       "Red Bull Salzburg",
+       "Sparta Prague"
+      ],
+      "ids": [
+       "bayer-leverkusen",
+       "atletico-madrid",
+       "feyenoord",
+       "red-bull-salzburg",
+       "sparta-prague"
+      ],
+      "pots": [
+       2,
+       2,
+       3,
+       3,
+       4
+      ],
+      "internal": 9,
+      "missing_pairs": [
+       [
+        "Atlético Madrid",
+        "Feyenoord"
+       ]
+      ]
+     },
+     {
+      "teams": [
+       "Bayer Leverkusen",
+       "Atlético Madrid",
+       "Red Bull Salzburg",
+       "Sparta Prague",
+       "Brest"
+      ],
+      "ids": [
+       "bayer-leverkusen",
+       "atletico-madrid",
+       "red-bull-salzburg",
+       "sparta-prague",
+       "brest"
+      ],
+      "pots": [
+       2,
+       2,
+       3,
+       4,
+       4
+      ],
+      "internal": 9,
+      "missing_pairs": [
+       [
+        "Atlético Madrid",
+        "Brest"
+       ]
+      ]
+     },
+     {
+      "teams": [
+       "Bayer Leverkusen",
+       "Feyenoord",
+       "Red Bull Salzburg",
+       "Sparta Prague",
+       "Brest"
+      ],
+      "ids": [
+       "bayer-leverkusen",
+       "feyenoord",
+       "red-bull-salzburg",
+       "sparta-prague",
+       "brest"
+      ],
+      "pots": [
+       2,
+       3,
+       3,
+       4,
+       4
+      ],
+      "internal": 9,
+      "missing_pairs": [
+       [
+        "Feyenoord",
+        "Brest"
+       ]
+      ]
+     }
+    ]
+   },
+   "6": {
+    "k": 6,
+    "max_internal": 12,
+    "of": 15,
+    "n_tied": 1,
+    "groups": [
+     {
+      "teams": [
+       "Bayer Leverkusen",
+       "Atlético Madrid",
+       "Feyenoord",
+       "Red Bull Salzburg",
+       "Sparta Prague",
+       "Brest"
+      ],
+      "ids": [
+       "bayer-leverkusen",
+       "atletico-madrid",
+       "feyenoord",
+       "red-bull-salzburg",
+       "sparta-prague",
+       "brest"
+      ],
+      "pots": [
+       2,
+       2,
+       3,
+       3,
+       4,
+       4
+      ],
+      "internal": 12,
+      "missing_pairs": [
+       [
+        "Atlético Madrid",
+        "Feyenoord"
+       ],
+       [
+        "Atlético Madrid",
+        "Brest"
+       ],
+       [
+        "Feyenoord",
+        "Brest"
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "ucl-25-26": {
+   "5": {
+    "k": 5,
+    "max_internal": 9,
+    "of": 10,
+    "n_tied": 1,
+    "groups": [
+     {
+      "teams": [
+       "Chelsea",
+       "Benfica",
+       "Ajax",
+       "Napoli",
+       "Qarabağ"
+      ],
+      "ids": [
+       "chelsea",
+       "benfica",
+       "ajax",
+       "napoli",
+       "qarabag"
+      ],
+      "pots": [
+       1,
+       2,
+       3,
+       3,
+       4
+      ],
+      "internal": 9,
+      "missing_pairs": [
+       [
+        "Ajax",
+        "Napoli"
+       ]
+      ]
+     }
+    ]
+   },
+   "6": {
+    "k": 6,
+    "max_internal": 11,
+    "of": 15,
+    "n_tied": 17
+   }
+  },
+  "ucl-26-27": {
+   "5": {
+    "k": 5,
+    "max_internal": 8,
+    "of": 10,
+    "n_tied": 17
+   },
+   "6": {
+    "k": 6,
+    "max_internal": 11,
+    "of": 15,
+    "n_tied": 4,
+    "groups": [
+     {
+      "teams": [
+       "Paris Saint-Germain",
+       "Manchester City",
+       "Barcelona",
+       "Sporting CP",
+       "Aston Villa",
+       "Galatasaray"
+      ],
+      "ids": [
+       "paris-saint-germain",
+       "manchester-city",
+       "barcelona",
+       "sporting-cp",
+       "aston-villa",
+       "galatasaray"
+      ],
+      "pots": [
+       1,
+       1,
+       1,
+       2,
+       2,
+       3
+      ],
+      "internal": 11,
+      "missing_pairs": [
+       [
+        "Paris Saint-Germain",
+        "Sporting CP"
+       ],
+       [
+        "Manchester City",
+        "Aston Villa"
+       ],
+       [
+        "Manchester City",
+        "Galatasaray"
+       ],
+       [
+        "Sporting CP",
+        "Aston Villa"
+       ]
+      ]
+     },
+     {
+      "teams": [
+       "Paris Saint-Germain",
+       "Barcelona",
+       "Aston Villa",
+       "Feyenoord",
+       "Galatasaray",
+       "Como"
+      ],
+      "ids": [
+       "paris-saint-germain",
+       "barcelona",
+       "aston-villa",
+       "feyenoord",
+       "galatasaray",
+       "como"
+      ],
+      "pots": [
+       1,
+       1,
+       2,
+       3,
+       3,
+       4
+      ],
+      "internal": 11,
+      "missing_pairs": [
+       [
+        "Paris Saint-Germain",
+        "Feyenoord"
+       ],
+       [
+        "Aston Villa",
+        "Feyenoord"
+       ],
+       [
+        "Aston Villa",
+        "Como"
+       ],
+       [
+        "Galatasaray",
+        "Como"
+       ]
+      ]
+     },
+     {
+      "teams": [
+       "Bayern Munich",
+       "Arsenal",
+       "Borussia Dortmund",
+       "Real Betis",
+       "Lille",
+       "Bodø/Glimt"
+      ],
+      "ids": [
+       "bayern-munich",
+       "arsenal",
+       "borussia-dortmund",
+       "real-betis",
+       "lille",
+       "bodo-glimt"
+      ],
+      "pots": [
+       1,
+       1,
+       2,
+       2,
+       3,
+       3
+      ],
+      "internal": 11,
+      "missing_pairs": [
+       [
+        "Bayern Munich",
+        "Borussia Dortmund"
+       ],
+       [
+        "Arsenal",
+        "Bodø/Glimt"
+       ],
+       [
+        "Borussia Dortmund",
+        "Lille"
+       ],
+       [
+        "Real Betis",
+        "Bodø/Glimt"
+       ]
+      ]
+     },
+     {
+      "teams": [
+       "Arsenal",
+       "Borussia Dortmund",
+       "Napoli",
+       "Villarreal",
+       "Slavia Praha",
+       "Sabah"
+      ],
+      "ids": [
+       "arsenal",
+       "borussia-dortmund",
+       "napoli",
+       "villarreal",
+       "slavia-praha",
+       "sabah"
+      ],
+      "pots": [
+       1,
+       2,
+       3,
+       3,
+       4,
+       4
+      ],
+      "internal": 11,
+      "missing_pairs": [
+       [
+        "Arsenal",
+        "Villarreal"
+       ],
+       [
+        "Borussia Dortmund",
+        "Napoli"
+       ],
+       [
+        "Borussia Dortmund",
+        "Slavia Praha"
+       ],
+       [
+        "Napoli",
+        "Slavia Praha"
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "uel-24-25": {
+   "5": {
+    "k": 5,
+    "max_internal": 9,
+    "of": 10,
+    "n_tied": 2,
+    "groups": [
+     {
+      "teams": [
+       "Roma",
+       "Tottenham Hotspur",
+       "AZ",
+       "Galatasaray",
+       "IF Elfsborg"
+      ],
+      "ids": [
+       "roma",
+       "tottenham-hotspur",
+       "az",
+       "galatasaray",
+       "if-elfsborg"
+      ],
+      "pots": [
+       1,
+       1,
+       2,
+       3,
+       4
+      ],
+      "internal": 9,
+      "missing_pairs": [
+       [
+        "Roma",
+        "Galatasaray"
+       ]
+      ]
+     },
+     {
+      "teams": [
+       "Roma",
+       "Tottenham Hotspur",
+       "AZ",
+       "Athletic Bilbao",
+       "IF Elfsborg"
+      ],
+      "ids": [
+       "roma",
+       "tottenham-hotspur",
+       "az",
+       "athletic-bilbao",
+       "if-elfsborg"
+      ],
+      "pots": [
+       1,
+       1,
+       2,
+       4,
+       4
+      ],
+      "internal": 9,
+      "missing_pairs": [
+       [
+        "Tottenham Hotspur",
+        "Athletic Bilbao"
+       ]
+      ]
+     }
+    ]
+   },
+   "6": {
+    "k": 6,
+    "max_internal": 12,
+    "of": 15,
+    "n_tied": 1,
+    "groups": [
+     {
+      "teams": [
+       "Roma",
+       "Tottenham Hotspur",
+       "AZ",
+       "Galatasaray",
+       "Athletic Bilbao",
+       "IF Elfsborg"
+      ],
+      "ids": [
+       "roma",
+       "tottenham-hotspur",
+       "az",
+       "galatasaray",
+       "athletic-bilbao",
+       "if-elfsborg"
+      ],
+      "pots": [
+       1,
+       1,
+       2,
+       3,
+       4,
+       4
+      ],
+      "internal": 12,
+      "missing_pairs": [
+       [
+        "Roma",
+        "Galatasaray"
+       ],
+       [
+        "Tottenham Hotspur",
+        "Athletic Bilbao"
+       ],
+       [
+        "Galatasaray",
+        "Athletic Bilbao"
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "uel-25-26": {
+   "5": {
+    "k": 5,
+    "max_internal": 8,
+    "of": 10,
+    "n_tied": 6
+   },
+   "6": {
+    "k": 6,
+    "max_internal": 11,
+    "of": 15,
+    "n_tied": 1,
+    "groups": [
+     {
+      "teams": [
+       "Red Bull Salzburg",
+       "Aston Villa",
+       "Maccabi Tel Aviv",
+       "Basel",
+       "SC Freiburg",
+       "Bologna"
+      ],
+      "ids": [
+       "red-bull-salzburg",
+       "aston-villa",
+       "maccabi-tel-aviv",
+       "basel",
+       "sc-freiburg",
+       "bologna"
+      ],
+      "pots": [
+       1,
+       1,
+       2,
+       3,
+       3,
+       4
+      ],
+      "internal": 11,
+      "missing_pairs": [
+       [
+        "Red Bull Salzburg",
+        "Maccabi Tel Aviv"
+       ],
+       [
+        "Aston Villa",
+        "SC Freiburg"
+       ],
+       [
+        "Maccabi Tel Aviv",
+        "Basel"
+       ],
+       [
+        "Basel",
+        "Bologna"
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "uel-26-27": {
+   "5": {
+    "k": 5,
+    "max_internal": 8,
+    "of": 10,
+    "n_tied": 16
+   },
+   "6": {
+    "k": 6,
+    "max_internal": 11,
+    "of": 15,
+    "n_tied": 5,
+    "groups": [
+     {
+      "teams": [
+       "Lyon",
+       "Real Sociedad",
+       "Viktoria Plzeň",
+       "Union Saint-Gilloise",
+       "Bournemouth",
+       "Lillestrøm"
+      ],
+      "ids": [
+       "lyon",
+       "real-sociedad",
+       "viktoria-plzen",
+       "union-saint-gilloise",
+       "bournemouth",
+       "lillestrom"
+      ],
+      "pots": [
+       1,
+       1,
+       2,
+       2,
+       3,
+       4
+      ],
+      "internal": 11,
+      "missing_pairs": [
+       [
+        "Lyon",
+        "Viktoria Plzeň"
+       ],
+       [
+        "Lyon",
+        "Bournemouth"
+       ],
+       [
+        "Union Saint-Gilloise",
+        "Bournemouth"
+       ],
+       [
+        "Union Saint-Gilloise",
+        "Lillestrøm"
+       ]
+      ]
+     },
+     {
+      "teams": [
+       "Real Sociedad",
+       "Viktoria Plzeň",
+       "Union Saint-Gilloise",
+       "Bournemouth",
+       "Celta Vigo",
+       "Lillestrøm"
+      ],
+      "ids": [
+       "real-sociedad",
+       "viktoria-plzen",
+       "union-saint-gilloise",
+       "bournemouth",
+       "celta-vigo",
+       "lillestrom"
+      ],
+      "pots": [
+       1,
+       2,
+       2,
+       3,
+       3,
+       4
+      ],
+      "internal": 11,
+      "missing_pairs": [
+       [
+        "Real Sociedad",
+        "Celta Vigo"
+       ],
+       [
+        "Viktoria Plzeň",
+        "Celta Vigo"
+       ],
+       [
+        "Union Saint-Gilloise",
+        "Bournemouth"
+       ],
+       [
+        "Union Saint-Gilloise",
+        "Lillestrøm"
+       ]
+      ]
+     },
+     {
+      "teams": [
+       "Marseille",
+       "Union Saint-Gilloise",
+       "Celtic",
+       "Omonia",
+       "Celta Vigo",
+       "Beşiktaş"
+      ],
+      "ids": [
+       "marseille",
+       "union-saint-gilloise",
+       "celtic",
+       "omonia",
+       "celta-vigo",
+       "besiktas"
+      ],
+      "pots": [
+       1,
+       2,
+       2,
+       3,
+       3,
+       4
+      ],
+      "internal": 11,
+      "missing_pairs": [
+       [
+        "Marseille",
+        "Union Saint-Gilloise"
+       ],
+       [
+        "Marseille",
+        "Omonia"
+       ],
+       [
+        "Union Saint-Gilloise",
+        "Omonia"
+       ],
+       [
+        "Celta Vigo",
+        "Beşiktaş"
+       ]
+      ]
+     },
+     {
+      "teams": [
+       "Marseille",
+       "Union Saint-Gilloise",
+       "Celtic",
+       "Celta Vigo",
+       "Beşiktaş",
+       "Hapoel Be'er Sheva"
+      ],
+      "ids": [
+       "marseille",
+       "union-saint-gilloise",
+       "celtic",
+       "celta-vigo",
+       "besiktas",
+       "hapoel-beer-sheva"
+      ],
+      "pots": [
+       1,
+       2,
+       2,
+       3,
+       4,
+       4
+      ],
+      "internal": 11,
+      "missing_pairs": [
+       [
+        "Marseille",
+        "Union Saint-Gilloise"
+       ],
+       [
+        "Marseille",
+        "Hapoel Be'er Sheva"
+       ],
+       [
+        "Celtic",
+        "Hapoel Be'er Sheva"
+       ],
+       [
+        "Celta Vigo",
+        "Beşiktaş"
+       ]
+      ]
+     },
+     {
+      "teams": [
+       "Union Saint-Gilloise",
+       "Celtic",
+       "Omonia",
+       "Celta Vigo",
+       "Beşiktaş",
+       "Hapoel Be'er Sheva"
+      ],
+      "ids": [
+       "union-saint-gilloise",
+       "celtic",
+       "omonia",
+       "celta-vigo",
+       "besiktas",
+       "hapoel-beer-sheva"
+      ],
+      "pots": [
+       2,
+       2,
+       3,
+       3,
+       4,
+       4
+      ],
+      "internal": 11,
+      "missing_pairs": [
+       [
+        "Union Saint-Gilloise",
+        "Omonia"
+       ],
+       [
+        "Celtic",
+        "Hapoel Be'er Sheva"
+       ],
+       [
+        "Omonia",
+        "Hapoel Be'er Sheva"
+       ],
+       [
+        "Celta Vigo",
+        "Beşiktaş"
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "uecl-24-25": {
+   "5": {
+    "k": 5,
+    "max_internal": 7,
+    "of": 10,
+    "n_tied": 10
+   },
+   "6": {
+    "k": 6,
+    "max_internal": 9,
+    "of": 15,
+    "n_tied": 19
+   }
+  },
+  "uecl-25-26": {
+   "5": {
+    "k": 5,
+    "max_internal": 7,
+    "of": 10,
+    "n_tied": 35
+   },
+   "6": {
+    "k": 6,
+    "max_internal": 10,
+    "of": 15,
+    "n_tied": 8
+   }
+  },
+  "uecl-26-27": {
+   "5": {
+    "k": 5,
+    "max_internal": 8,
+    "of": 10,
+    "n_tied": 7
+   },
+   "6": {
+    "k": 6,
+    "max_internal": 11,
+    "of": 15,
+    "n_tied": 1,
+    "groups": [
+     {
+      "teams": [
+       "Atalanta",
+       "Pafos",
+       "Borac Banja Luka",
+       "Kairat",
+       "Riga",
+       "Mjällby AIF"
+      ],
+      "ids": [
+       "atalanta",
+       "pafos",
+       "borac-banja-luka",
+       "kairat",
+       "riga",
+       "mjallby"
+      ],
+      "pots": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "internal": 11,
+      "missing_pairs": [
+       [
+        "Pafos",
+        "Borac Banja Luka"
+       ],
+       [
+        "Pafos",
+        "Kairat"
+       ],
+       [
+        "Borac Banja Luka",
+        "Kairat"
+       ],
+       [
+        "Riga",
+        "Mjällby AIF"
+       ]
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "checks": [
+  {
+   "draw": "ucl-24-25",
+   "blog_group": [
+    "Bayer Leverkusen",
+    "Atlético Madrid",
+    "Feyenoord",
+    "Red Bull Salzburg",
+    "Sparta Prague"
+   ],
+   "blog_internal": 9,
+   "actual_internal": 9,
+   "missing_pairs": [
+    [
+     "Atlético Madrid",
+     "Feyenoord"
+    ]
+   ],
+   "draw_max5": 9,
+   "among_densest": true,
+   "n_tied_at_max": 3,
+   "ok": true
+  },
+  {
+   "draw": "ucl-25-26",
+   "blog_group": [
+    "Napoli",
+    "Benfica",
+    "Chelsea",
+    "Ajax",
+    "Qarabağ"
+   ],
+   "blog_internal": 9,
+   "actual_internal": 9,
+   "missing_pairs": [
+    [
+     "Ajax",
+     "Napoli"
+    ]
+   ],
+   "draw_max5": 9,
+   "among_densest": true,
+   "n_tied_at_max": 1,
+   "ok": true
+  },
+  {
+   "draw": "uel-24-25",
+   "blog_group": [
+    "Roma",
+    "Tottenham Hotspur",
+    "AZ",
+    "Galatasaray",
+    "IF Elfsborg"
+   ],
+   "blog_internal": 9,
+   "actual_internal": 9,
+   "missing_pairs": [
+    [
+     "Roma",
+     "Galatasaray"
+    ]
+   ],
+   "draw_max5": 9,
+   "among_densest": true,
+   "n_tied_at_max": 2,
+   "ok": true
+  },
+  {
+   "draw": "uel-25-26",
+   "blog_group": [
+    "Feyenoord",
+    "Braga",
+    "Red Star Belgrade",
+    "Celtic",
+    "Sturm Graz"
+   ],
+   "blog_internal": 8,
+   "actual_internal": 8,
+   "missing_pairs": [
+    [
+     "Feyenoord",
+     "Red Star Belgrade"
+    ],
+    [
+     "Braga",
+     "Sturm Graz"
+    ]
+   ],
+   "draw_max5": 8,
+   "among_densest": true,
+   "n_tied_at_max": 6,
+   "ok": true
+  },
+  {
+   "draw": "uecl-25-26",
+   "blog_group": [
+    "AZ",
+    "Slovan Bratislava",
+    "Rayo Vallecano",
+    "Jagiellonia Białystok",
+    "Shkëndija"
+   ],
+   "blog_internal": 7,
+   "actual_internal": 7,
+   "missing_pairs": [
+    [
+     "AZ",
+     "Rayo Vallecano"
+    ],
+    [
+     "AZ",
+     "Shkëndija"
+    ],
+    [
+     "Slovan Bratislava",
+     "Jagiellonia Białystok"
+    ]
+   ],
+   "draw_max5": 7,
+   "among_densest": true,
+   "n_tied_at_max": 35,
+   "ok": true
+  }
+ ],
+ "mismatches": [],
+ "ucl_25_26_confirmed": {
+  "group": [
+   "Chelsea",
+   "Benfica",
+   "Ajax",
+   "Napoli",
+   "Qarabağ"
+  ],
+  "internal": 9,
+  "missing_pairs": [
+   [
+    "Ajax",
+    "Napoli"
+   ]
+  ],
+  "unique": true
+ }
+}

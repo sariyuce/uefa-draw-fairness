@@ -1,0 +1,346 @@
+{
+ "seed": 1,
+ "time_limit_per_mapping_s": 120.0,
+ "what_is_counted": "labelled seatings: bijections team -> vertex of C36(1,4,10,17) obeying (R1)-(R3) with the cap; teams of one pot and association are distinct. A type-level solution (which (pot, association) sits on each vertex) stands for prod_i n_i! seatings, n_i the size of type i",
+ "pot_mappings": "pot p on residue class pi(p). x -> x+1 and x -> -x are automorphisms (checked) acting on residues as the dihedral group D4, so pi and g o pi (g in D4) have the same number of seatings (compose a seating with the automorphism). The 24 mappings fall into 3 D4-orbits of 8; one representative of each is enumerated",
+ "orbits": [
+  [
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   [
+    0,
+    3,
+    2,
+    1
+   ],
+   [
+    1,
+    0,
+    3,
+    2
+   ],
+   [
+    1,
+    2,
+    3,
+    0
+   ],
+   [
+    2,
+    1,
+    0,
+    3
+   ],
+   [
+    2,
+    3,
+    0,
+    1
+   ],
+   [
+    3,
+    0,
+    1,
+    2
+   ],
+   [
+    3,
+    2,
+    1,
+    0
+   ]
+  ],
+  [
+   [
+    0,
+    1,
+    3,
+    2
+   ],
+   [
+    0,
+    3,
+    1,
+    2
+   ],
+   [
+    1,
+    0,
+    2,
+    3
+   ],
+   [
+    1,
+    2,
+    0,
+    3
+   ],
+   [
+    2,
+    1,
+    3,
+    0
+   ],
+   [
+    2,
+    3,
+    1,
+    0
+   ],
+   [
+    3,
+    0,
+    2,
+    1
+   ],
+   [
+    3,
+    2,
+    0,
+    1
+   ]
+  ],
+  [
+   [
+    0,
+    2,
+    1,
+    3
+   ],
+   [
+    0,
+    2,
+    3,
+    1
+   ],
+   [
+    1,
+    3,
+    0,
+    2
+   ],
+   [
+    1,
+    3,
+    2,
+    0
+   ],
+   [
+    2,
+    0,
+    1,
+    3
+   ],
+   [
+    2,
+    0,
+    3,
+    1
+   ],
+   [
+    3,
+    1,
+    0,
+    2
+   ],
+   [
+    3,
+    1,
+    2,
+    0
+   ]
+  ]
+ ],
+ "fields": {
+  "ucl-25-26": {
+   "cap": 3,
+   "types": 28,
+   "type_sizes": [
+    3,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "multiplicity_prod_factorials": 384,
+   "per_orbit": [
+    {
+     "orbit": 0,
+     "representative": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "type_solutions": 343533,
+     "complete": false,
+     "status": "FEASIBLE",
+     "seconds": 120.0
+    },
+    {
+     "orbit": 1,
+     "representative": [
+      0,
+      1,
+      3,
+      2
+     ],
+     "type_solutions": 376632,
+     "complete": false,
+     "status": "FEASIBLE",
+     "seconds": 120.0
+    },
+    {
+     "orbit": 2,
+     "representative": [
+      0,
+      2,
+      1,
+      3
+     ],
+     "type_solutions": 463121,
+     "complete": false,
+     "status": "FEASIBLE",
+     "seconds": 120.0
+    }
+   ],
+   "design_mapping": {
+    "type_solutions": 343533,
+    "exact": false,
+    "seatings": 131916672,
+    "seatings_log10": 8.120299686373068,
+    "kind": "lower bound"
+   },
+   "all_24_mappings": {
+    "type_solutions": 9466288,
+    "exact": false,
+    "seatings": 3635054592,
+    "seatings_log10": 9.560510937568186,
+    "kind": "lower bound"
+   }
+  },
+  "uel-25-26": {
+   "cap": 2,
+   "types": 34,
+   "type_sizes": [
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "multiplicity_prod_factorials": 4,
+   "per_orbit": [
+    {
+     "orbit": 0,
+     "representative": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "type_solutions": 2809039,
+     "complete": false,
+     "status": "FEASIBLE",
+     "seconds": 120.0
+    },
+    {
+     "orbit": 1,
+     "representative": [
+      0,
+      1,
+      3,
+      2
+     ],
+     "type_solutions": 3364466,
+     "complete": false,
+     "status": "FEASIBLE",
+     "seconds": 120.0
+    },
+    {
+     "orbit": 2,
+     "representative": [
+      0,
+      2,
+      1,
+      3
+     ],
+     "type_solutions": 3106447,
+     "complete": false,
+     "status": "FEASIBLE",
+     "seconds": 120.0
+    }
+   ],
+   "design_mapping": {
+    "type_solutions": 2809039,
+    "exact": false,
+    "seatings": 11236156,
+    "seatings_log10": 7.050617760208151,
+    "kind": "lower bound"
+   },
+   "all_24_mappings": {
+    "type_solutions": 74239616,
+    "exact": false,
+    "seatings": 296958464,
+    "seatings_log10": 8.47269570818219,
+    "kind": "lower bound"
+   }
+  }
+ }
+}

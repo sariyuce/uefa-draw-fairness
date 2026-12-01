@@ -1,0 +1,44 @@
+{
+ "C36(1,4,10,17)": {
+  "7": {
+   "edges": 10,
+   "status": "OPTIMAL"
+  },
+  "8": {
+   "edges": 13,
+   "status": "OPTIMAL"
+  },
+  "9": {
+   "edges": 15,
+   "status": "FEASIBLE"
+  }
+ },
+ "C36(1,4,6,17)": {
+  "7": {
+   "edges": 10,
+   "status": "OPTIMAL"
+  },
+  "8": {
+   "edges": 13,
+   "status": "OPTIMAL"
+  },
+  "9": {
+   "edges": 16,
+   "status": "FEASIBLE"
+  }
+ },
+ "H977": {
+  "7": {
+   "edges": 10,
+   "status": "OPTIMAL"
+  },
+  "8": {
+   "edges": 13,
+   "status": "OPTIMAL"
+  },
+  "9": {
+   "edges": 15,
+   "status": "FEASIBLE"
+  }
+ }
+}

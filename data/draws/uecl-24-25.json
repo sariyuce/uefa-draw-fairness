@@ -1,0 +1,1210 @@
+{
+ "id": "uecl-24-25-league-phase",
+ "name": "UECL 2024-25 — League Phase",
+ "season": "2024-25",
+ "competition": "UEFA Conference League",
+ "phase": "League phase",
+ "directed": true,
+ "meta": {
+  "rounds": 6,
+  "roundLabel": "Matchday",
+  "groupings": [
+   "country",
+   "pot"
+  ],
+  "source": "https://en.wikipedia.org/wiki/2024%E2%80%9325_UEFA_Conference_League_league_phase (retrieved 2026-11-26); validated: pot rule, country ban, country cap, one match per team per matchday"
+ },
+ "nodes": [
+  {
+   "id": "chelsea",
+   "label": "Chelsea",
+   "country": "England",
+   "countryCode": "ENG",
+   "pot": 1,
+   "logo": null,
+   "extra": {}
+  },
+  {
+   "id": "copenhagen",
+   "label": "Copenhagen",
+   "country": "Denmark",
+   "countryCode": "DEN",
+   "pot": 1,
+   "logo": null,
+   "extra": {}
+  },
+  {
+   "id": "gent",
+   "label": "Gent",
+   "country": "Belgium",
+   "countryCode": "BEL",
+   "pot": 1,
+   "logo": null,
+   "extra": {}
+  },
+  {
+   "id": "fiorentina",
+   "label": "Fiorentina",
+   "country": "Italy",
+   "countryCode": "ITA",
+   "pot": 1,
+   "logo": null,
+   "extra": {}
+  },
+  {
+   "id": "lask",
+   "label": "LASK",
+   "country": "Austria",
+   "countryCode": "AUT",
+   "pot": 1,
+   "logo": null,
+   "extra": {}
+  },
+  {
+   "id": "real-betis",
+   "label": "Real Betis",
+   "country": "Spain",
+   "countryCode": "ESP",
+   "pot": 1,
+   "logo": null,
+   "extra": {}
+  },
+  {
+   "id": "istanbul-basaksehir",
+   "label": "İstanbul Başakşehir",
+   "country": "Turkey",
+   "countryCode": "TUR",
+   "pot": 2,
+   "logo": null,
+   "extra": {}
+  },
+  {
+   "id": "molde",
+   "label": "Molde",
+   "country": "Norway",
+   "countryCode": "NOR",
+   "pot": 2,
+   "logo": null,
+   "extra": {}
+  },
+  {
+   "id": "legia-warsaw",
+   "label": "Legia Warsaw",
+   "country": "Poland",
+   "countryCode": "POL",
+   "pot": 2,
+   "logo": null,
+   "extra": {}
+  },
+  {
+   "id": "1-fc-heidenheim",
+   "label": "1. FC Heidenheim",
+   "country": "Germany",
+   "countryCode": "GER",
+   "pot": 2,
+   "logo": null,
+   "extra": {}
+  },
+  {
+   "id": "djurgardens-if",
+   "label": "Djurgårdens IF",
+   "country": "Sweden",
+   "countryCode": "SWE",
+   "pot": 2,
+   "logo": null,
+   "extra": {}
+  },
+  {
+   "id": "apoel",
+   "label": "APOEL",
+   "country": "Cyprus",
+   "countryCode": "CYP",
+   "pot": 2,
+   "logo": null,
+   "extra": {}
+  },
+  {
+   "id": "rapid-wien",
+   "label": "Rapid Wien",
+   "country": "Austria",
+   "countryCode": "AUT",
+   "pot": 3,
+   "logo": null,
+   "extra": {}
+  },
+  {
+   "id": "omonia",
+   "label": "Omonia",
+   "country": "Cyprus",
+   "countryCode": "CYP",
+   "pot": 3,
+   "logo": null,
+   "extra": {}
+  },
+  {
+   "id": "hjk",
+   "label": "HJK",
+   "country": "Finland",
+   "countryCode": "FIN",
+   "pot": 3,
+   "logo": null,
+   "extra": {}
+  },
+  {
+   "id": "vitoria-de-guimaraes",
+   "label": "Vitória de Guimarães",
+   "country": "Portugal",
+   "countryCode": "POR",
+   "pot": 3,
+   "logo": null,
+   "extra": {}
+  },
+  {
+   "id": "astana",
+   "label": "Astana",
+   "country": "Kazakhstan",
+   "countryCode": "KAZ",
+   "pot": 3,
+   "logo": null,
+   "extra": {}
+  },
+  {
+   "id": "olimpija-ljubljana",
+   "label": "Olimpija Ljubljana",
+   "country": "Slovenia",
+   "countryCode": "SVN",
+   "pot": 3,
+   "logo": null,
+   "extra": {}
+  },
+  {
+   "id": "cercle-brugge",
+   "label": "Cercle Brugge",
+   "country": "Belgium",
+   "countryCode": "BEL",
+   "pot": 4,
+   "logo": null,
+   "extra": {}
+  },
+  {
+   "id": "shamrock-rovers",
+   "label": "Shamrock Rovers",
+   "country": "Republic of Ireland",
+   "countryCode": "IRL",
+   "pot": 4,
+   "logo": null,
+   "extra": {}
+  },
+  {
+   "id": "the-new-saints",
+   "label": "The New Saints",
+   "country": "Wales",
+   "countryCode": "WAL",
+   "pot": 4,
+   "logo": null,
+   "extra": {}
+  },
+  {
+   "id": "lugano",
+   "label": "Lugano",
+   "country": "Switzerland",
+   "countryCode": "SUI",
+   "pot": 4,
+   "logo": null,
+   "extra": {}
+  },
+  {
+   "id": "heart-of-midlothian",
+   "label": "Heart of Midlothian",
+   "country": "Scotland",
+   "countryCode": "SCO",
+   "pot": 4,
+   "logo": null,
+   "extra": {}
+  },
+  {
+   "id": "mlada-boleslav",
+   "label": "Mladá Boleslav",
+   "country": "Czechia",
+   "countryCode": "CZE",
+   "pot": 4,
+   "logo": null,
+   "extra": {}
+  },
+  {
+   "id": "petrocub-hincesti",
+   "label": "Petrocub Hîncești",
+   "country": "Moldova",
+   "countryCode": "MDA",
+   "pot": 5,
+   "logo": null,
+   "extra": {}
+  },
+  {
+   "id": "st-gallen",
+   "label": "St. Gallen",
+   "country": "Switzerland",
+   "countryCode": "SUI",
+   "pot": 5,
+   "logo": null,
+   "extra": {}
+  },
+  {
+   "id": "panathinaikos",
+   "label": "Panathinaikos",
+   "country": "Greece",
+   "countryCode": "GRE",
+   "pot": 5,
+   "logo": null,
+   "extra": {}
+  },
+  {
+   "id": "tsc",
+   "label": "TSC",
+   "country": "Serbia",
+   "countryCode": "SRB",
+   "pot": 5,
+   "logo": null,
+   "extra": {}
+  },
+  {
+   "id": "borac-banja-luka",
+   "label": "Borac Banja Luka",
+   "country": "Bosnia and Herzegovina",
+   "countryCode": "BIH",
+   "pot": 5,
+   "logo": null,
+   "extra": {}
+  },
+  {
+   "id": "jagiellonia-biaystok",
+   "label": "Jagiellonia Białystok",
+   "country": "Poland",
+   "countryCode": "POL",
+   "pot": 5,
+   "logo": null,
+   "extra": {}
+  },
+  {
+   "id": "celje",
+   "label": "Celje",
+   "country": "Slovenia",
+   "countryCode": "SVN",
+   "pot": 6,
+   "logo": null,
+   "extra": {}
+  },
+  {
+   "id": "larne",
+   "label": "Larne",
+   "country": "Northern Ireland",
+   "countryCode": "NIR",
+   "pot": 6,
+   "logo": null,
+   "extra": {}
+  },
+  {
+   "id": "dinamo-minsk",
+   "label": "Dinamo Minsk",
+   "country": "Belarus",
+   "countryCode": "BLR",
+   "pot": 6,
+   "logo": null,
+   "extra": {}
+  },
+  {
+   "id": "pafos",
+   "label": "Pafos",
+   "country": "Cyprus",
+   "countryCode": "CYP",
+   "pot": 6,
+   "logo": null,
+   "extra": {}
+  },
+  {
+   "id": "vikingur-reykjavik",
+   "label": "Víkingur Reykjavík",
+   "country": "Iceland",
+   "countryCode": "ISL",
+   "pot": 6,
+   "logo": null,
+   "extra": {}
+  },
+  {
+   "id": "noah",
+   "label": "Noah",
+   "country": "Armenia",
+   "countryCode": "ARM",
+   "pot": 6,
+   "logo": null,
+   "extra": {}
+  }
+ ],
+ "edges": [
+  {
+   "id": "md1-istanbul-basaksehir-rapid-wien",
+   "source": "istanbul-basaksehir",
+   "target": "rapid-wien",
+   "round": 1,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "id": "md1-vitoria-de-guimaraes-celje",
+   "source": "vitoria-de-guimaraes",
+   "target": "celje",
+   "round": 1,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "id": "md1-1-fc-heidenheim-olimpija-ljubljana",
+   "source": "1-fc-heidenheim",
+   "target": "olimpija-ljubljana",
+   "round": 1,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "id": "md1-cercle-brugge-st-gallen",
+   "source": "cercle-brugge",
+   "target": "st-gallen",
+   "round": 1,
+   "homeGoals": 6,
+   "awayGoals": 2
+  },
+  {
+   "id": "md1-astana-tsc",
+   "source": "astana",
+   "target": "tsc",
+   "round": 1,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "id": "md1-dinamo-minsk-heart-of-midlothian",
+   "source": "dinamo-minsk",
+   "target": "heart-of-midlothian",
+   "round": 1,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "id": "md1-noah-mlada-boleslav",
+   "source": "noah",
+   "target": "mlada-boleslav",
+   "round": 1,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "id": "md1-legia-warsaw-real-betis",
+   "source": "legia-warsaw",
+   "target": "real-betis",
+   "round": 1,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "id": "md1-molde-larne",
+   "source": "molde",
+   "target": "larne",
+   "round": 1,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "id": "md1-omonia-vikingur-reykjavik",
+   "source": "omonia",
+   "target": "vikingur-reykjavik",
+   "round": 1,
+   "homeGoals": 4,
+   "awayGoals": 0
+  },
+  {
+   "id": "md1-fiorentina-the-new-saints",
+   "source": "fiorentina",
+   "target": "the-new-saints",
+   "round": 1,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "id": "md1-chelsea-gent",
+   "source": "chelsea",
+   "target": "gent",
+   "round": 1,
+   "homeGoals": 4,
+   "awayGoals": 2
+  },
+  {
+   "id": "md1-copenhagen-jagiellonia-biaystok",
+   "source": "copenhagen",
+   "target": "jagiellonia-biaystok",
+   "round": 1,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "id": "md1-lugano-hjk",
+   "source": "lugano",
+   "target": "hjk",
+   "round": 1,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "id": "md1-petrocub-hincesti-pafos",
+   "source": "petrocub-hincesti",
+   "target": "pafos",
+   "round": 1,
+   "homeGoals": 1,
+   "awayGoals": 4
+  },
+  {
+   "id": "md1-borac-banja-luka-panathinaikos",
+   "source": "borac-banja-luka",
+   "target": "panathinaikos",
+   "round": 1,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "id": "md1-lask-djurgardens-if",
+   "source": "lask",
+   "target": "djurgardens-if",
+   "round": 1,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "id": "md1-shamrock-rovers-apoel",
+   "source": "shamrock-rovers",
+   "target": "apoel",
+   "round": 1,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "id": "md2-vikingur-reykjavik-cercle-brugge",
+   "source": "vikingur-reykjavik",
+   "target": "cercle-brugge",
+   "round": 2,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "id": "md2-apoel-borac-banja-luka",
+   "source": "apoel",
+   "target": "borac-banja-luka",
+   "round": 2,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "id": "md2-djurgardens-if-vitoria-de-guimaraes",
+   "source": "djurgardens-if",
+   "target": "vitoria-de-guimaraes",
+   "round": 2,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "id": "md2-st-gallen-fiorentina",
+   "source": "st-gallen",
+   "target": "fiorentina",
+   "round": 2,
+   "homeGoals": 2,
+   "awayGoals": 4
+  },
+  {
+   "id": "md2-heart-of-midlothian-omonia",
+   "source": "heart-of-midlothian",
+   "target": "omonia",
+   "round": 2,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "id": "md2-jagiellonia-biaystok-petrocub-hincesti",
+   "source": "jagiellonia-biaystok",
+   "target": "petrocub-hincesti",
+   "round": 2,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "id": "md2-gent-molde",
+   "source": "gent",
+   "target": "molde",
+   "round": 2,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "id": "md2-larne-shamrock-rovers",
+   "source": "larne",
+   "target": "shamrock-rovers",
+   "round": 2,
+   "homeGoals": 1,
+   "awayGoals": 4
+  },
+  {
+   "id": "md2-celje-istanbul-basaksehir",
+   "source": "celje",
+   "target": "istanbul-basaksehir",
+   "round": 2,
+   "homeGoals": 5,
+   "awayGoals": 1
+  },
+  {
+   "id": "md2-panathinaikos-chelsea",
+   "source": "panathinaikos",
+   "target": "chelsea",
+   "round": 2,
+   "homeGoals": 1,
+   "awayGoals": 4
+  },
+  {
+   "id": "md2-rapid-wien-noah",
+   "source": "rapid-wien",
+   "target": "noah",
+   "round": 2,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "id": "md2-mlada-boleslav-lugano",
+   "source": "mlada-boleslav",
+   "target": "lugano",
+   "round": 2,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "id": "md2-tsc-legia-warsaw",
+   "source": "tsc",
+   "target": "legia-warsaw",
+   "round": 2,
+   "homeGoals": 0,
+   "awayGoals": 3
+  },
+  {
+   "id": "md2-hjk-dinamo-minsk",
+   "source": "hjk",
+   "target": "dinamo-minsk",
+   "round": 2,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "id": "md2-olimpija-ljubljana-lask",
+   "source": "olimpija-ljubljana",
+   "target": "lask",
+   "round": 2,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "id": "md2-pafos-1-fc-heidenheim",
+   "source": "pafos",
+   "target": "1-fc-heidenheim",
+   "round": 2,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "id": "md2-real-betis-copenhagen",
+   "source": "real-betis",
+   "target": "copenhagen",
+   "round": 2,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "id": "md2-the-new-saints-astana",
+   "source": "the-new-saints",
+   "target": "astana",
+   "round": 2,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "id": "md3-vikingur-reykjavik-borac-banja-luka",
+   "source": "vikingur-reykjavik",
+   "target": "borac-banja-luka",
+   "round": 3,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "id": "md3-petrocub-hincesti-rapid-wien",
+   "source": "petrocub-hincesti",
+   "target": "rapid-wien",
+   "round": 3,
+   "homeGoals": 0,
+   "awayGoals": 3
+  },
+  {
+   "id": "md3-tsc-lugano",
+   "source": "tsc",
+   "target": "lugano",
+   "round": 3,
+   "homeGoals": 4,
+   "awayGoals": 1
+  },
+  {
+   "id": "md3-hjk-olimpija-ljubljana",
+   "source": "hjk",
+   "target": "olimpija-ljubljana",
+   "round": 3,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "id": "md3-gent-omonia",
+   "source": "gent",
+   "target": "omonia",
+   "round": 3,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "id": "md3-legia-warsaw-dinamo-minsk",
+   "source": "legia-warsaw",
+   "target": "dinamo-minsk",
+   "round": 3,
+   "homeGoals": 4,
+   "awayGoals": 0
+  },
+  {
+   "id": "md3-pafos-astana",
+   "source": "pafos",
+   "target": "astana",
+   "round": 3,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "id": "md3-shamrock-rovers-the-new-saints",
+   "source": "shamrock-rovers",
+   "target": "the-new-saints",
+   "round": 3,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "id": "md3-apoel-fiorentina",
+   "source": "apoel",
+   "target": "fiorentina",
+   "round": 3,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "id": "md3-chelsea-noah",
+   "source": "chelsea",
+   "target": "noah",
+   "round": 3,
+   "homeGoals": 8,
+   "awayGoals": 0
+  },
+  {
+   "id": "md3-djurgardens-if-panathinaikos",
+   "source": "djurgardens-if",
+   "target": "panathinaikos",
+   "round": 3,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "id": "md3-copenhagen-istanbul-basaksehir",
+   "source": "copenhagen",
+   "target": "istanbul-basaksehir",
+   "round": 3,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "id": "md3-heart-of-midlothian-1-fc-heidenheim",
+   "source": "heart-of-midlothian",
+   "target": "1-fc-heidenheim",
+   "round": 3,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "id": "md3-jagiellonia-biaystok-molde",
+   "source": "jagiellonia-biaystok",
+   "target": "molde",
+   "round": 3,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "id": "md3-larne-st-gallen",
+   "source": "larne",
+   "target": "st-gallen",
+   "round": 3,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "id": "md3-lask-cercle-brugge",
+   "source": "lask",
+   "target": "cercle-brugge",
+   "round": 3,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "id": "md3-real-betis-celje",
+   "source": "real-betis",
+   "target": "celje",
+   "round": 3,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "id": "md3-vitoria-de-guimaraes-mlada-boleslav",
+   "source": "vitoria-de-guimaraes",
+   "target": "mlada-boleslav",
+   "round": 3,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "id": "md4-istanbul-basaksehir-petrocub-hincesti",
+   "source": "istanbul-basaksehir",
+   "target": "petrocub-hincesti",
+   "round": 4,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "id": "md4-astana-vitoria-de-guimaraes",
+   "source": "astana",
+   "target": "vitoria-de-guimaraes",
+   "round": 4,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "id": "md4-1-fc-heidenheim-chelsea",
+   "source": "1-fc-heidenheim",
+   "target": "chelsea",
+   "round": 4,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "id": "md4-cercle-brugge-heart-of-midlothian",
+   "source": "cercle-brugge",
+   "target": "heart-of-midlothian",
+   "round": 4,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "id": "md4-dinamo-minsk-copenhagen",
+   "source": "dinamo-minsk",
+   "target": "copenhagen",
+   "round": 4,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "id": "md4-noah-vikingur-reykjavik",
+   "source": "noah",
+   "target": "vikingur-reykjavik",
+   "round": 4,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "id": "md4-st-gallen-tsc",
+   "source": "st-gallen",
+   "target": "tsc",
+   "round": 4,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "id": "md4-borac-banja-luka-lask",
+   "source": "borac-banja-luka",
+   "target": "lask",
+   "round": 4,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "id": "md4-molde-apoel",
+   "source": "molde",
+   "target": "apoel",
+   "round": 4,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "id": "md4-celje-jagiellonia-biaystok",
+   "source": "celje",
+   "target": "jagiellonia-biaystok",
+   "round": 4,
+   "homeGoals": 3,
+   "awayGoals": 3
+  },
+  {
+   "id": "md4-panathinaikos-hjk",
+   "source": "panathinaikos",
+   "target": "hjk",
+   "round": 4,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "id": "md4-the-new-saints-djurgardens-if",
+   "source": "the-new-saints",
+   "target": "djurgardens-if",
+   "round": 4,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "id": "md4-fiorentina-pafos",
+   "source": "fiorentina",
+   "target": "pafos",
+   "round": 4,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "id": "md4-lugano-gent",
+   "source": "lugano",
+   "target": "gent",
+   "round": 4,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "id": "md4-mlada-boleslav-real-betis",
+   "source": "mlada-boleslav",
+   "target": "real-betis",
+   "round": 4,
+   "homeGoals": 2,
+   "awayGoals": 1
+  },
+  {
+   "id": "md4-olimpija-ljubljana-larne",
+   "source": "olimpija-ljubljana",
+   "target": "larne",
+   "round": 4,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "id": "md4-omonia-legia-warsaw",
+   "source": "omonia",
+   "target": "legia-warsaw",
+   "round": 4,
+   "homeGoals": 0,
+   "awayGoals": 3
+  },
+  {
+   "id": "md4-rapid-wien-shamrock-rovers",
+   "source": "rapid-wien",
+   "target": "shamrock-rovers",
+   "round": 4,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "id": "md5-vikingur-reykjavik-djurgardens-if",
+   "source": "vikingur-reykjavik",
+   "target": "djurgardens-if",
+   "round": 5,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "id": "md5-astana-chelsea",
+   "source": "astana",
+   "target": "chelsea",
+   "round": 5,
+   "homeGoals": 1,
+   "awayGoals": 3
+  },
+  {
+   "id": "md5-fiorentina-lask",
+   "source": "fiorentina",
+   "target": "lask",
+   "round": 5,
+   "homeGoals": 7,
+   "awayGoals": 0
+  },
+  {
+   "id": "md5-copenhagen-heart-of-midlothian",
+   "source": "copenhagen",
+   "target": "heart-of-midlothian",
+   "round": 5,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "id": "md5-dinamo-minsk-larne",
+   "source": "dinamo-minsk",
+   "target": "larne",
+   "round": 5,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "id": "md5-noah-apoel",
+   "source": "noah",
+   "target": "apoel",
+   "round": 5,
+   "homeGoals": 1,
+   "awayGoals": 3
+  },
+  {
+   "id": "md5-petrocub-hincesti-real-betis",
+   "source": "petrocub-hincesti",
+   "target": "real-betis",
+   "round": 5,
+   "homeGoals": 0,
+   "awayGoals": 1
+  },
+  {
+   "id": "md5-hjk-molde",
+   "source": "hjk",
+   "target": "molde",
+   "round": 5,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "id": "md5-istanbul-basaksehir-1-fc-heidenheim",
+   "source": "istanbul-basaksehir",
+   "target": "1-fc-heidenheim",
+   "round": 5,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "id": "md5-legia-warsaw-lugano",
+   "source": "legia-warsaw",
+   "target": "lugano",
+   "round": 5,
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "id": "md5-olimpija-ljubljana-cercle-brugge",
+   "source": "olimpija-ljubljana",
+   "target": "cercle-brugge",
+   "round": 5,
+   "homeGoals": 1,
+   "awayGoals": 4
+  },
+  {
+   "id": "md5-st-gallen-vitoria-de-guimaraes",
+   "source": "st-gallen",
+   "target": "vitoria-de-guimaraes",
+   "round": 5,
+   "homeGoals": 1,
+   "awayGoals": 4
+  },
+  {
+   "id": "md5-mlada-boleslav-jagiellonia-biaystok",
+   "source": "mlada-boleslav",
+   "target": "jagiellonia-biaystok",
+   "round": 5,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "id": "md5-gent-tsc",
+   "source": "gent",
+   "target": "tsc",
+   "round": 5,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "id": "md5-omonia-rapid-wien",
+   "source": "omonia",
+   "target": "rapid-wien",
+   "round": 5,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "id": "md5-pafos-celje",
+   "source": "pafos",
+   "target": "celje",
+   "round": 5,
+   "homeGoals": 2,
+   "awayGoals": 0
+  },
+  {
+   "id": "md5-shamrock-rovers-borac-banja-luka",
+   "source": "shamrock-rovers",
+   "target": "borac-banja-luka",
+   "round": 5,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "id": "md5-the-new-saints-panathinaikos",
+   "source": "the-new-saints",
+   "target": "panathinaikos",
+   "round": 5,
+   "homeGoals": 0,
+   "awayGoals": 2
+  },
+  {
+   "id": "md6-1-fc-heidenheim-st-gallen",
+   "source": "1-fc-heidenheim",
+   "target": "st-gallen",
+   "round": 6,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "id": "md6-apoel-astana",
+   "source": "apoel",
+   "target": "astana",
+   "round": 6,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "id": "md6-cercle-brugge-istanbul-basaksehir",
+   "source": "cercle-brugge",
+   "target": "istanbul-basaksehir",
+   "round": 6,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "id": "md6-chelsea-shamrock-rovers",
+   "source": "chelsea",
+   "target": "shamrock-rovers",
+   "round": 6,
+   "homeGoals": 5,
+   "awayGoals": 1
+  },
+  {
+   "id": "md6-djurgardens-if-legia-warsaw",
+   "source": "djurgardens-if",
+   "target": "legia-warsaw",
+   "round": 6,
+   "homeGoals": 3,
+   "awayGoals": 1
+  },
+  {
+   "id": "md6-lugano-pafos",
+   "source": "lugano",
+   "target": "pafos",
+   "round": 6,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "id": "md6-borac-banja-luka-omonia",
+   "source": "borac-banja-luka",
+   "target": "omonia",
+   "round": 6,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "id": "md6-tsc-noah",
+   "source": "tsc",
+   "target": "noah",
+   "round": 6,
+   "homeGoals": 4,
+   "awayGoals": 3
+  },
+  {
+   "id": "md6-heart-of-midlothian-petrocub-hincesti",
+   "source": "heart-of-midlothian",
+   "target": "petrocub-hincesti",
+   "round": 6,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "id": "md6-jagiellonia-biaystok-olimpija-ljubljana",
+   "source": "jagiellonia-biaystok",
+   "target": "olimpija-ljubljana",
+   "round": 6,
+   "homeGoals": 0,
+   "awayGoals": 0
+  },
+  {
+   "id": "md6-larne-gent",
+   "source": "larne",
+   "target": "gent",
+   "round": 6,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "id": "md6-lask-vikingur-reykjavik",
+   "source": "lask",
+   "target": "vikingur-reykjavik",
+   "round": 6,
+   "homeGoals": 1,
+   "awayGoals": 1
+  },
+  {
+   "id": "md6-molde-mlada-boleslav",
+   "source": "molde",
+   "target": "mlada-boleslav",
+   "round": 6,
+   "homeGoals": 4,
+   "awayGoals": 3
+  },
+  {
+   "id": "md6-celje-the-new-saints",
+   "source": "celje",
+   "target": "the-new-saints",
+   "round": 6,
+   "homeGoals": 3,
+   "awayGoals": 2
+  },
+  {
+   "id": "md6-panathinaikos-dinamo-minsk",
+   "source": "panathinaikos",
+   "target": "dinamo-minsk",
+   "round": 6,
+   "homeGoals": 4,
+   "awayGoals": 0
+  },
+  {
+   "id": "md6-real-betis-hjk",
+   "source": "real-betis",
+   "target": "hjk",
+   "round": 6,
+   "homeGoals": 1,
+   "awayGoals": 0
+  },
+  {
+   "id": "md6-rapid-wien-copenhagen",
+   "source": "rapid-wien",
+   "target": "copenhagen",
+   "round": 6,
+   "homeGoals": 3,
+   "awayGoals": 0
+  },
+  {
+   "id": "md6-vitoria-de-guimaraes-fiorentina",
+   "source": "vitoria-de-guimaraes",
+   "target": "fiorentina",
+   "round": 6,
+   "homeGoals": 1,
+   "awayGoals": 1
+  }
+ ],
+ "clusters": []
+}
