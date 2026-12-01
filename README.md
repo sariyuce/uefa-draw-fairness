@@ -24,7 +24,7 @@ Zenodo is planned; the link will be added here. `make paper` and `make figures` 
 of date and would rerun the long steps on a fresh clone, so use `make paper-only` unless you want to recompute.
 
 Earlier material from the abstract stage stays in `analysis/` (one script per abstract-era result) and `vis/` (the
-interactive viewer of the nine real draws, https://sariyuce.github.io/assets/uefa-draws/). The full paper's code is in
+interactive viewer of the nine real draws, https://sariyuce.com/assets/uefa-draws/). The full paper's code is in
 `code/`.
 
 ## Design finder: which Cayley designs fit my field?
