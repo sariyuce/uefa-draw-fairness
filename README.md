@@ -11,7 +11,7 @@ The Conference League analysis (`code/uecl.py`, `out/uecl/`) is not part of the 
 ```bash
 pip install -r requirements.txt
 make test         # unit tests, a few seconds
-make verify       # recompute every number quoted in the paper from out/ and check the text (264 checks)
+make verify       # recompute every number quoted in the paper from out/ and check the text (263 checks)
 make paper-only   # redraw every figure from the stored outputs and build paper/main.pdf
 ```
 

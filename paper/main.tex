@@ -29,9 +29,9 @@
 {\end{framed}}
 
 \title{Hidden Clusters in UEFA's League-Phase Draw:\\ A Structural Fairness Analysis and a Cayley Graph Fix}
-\author{Ahmet Erdem Sar{\i}y\"uce\\ University at Buffalo}
-\date{\small Code, data and a script that checks every number in this paper: \codeurl\\
-Interactive design finder: \toolurl}
+%\author{Ahmet Erdem Sar{\i}y\"uce\\ University at Buffalo}
+%\date{\small Code, data and a script that checks every number in this paper: \codeurl\\
+%Interactive design finder: \toolurl}
 
 \begin{document}
 \maketitle
@@ -45,7 +45,7 @@ which groups carry the burden. We call a draw \emph{structurally fair} when no g
 show that this asks for sparsity and equal positions. We prove that some five teams always share six matches and computationally 
 show that a draw without dense groups exists for almost every field.
 We then propose a \emph{Cayley template}: a Cayley graph of 36 positions, identical around every position, to which the draw only assigns clubs. It holds every five-team group to the floor and fits all six real Champions and Europa League fields. 
-Our design finder (\toolurl) lists the templates that fit any field, ranked by sparsity, and we recommend that UEFA publish one for each upcoming tournament when the clubs are finalized.
+Our design finder lists the templates that fit any field, ranked by sparsity, and we recommend that UEFA publish one for each upcoming tournament when the clubs are finalized.
 Similar findings hold for the Conference League.
 \end{abstract}
 
@@ -466,9 +466,24 @@ takes two non-meeting teams from one pot and one from each other pot. A pot spli
 into four pots that satisfies the pot rule.}
 
 \begin{figure}[t]\centering
-\includegraphics[width=\textwidth]{figures/fig_designs4.pdf}
-\caption{\textbf{Cayley designs come in different shapes.} Four of the 443 designs (Section~\ref{sec:census}), with a line for every match and positions coloured by pot. $C_{36}(1,4,10,17)$ and $C_{36}(1,2,3,4)$ are circulants, drawn on a clock with pots as residues mod 4. $H_{977}$ and $H_{6586}$ are not circulants and are drawn in rings of positions that a symmetry of the design turns into each other. $C_{36}(1,4,10,17)$ and $H_{977}$ have no triangles, so every five-team group has at most six matches. The other two have triangles.}\label{fig:designs4}
-% we better show 1, 4, 6, 17 here, not 1 4 10 17. and another layout of 1,2,3,4 (3 rings of 12). subcaptions, not titles above figs. legend at the top
+\includegraphics[width=0.4\textwidth]{figures/fig_designs4_leg.pdf}\\[3pt]
+\begin{subfigure}[t]{0.24\textwidth}\centering
+\includegraphics[width=\textwidth]{figures/fig_designs4_a.pdf}
+\caption{$C_{36}(1,4,6,17)$: circulant, no triangles}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{0.24\textwidth}\centering
+\includegraphics[width=\textwidth]{figures/fig_designs4_b.pdf}
+\caption{$C_{36}(1,2,3,4)$: circulant, with triangles}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{0.24\textwidth}\centering
+\includegraphics[width=\textwidth]{figures/fig_designs4_c.pdf}
+\caption{$H_{977}$: not a circulant, no triangles}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{0.24\textwidth}\centering
+\includegraphics[width=\textwidth]{figures/fig_designs4_d.pdf}
+\caption{$H_{6586}$: not a circulant, with triangles}
+\end{subfigure}
+\caption{\textbf{Cayley designs come in different shapes.} Four of the 443 designs (Section~\ref{sec:census}), with a line for every match and positions coloured by pot. The two circulants are drawn on a clock with pots as residues mod 4, except that $C_{36}(1,2,3,4)$ is also drawn in three rings of 12. $H_{977}$ and $H_{6586}$ are drawn in rings of positions that a symmetry of the design turns into each other. A design without triangles has at most six matches in every five-team group. The other two have triangles.}\label{fig:designs4}
 \end{figure}
 
 \subsection{Designs for the real fields}\label{sec:census}
@@ -570,7 +585,7 @@ Champions and Europa Leagues; UEFA's $D_5$, $D_6$ are those of the six real draw
 Densest five-team group, $D_5$ & 8--9 & 6 & 6\\
 Densest six-team group, $D_6$ & 11--12 & 9 & 9\\
 Rule change & none & no two of a team's opponents meet & publish the design\\
-Other fields & every field with a valid draw & a triangle-free draw, or the fallback & a fitting design, if one exists (design finder)\\% do we need this row? it's too wordy and redundant
+%Other fields & every field with a valid draw & a triangle-free draw, or the fallback & a fitting design, if one exists (design finder)\\% do we need this row? it's too wordy and redundant
 Same position for every club & no & no & yes\\\bottomrule
 \end{tabularx}\end{table}
 
@@ -596,8 +611,7 @@ positions ball by ball.
 \item \emph{Rule and condition.} Each season, publish the sparsest design that fits that season's field; the design finder
 (\toolurl) lists it. That is $C_{36}(1,4,6,17)$ for the 2024/25 and 2026/27 Champions League and the quartet design
 $C_{36}(1,8,10,17)$ for 2025/26 (Section~\ref{sec:eval-fixed}). Almost every field has a fitting design: 99.6\% of the maximal fields, and all 642 fields of our realistic sample that admit a valid draw. For the Europa League, things are often easier as the maximum number of teams in an association is not as high as in the Champions League. Every design of the census fits the field; our ceremony checks use the circulant $C_{36}(1,4,10,17)$, which is nearly as sparse as the sparsest design.
-
-The recommendation has one condition. UEFA also bars some pairs of associations from meeting, for political reasons. A design can be published only if the clubs fit on it with none of these pairs meeting. We checked this for the Conference League design, but not for the Champions and Europa League designs.
+%The recommendation has one condition. UEFA also bars some pairs of associations from meeting, for political reasons. A design can be published only if the clubs fit on it with none of these pairs meeting. We checked this for the Conference League design, but not for the Champions and Europa League designs.
 \item \emph{Effect (shown).} The same floor for every five-team group, six internal matches, and an identical position for every club. For every design, the schedule's eight match days, and four home and four away
 matches per team can be fixed before the draw, and a draw takes a fraction of a second.
 \item \emph{What it changes (shown).} The 2025/26 Champions League design is the least sparse of the 33 triangle-free designs: 3{,}600 five-team groups sit at the floor, against 252 in the sparsest circulant. A template shrinks the space of possible draws but leaves many: for the 2025/26 Europa League field on $C_{36}(1,4,10,17)$ there are at least $3.0\times10^{8}$ valid assignments of clubs to positions (Section~\ref{sec:fix1}).
